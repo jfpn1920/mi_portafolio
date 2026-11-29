@@ -12,6 +12,29 @@
     #sobre-mi, #habilidades {
         order:-1;
     }
+    /*--------------------*/
+    /*--|barra_de_carga|--*/
+    /*--------------------*/
+    h1 {
+        margin:0 0 20px 0;
+        padding:0 10px;
+        font-size:1.3rem;
+    }
+    #barras {
+        width:90%;
+        gap:8px;
+    }
+    .barra {
+        height:10px;
+    }
+    .etiqueta {
+        margin:8px 0 0 0;
+        font-size:0.75rem;
+    }
+    #porcentaje {
+        margin:14px 0 0 0;
+        font-size:0.9rem;
+    }
     /*------------------------*/
     /*--|menu_de_navegacion|--*/
     /*------------------------*/
