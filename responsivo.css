@@ -1166,3 +1166,147 @@
         font-size:.85rem;
     }
 }
+@media(min-width:400px) and (max-width:499.98px) {
+    html, body {
+        overflow-x:hidden;
+    }
+    body {
+        display:flex;
+        flex-direction:column;
+    }
+    nav, #inicio {
+        order:-2;
+    }
+    #sobre-mi, #habilidades {
+        order:-1;
+    }
+    /*--------------------*/
+    /*--|barra_de_carga|--*/
+    /*--------------------*/
+    h1 {
+        margin:0 0 22px 0;
+        padding:0 10px;
+        font-size:1.5rem;
+    }
+    #barras {
+        width:88%;
+        gap:10px;
+    }
+    .barra {
+        height:11px;
+    }
+    .etiqueta {
+        margin:9px 0 0 0;
+        font-size:0.8rem;
+    }
+    #porcentaje {
+        margin:16px 0 0 0;
+        font-size:0.95rem;
+    }
+    /*------------------------*/
+    /*--|menu_de_navegacion|--*/
+    /*------------------------*/
+    html {
+        scroll-padding-top:var(--navh,3.8rem);
+    }
+    body {
+        padding-top:var(--navh,3.8rem);
+    }
+    nav {
+        position:fixed;
+        top:0;
+        left:0;
+        right:0;
+        flex-wrap:wrap;
+        width:100%;
+        gap:0.6rem;
+        padding:0.7rem 1rem;
+    }
+    nav b {
+        min-width:0;
+        font-size:1.1rem;
+        white-space:nowrap;
+    }
+    .nbtns {
+        gap:0.6rem;
+    }
+    #menu {
+        display:inline-flex;
+    }
+    nav ul {
+        display:none;
+        position:absolute;
+        top:calc(100% + 1px);
+        left:0;
+        right:0;
+        flex-direction:column;
+        align-items:stretch;
+        gap:0.25rem;
+        padding:0.5rem 1rem 0.875rem;
+        background:var(--card);
+        border-bottom:1px solid var(--bd);
+        box-shadow:0 0.5rem 1rem rgba(0,0,0,.25);
+        max-height:calc(100dvh - var(--navh,3.8rem));
+        overflow-y:auto;
+    }
+    nav.open ul {
+        display:flex;
+    }
+    nav ul a:not(.btn) {
+        display:block;
+        padding:0.75rem 0.5rem;
+    }
+    nav ul li:last-child {
+        display:flex;
+        justify-content:center;
+        padding:0.5rem 0 0.25rem;
+    }
+    nav ul .btn {
+        text-align:center;
+    }
+    /*--------------*/
+    /*--|carrusel|--*/
+    /*--------------*/
+    .car {
+        height:18rem;
+    }
+    .slide {
+        padding:1.25rem 3.5rem 2.75rem;
+    }
+    .slide h1 {
+        font-size:1.7rem;
+        line-height:1.2;
+    }
+    .slide p {
+        margin-top:0.6rem;
+        font-size:1rem;
+        line-height:1.4;
+    }
+    .arr {
+        width:2.5rem;
+        height:2.5rem;
+        font-size:1.2rem;
+    }
+    #prev {
+        left:0.625rem;
+    }
+    #next {
+        right:0.625rem;
+    }
+    .dots {
+        bottom:0.875rem;
+        gap:1rem;
+    }
+    .dots button {
+        position:relative;
+    }
+    .dots button::after {
+        content:"";
+        position:absolute;
+        inset:-0.4rem;
+    }
+    /*--------------*/
+    /*--|sobre_mi|--*/
+    /*--------------*/
+
+}
