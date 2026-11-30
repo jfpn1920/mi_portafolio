@@ -1308,5 +1308,275 @@
     /*--------------*/
     /*--|sobre_mi|--*/
     /*--------------*/
+    #sobre-mi {
+        float:none;
+        width:100%;
+        padding:1.5rem 1.5rem 1.75rem;
+    }
+    #sobre-mi .foto {
+        margin-bottom:1.125rem;
+    }
+    #sobre-mi h2 {
+        font-size:1.25rem;
+    }
+    #sobre-mi p {
+        font-size:1rem;
+    }
+    /*---------------------*/
+    /*--|mis_habilidades|--*/
+    /*---------------------*/
+    #habilidades {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-5px;
+        padding:0 1.5rem 2.25rem;
+    }
+    #habilidades .bloque {
+        margin:0 auto;
+    }
+    #habilidades h2 {
+        margin-top:0;
+        font-size:1.25rem;
+    }
+    #habilidades .grid3 {
+        gap:1.125rem;
+        margin-top:1.125rem;
+    }
+    #habilidades .card {
+        padding:1.125rem;
+    }
+    #habilidades .card h3 {
+        font-size:0.95rem;
+        text-align:justify;
+    }
+    #habilidades .tags {
+        gap:0.45rem;
+    }
+    #habilidades .tags span {
+        padding:0.28rem 0.7rem;
+        font-size:0.9rem;
+    }
+    /*----------------------*/
+    /*--|proximo_proyecto|--*/
+    /*----------------------*/
+    #proximo-proyecto {
+        float:none;
+        width:100%;
+        padding:0 1.5rem 1.75rem;
+    }
+    #proximo-proyecto .w {
+        margin:0 auto;
+    }
+    #proximo-proyecto .next {
+        padding:2.25rem 1.25rem;
+    }
+    #proximo-proyecto .next h2 {
+        font-size:1.8rem;
+        margin-bottom:1.125rem;
+    }
+    #proximo-proyecto .next .btn {
+        display:block;
+        padding:0.8125rem 1.125rem;
+        font-size:1rem;
+    }
+    /*--------------*/
+    /*--|proyecto|--*/
+    /*--------------*/
+    #proyectos {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-27px;
+        padding:1.5rem 1.5rem 2.25rem;
+    }
+    #proyectos .w {
+        margin:0 auto;
+    }
+    #proyectos h2 {
+        font-size:1.25rem;
+    }
+    #proyectos .lista-proyectos {
+        grid-template-columns:1fr;
+        gap:1.125rem;
+        margin-top:1.125rem;
+    }
+    #proyectos .pr-top {
+        flex:1 0 5rem;
+        font-size:2.2rem;
+    }
+    #proyectos .pr-t h3 {
+        font-size:1rem;
+    }
+    #proyectos .pr:last-child {
+        grid-column:auto;
+        display:flex;
+        flex-direction:column;
+    }
+    #proyectos .pr:last-child .pr-top {
+        grid-row:auto;
+        flex:1 0 5rem;
+        font-size:2.2rem;
+    }
+    #proyectos .pr:last-child .pr-t {
+        grid-column:auto;
+        padding:0.55rem 0.6rem;
+        border-top:1px solid var(--bd);
+        border-left:0;
+    }
+    #proyectos .pr:last-child .pr-b {
+        grid-column:auto;
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+        padding:0.5rem 0.8rem 0.6rem;
+        border-left:0;
+    }
+    #proyectos .pr:last-child .pr-b > b {
+        grid-column:auto;
+        text-align:center;
+    }
+    #proyectos .pr:last-child .pr-b ul {
+        grid-column:auto;
+        margin:0 0 0.45rem 1rem;
+    }
+    #proyectos .pr:last-child .pr-b .btn {
+        grid-column:auto;
+        grid-row:auto;
+        align-self:center;
+    }
+    /*---------------*/
+    /*--|servicios|--*/
+    /*---------------*/
+    #inicio-servicios .w > h2 {
+        font-size:1.35rem;
+        margin-bottom:1.5rem;
+    }
+    #inicio-servicios .srv {
+        grid-template-columns:1fr;
+        gap:2rem;
+    }
+    #inicio-servicios .srv-i {
+        grid-column:auto;
+    }
+    #inicio-servicios .srv-i h3 {
+        font-size:1.05rem;
+        margin-bottom:0.7rem;
+    }
+    #inicio-servicios .srv-img {
+        aspect-ratio:16/9;
+        font-size:3.25rem;
+        border-radius:0.3125rem;
+    }
+    #inicio-servicios .srv-i p {
+        margin-top:0.7rem;
+        font-size:.95rem;
+    }
+    /*----------------*/
+    /*--|contactame|--*/
+    /*----------------*/
+    #inicio-contacto .big {
+        font-size:2.1rem;
+    }
+    #inicio-contacto .sub {
+        margin:0.5rem auto 2rem;
+        font-size:1rem;
+        text-align:justify;
+        hyphens:auto;
+    }
+    #inicio-contacto .cont {
+        grid-template-columns:1fr;
+        gap:2rem;
+    }
+    #inicio-contacto .cinfo h3, #inicio-contacto .fcard h3 {
+        font-size:1.35rem;
+        margin-bottom:0.65rem;
+        text-align:center;
+    }
+    #inicio-contacto .cinfo p {
+        font-size:.95rem;
+        margin-top:0.55rem;
+        text-align:justify;
+        hyphens:auto;
+    }
+    #inicio-contacto .cinfo h4 {
+        margin-top:1.4rem;
+        font-size:1.05rem;
+    }
+    #inicio-contacto .ci {
+        gap:0.875rem;
+        margin-top:0.875rem;
+        padding:0.875rem 1rem;
+    }
+    #inicio-contacto .ico {
+        width:2.75rem;
+        height:2.75rem;
+        font-size:1.1rem;
+    }
+    #inicio-contacto .ci b {
+        font-size:1rem;
+    }
+    #inicio-contacto .ci small {
+        font-size:.9rem;
+    }
+    #inicio-contacto .soc {
+        gap:0.7rem;
+        margin-top:0.8rem;
+    }
+    #inicio-contacto .soc a {
+        width:2.75rem;
+        height:2.75rem;
+        font-size:1.15rem;
+    }
+    #inicio-contacto .fcard {
+        gap:0.8rem;
+        padding:1.25rem;
+    }
+    #inicio-contacto label {
+        font-size:.88rem;
+    }
+    #inicio-contacto input, #inicio-contacto textarea {
+        padding:0.75rem 0.9rem;
+        font-size:1rem;
+    }
+    #inicio-contacto textarea {
+        min-height:8.5rem;
+    }
+    #inicio-contacto .btn {
+        padding:0.8rem 1.25rem;
+        font-size:1rem;
+    }
+    /*-------------------------*/
+    /*--|experiencia_laboral|--*/
+    /*-------------------------*/
 
+    /*-------------------*/
+    /*--|pie_de_pagina|--*/
+    /*-------------------*/
+    footer {
+        padding:2.25rem 1.5rem 0;
+        font-size:.95rem;
+    }
+    footer .fw {
+        grid-template-columns:repeat(2,1fr);
+        gap:2rem 1.5rem;
+    }
+    footer .fcol {
+        min-width:0;
+    }
+    footer .fcol h4 {
+        margin:0 0 0.65rem;
+        font-size:1rem;
+    }
+    footer .fcol ul {
+        gap:0.5rem;
+    }
+    footer .fcol a, footer .fcol span {
+        overflow-wrap:anywhere;
+    }
+    footer .fbot {
+        margin:1.75rem auto 0;
+        padding:1.125rem 0;
+        font-size:.875rem;
+    }
 }
