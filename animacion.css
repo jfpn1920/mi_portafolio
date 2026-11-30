@@ -1021,9 +1021,9 @@ nav.open ul li:nth-child(6) {
         transition-duration: .01ms !important;
     }
 }
-/*-----------------------------------*/
-/*--|animacion_formacion_academica|--*/
-/*-----------------------------------*/
+/*--------------------------------------*/
+/*--|animacion_mi_formacion_academica|--*/
+/*--------------------------------------*/
 @keyframes acaTituloEntra {
     from {
         opacity: 0;
