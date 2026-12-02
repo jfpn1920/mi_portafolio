@@ -2147,7 +2147,158 @@
     /*-------------------------*/
     /*--|contacto_encabezado|--*/
     /*-------------------------*/
-
+    #contacto-encabezado {
+        padding: 2.5rem 0 0;
+    }
+    #contacto-encabezado .bloque {
+        box-sizing: border-box;
+        padding: 0 1.5rem;
+    }
+    #contacto-encabezado .big {
+        gap: .625rem;
+        font-size: 2.5rem;
+        line-height: 1.15;
+    }
+    #contacto-encabezado .bloque .sub {
+        max-width: 100%;
+        margin: .5rem auto 2rem;
+        font-size: 1rem;
+        line-height: 1.5;
+        text-align: justify;
+        text-align-last: center;
+        hyphens: auto;
+    }
+    /*-----------------------------*/
+    /*--|informacion_de_contacto|--*/
+    /*-----------------------------*/
+    #contacto-info {
+        float: none;
+        clear: both;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    #contacto-info > .w {
+        padding: 0 1.5rem;
+        margin: 0;
+    }
+    #contacto-info .bloque {
+        padding: 0;
+    }
+    #contacto-info h3 {
+        margin: 0 0 .65rem;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+    #contacto-info > .w > .bloque > p {
+        margin: 0 0 1rem;
+        font-size: .9rem;
+        line-height: 1.5;
+    }
+    #contacto-info .ci {
+        gap: .875rem;
+        margin-bottom: .75rem;
+        padding: .9rem;
+    }
+    #contacto-info .ci > div {
+        min-width: 0;
+    }
+    #contacto-info .ci b {
+        font-size: .9rem;
+    }
+    #contacto-info .ci small {
+        font-size: .8rem;
+        overflow-wrap: anywhere;
+    }
+    #contacto-info .ico {
+        width: 2.375rem;
+        height: 2.375rem;
+    }
+    #contacto-info .ico svg {
+        width: 1rem;
+        height: 1rem;
+    }
+    #contacto-info .cvc {
+        flex-wrap: wrap;
+    }
+    #contacto-info .cvc > div {
+        flex: 1 1 0;
+    }
+    #contacto-info .cvc .btn {
+        flex: 1 1 100%;
+        justify-content: center;
+        margin-left: 0;
+        padding: .5rem .7rem;
+    }
+    #contacto-info .cdisp, #contacto-info .credes {
+        margin-top: 1.4rem;
+    }
+    #contacto-info h4 {
+        margin: 0 0 .65rem;
+        font-size: .9rem;
+    }
+    #contacto-info .pills {
+        gap: .5rem;
+    }
+    #contacto-info .pill {
+        padding: .5rem .7rem;
+        font-size: .78rem;
+    }
+    #contacto-info .soc {
+        gap: .55rem;
+    }
+    #contacto-info .soc a {
+        width: 2.3rem;
+        height: 2.3rem;
+    }
+    /*------------------------*/
+    /*--|enviame_un_mensaje|--*/
+    /*------------------------*/
+    #contacto-formulario {
+        float: none;
+        clear: both;
+        width: 100%;
+        padding: 0;
+        margin: 2rem 0 0;
+    }
+    #contacto-formulario > .w {
+        padding: 0 1.5rem;
+        margin: 0;
+    }
+    #contacto-formulario .fcard {
+        margin-left: 0;
+        padding: 1.5rem;
+    }
+    #contacto-formulario h3 {
+        margin: 0 0 1.1rem;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+    #contacto-formulario .fcard > div:not(#cmsg) {
+        margin-bottom: .65rem;
+    }
+    #contacto-formulario label {
+        font-size: .8rem;
+    }
+    #contacto-formulario input, #contacto-formulario select, #contacto-formulario textarea {
+        padding: .75rem .9rem;
+        font-size: 1rem;
+    }
+    #contacto-formulario select {
+        padding: .7rem .9rem;
+    }
+    #contacto-formulario textarea {
+        height: 7.5rem;
+    }
+    #contacto-formulario .btn {
+        padding: .75rem;
+        font-size: .875rem;
+    }
+    #contacto-formulario .nota {
+        margin-top: .75rem;
+        font-size: .74rem;
+        text-align: justify;
+    }
     /*-------------------*/
     /*--|pie_de_pagina|--*/
     /*-------------------*/
