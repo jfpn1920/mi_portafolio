@@ -2885,6 +2885,124 @@
     /*------------------------------*/
     /*--|por_que_trabajar_conmigo|--*/
     /*------------------------------*/
+    #por-que-conmigo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.25rem 1.75rem 0;
+    }
+    #por-que-conmigo h2 {
+        margin-bottom:1.25rem;
+        font-size:1.3rem;
+        text-align:center;
+    }
+    #por-que-conmigo .it {
+        margin-top:1.125rem;
+    }
+    #por-que-conmigo .it b {
+        font-size:1.025rem;
+    }
+    #por-que-conmigo .it span {
+        font-size:1rem;
+        text-align:justify;
+    }
+    /*-----------------*/
+    /*--|como_cotizo|--*/
+    /*-----------------*/
+    #como-cotizo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.25rem 1.75rem 0;
+    }
+    #como-cotizo h2 {
+        margin-bottom:1.25rem;
+        font-size:1.3rem;
+        text-align:center;
+    }
+    #como-cotizo p {
+        font-size:1rem;
+        text-align:justify;
+    }
+    /*--------------------------*/
+    /*--|preguntas_frecuentes|--*/
+    /*--------------------------*/
+    #preguntas-frecuentes {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.25rem 1.75rem 0;
+    }
+    #preguntas-frecuentes h2 {
+        margin-bottom:1.25rem;
+        font-size:1.3rem;
+        text-align:center;
+    }
+    #preguntas-frecuentes .it {
+        margin-top:1.125rem;
+    }
+    #preguntas-frecuentes .it b {
+        font-size:1.025rem;
+    }
+    #preguntas-frecuentes .it span {
+        font-size:1rem;
+        text-align:justify;
+    }
+    /*------------------*/
+    /*--|como_trabajo|--*/
+    /*------------------*/
+    #como-trabajo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.25rem 1.75rem 0;
+    }
+    #como-trabajo h2 {
+        margin-bottom:1.25rem;
+        font-size:1.875rem;
+    }
+    #como-trabajo .it {
+        margin-top:1.125rem;
+    }
+    #como-trabajo .it b {
+        gap:0.625rem;
+        font-size:1.025rem;
+    }
+    #como-trabajo .it b .n {
+        width:1.625rem;
+        height:1.625rem;
+        font-size:0.85rem;
+    }
+    #como-trabajo .it > span {
+        font-size:1rem;
+    }
+    /*---------------------------------*/
+    /*--|tienes_un_proyecto_en_mente|--*/
+    /*---------------------------------*/
+    #cta-contactame {
+        padding:2.25rem 1.75rem 0;
+        margin-bottom:2.25rem;
+    }
+    #cta-contactame .cta {
+        padding:2.5rem 1.5rem;
+    }
+    #cta-contactame .cta h2 {
+        font-size:1.875rem;
+        text-align:center;
+    }
+    #cta-contactame .cta p {
+        margin-top:0.75rem;
+        font-size:1rem;
+        text-align:center;
+    }
+    #cta-contactame .cta .btn {
+        margin-top:1.25rem;
+        padding:0.875rem 1.5rem;
+        font-size:1rem;
+    }
+    /*----------------------*/
+    /*--|proximo_proyecto|--*/
+    /*----------------------*/
 
     /*-------------------*/
     /*--|pie_de_pagina|--*/
