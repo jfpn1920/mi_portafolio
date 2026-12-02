@@ -1220,9 +1220,9 @@ nav.open ul li:nth-child(6) {
         transform: none;
     }
 }
-/*-------------------------------*/
-/*--|animacion_mis_habilidades|--*/
-/*-------------------------------*/
+/*---------------------------------*/
+/*--|animacion_mis_habilidades_2|--*/
+/*---------------------------------*/
 #habilidades_parte_2 .card_parte_2:nth-child(1) { --b: 1.2s; }
 #habilidades_parte_2 .card_parte_2:nth-child(2) { --b: 1.5s; }
 #habilidades_parte_2 .card_parte_2:nth-child(3) { --b: 1.8s; }
