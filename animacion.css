@@ -780,137 +780,76 @@ nav.open ul li:nth-child(6) {
 /*--------------------------*/
 /*--|animacion_contactame|--*/
 /*--------------------------*/
-@keyframes contactoSube {
-    from {
-        opacity: 0;
-        transform: translateY(1.25rem);
-    }
+#inicio-contacto .big {
+    opacity:0;
+    animation:contactoTitulo .8s ease-out .1s forwards;
 }
-@keyframes contactoIzq {
+@keyframes contactoTitulo {
     from {
-        opacity: 0;
-        transform: translateX(-2rem);
-    }
-}
-@keyframes contactoDer {
-    from {
-        opacity: 0;
-        transform: translateX(2rem) scale(.96);
-    }
-}
-@keyframes contactoPop {
-    from {
-        opacity: 0;
-        transform: scale(0) rotate(-20deg);
-    }
-}
-@keyframes contactoCampo {
-    from {
-        opacity: 0;
-        transform: translateX(1rem);
-    }
-}
-@keyframes contactoDegradado {
-    from {
-        background-position: 0% 50%;
+        opacity:0;
+        transform:translateY(30px);
     }
     to {
-        background-position: 100% 50%;
+        opacity:1;
+        transform:translateY(0);
     }
 }
-#inicio-contacto .big {
-    animation: contactoSube .7s ease-out 8.7s backwards;
+#inicio-contacto .ci:nth-child(1) {
+    animation:contactoTarjeta .7s ease-out .25s both;
 }
-#inicio-contacto .sub {
-    animation: contactoSube .7s ease-out 8.9s backwards;
-}
-#inicio-contacto .cinfo h3 {
-    animation: contactoIzq .7s ease-out 9.1s backwards;
-}
-#inicio-contacto .cinfo p {
-    animation: contactoIzq .7s ease-out 9.25s backwards;
+#inicio-contacto .ci:nth-child(2) {
+    animation:contactoTarjeta .7s ease-out .4s both;
 }
 #inicio-contacto .ci:nth-child(3) {
-    --d: 9.4s;
+    animation:contactoTarjeta .7s ease-out .55s both;
 }
-#inicio-contacto .ci:nth-child(4) {
-    --d: 9.55s;
-}
-#inicio-contacto .ci:nth-child(5) {
-    --d: 9.7s;
-}
-#inicio-contacto .ci {
-    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
-    animation: contactoIzq .8s cubic-bezier(.22, 1, .36, 1) var(--d) backwards;
+@keyframes contactoTarjeta {
+    from {
+        opacity:0;
+        transform:translateY(35px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
 }
 #inicio-contacto .ico {
-    background-size: 200% 200%;
-    animation: contactoDegradado 8s ease-in-out infinite alternate;
+    animation:contactoIcono .65s cubic-bezier(.34,1.56,.64,1) .65s both;
 }
-#inicio-contacto .ico svg {
-    animation: contactoPop .6s cubic-bezier(.34, 1.56, .64, 1) calc(var(--d) + .3s) backwards;
-}
-#inicio-contacto .ci > div {
-    animation: contactoSube .6s ease-out calc(var(--d) + .4s) backwards;
-}
-#inicio-contacto .cinfo h4 {
-    animation: contactoSube .6s ease-out 9.95s backwards;
-}
-#inicio-contacto .soc a {
-    transition: transform .25s ease, background .25s ease, color .25s ease;
+@keyframes contactoIcono {
+    from {
+        opacity:0;
+        transform:scale(.5) rotate(-15deg);
+    }
+    to {
+        opacity:1;
+        transform:scale(1) rotate(0);
+    }
 }
 #inicio-contacto .soc a:nth-child(1) {
-    animation: contactoPop .6s cubic-bezier(.34, 1.56, .64, 1) 10.1s backwards;
+    animation:contactoRed .7s ease-out .7s both;
 }
 #inicio-contacto .soc a:nth-child(2) {
-    animation: contactoPop .6s cubic-bezier(.34, 1.56, .64, 1) 10.25s backwards;
+    animation:contactoRed .7s ease-out .85s both;
 }
-#inicio-contacto .fcard {
-    animation: contactoDer .9s cubic-bezier(.22, 1, .36, 1) 9s backwards;
+@keyframes contactoRed {
+    from {
+        opacity:0;
+        transform:translateY(35px) scale(.9);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
 }
-#inicio-contacto .fcard h3 {
-    animation: contactoSube .6s ease-out 9.4s backwards;
-}
-#inicio-contacto .fcard > div:nth-child(2) {
-    --i: 0;
-}
-#inicio-contacto .fcard > div:nth-child(3) {
-    --i: 1;
-}
-#inicio-contacto .fcard > div:nth-child(4) {
-    --i: 2;
-}
-#inicio-contacto .fcard > div:nth-child(5) {
-    --i: 3;
-}
-#inicio-contacto .fcard > div:nth-child(6) {
-    --i: 4;
-}
-#inicio-contacto .fcard > div:nth-child(n+2):nth-child(-n+6) {
-    animation: contactoCampo .6s ease-out calc(9.55s + var(--i) * .12s) backwards;
-}
-#inicio-contacto .btn {
-    background-size: 200% 200%;
-    transition: transform .25s ease, opacity .25s ease;
-    animation: contactoPop .6s cubic-bezier(.34, 1.56, .64, 1) 10.3s backwards, contactoDegradado 6s ease-in-out infinite alternate;
-}
-#inicio-contacto input, #inicio-contacto textarea {
-    transition: border-color .25s ease, outline-color .25s ease;
-}
-#inicio-contacto a.ci:hover {
-    transform: translateX(4px);
-    box-shadow: 0 .5rem 1rem rgba(185, 168, 255, .2);
-}
-#inicio-contacto .soc a:hover {
-    transform: translateY(-3px);
-}
-#inicio-contacto .btn:hover {
-    transform: translateY(-2px) scale(1.02);
-}
-@media (prefers-reduced-motion: reduce) {
-    #inicio-contacto, #inicio-contacto * {
-        animation: none !important;
-        transition-duration: .01ms !important;
+@media(prefers-reduced-motion:reduce) {
+    #inicio-contacto .big,
+    #inicio-contacto .ci,
+    #inicio-contacto .ico,
+    #inicio-contacto .soc a {
+        animation:none;
+        opacity:1;
+        transform:none;
     }
 }
 /*-----------------------------------*/

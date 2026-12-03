@@ -312,77 +312,41 @@
     /*--|contactame|--*/
     /*----------------*/
     #inicio-contacto .big {
-        font-size:1.9rem;
-    }
-    #inicio-contacto .sub {
-        margin:0.5rem auto 1.75rem;
-        font-size:.95rem;
-        text-align:justify;
-        hyphens:auto;
+        font-size:clamp(1.8rem,8vw,2.2rem);
+        line-height:1.2;
     }
     #inicio-contacto .cont {
+        margin-top:2rem;
+    }
+    #inicio-contacto .cinfo {
         grid-template-columns:1fr;
-        gap:1.75rem;
-    }
-    #inicio-contacto .cinfo h3, #inicio-contacto .fcard h3 {
-        font-size:1.25rem;
-        margin-bottom:0.6rem;
-    }
-    #inicio-contacto .cinfo h3, #inicio-contacto .fcard h3 {
-        text-align:center;
-    }
-    #inicio-contacto .cinfo p {
-        font-size:.9rem;
-        margin-top:0.5rem;
-        text-align:justify;
-        hyphens:auto;
-    }
-    #inicio-contacto .cinfo h4 {
-        margin-top:1.25rem;
-        font-size:1rem;
+        gap:.875rem;
+        width:calc(100vw - 2rem);
+        margin-left:calc((100% - 100vw)/2 + 1rem);
     }
     #inicio-contacto .ci {
-        gap:0.75rem;
-        margin-top:0.75rem;
-        padding:0.75rem 0.875rem;
+        gap:.875rem;
+        padding:.875rem 1rem;
     }
     #inicio-contacto .ico {
-        width:2.5rem;
-        height:2.5rem;
-        font-size:1.05rem;
-    }
-    #inicio-contacto .ci b {
-        font-size:.95rem;
-    }
-    #inicio-contacto .ci small {
-        font-size:.85rem;
-    }
-    #inicio-contacto .soc {
-        gap:0.625rem;
-        margin-top:0.75rem;
-    }
-    #inicio-contacto .soc a {
-        width:2.5rem;
-        height:2.5rem;
+        width:2.75rem;
+        height:2.75rem;
         font-size:1.1rem;
     }
-    #inicio-contacto .fcard {
-        gap:0.75rem;
-        padding:1rem;
+    #inicio-contacto .ci b {
+        font-size:1rem;
     }
-    #inicio-contacto label {
-        font-size:.85rem;
+    #inicio-contacto .ci small {
+        font-size:.875rem;
+        white-space:normal;
+        overflow-wrap:anywhere;
     }
-    #inicio-contacto input, #inicio-contacto textarea {
-        padding:0.7rem 0.8rem;
-        font-size:.95rem;
+    #inicio-contacto .ci:nth-child(1) small,
+    #inicio-contacto .ci:nth-child(3) small {
+        white-space:normal;
     }
-    #inicio-contacto textarea {
-        min-height:7.5rem;
-    }
-    #inicio-contacto .btn {
-        padding:0.75rem 1rem;
-        font-size:.95rem;
+    #inicio-contacto .ci-social .ico {
+        font-size:1.2rem;
     }
     /*-------------------------*/
     /*--|experiencia_laboral|--*/
@@ -1476,75 +1440,41 @@
     /*--|contactame|--*/
     /*----------------*/
     #inicio-contacto .big {
-        font-size:2.1rem;
-    }
-    #inicio-contacto .sub {
-        margin:0.5rem auto 2rem;
-        font-size:1rem;
-        text-align:justify;
-        hyphens:auto;
+        font-size:clamp(2rem,7vw,2.4rem);
+        line-height:1.2;
     }
     #inicio-contacto .cont {
+        margin-top:2.25rem;
+    }
+    #inicio-contacto .cinfo {
         grid-template-columns:1fr;
-        gap:2rem;
-    }
-    #inicio-contacto .cinfo h3, #inicio-contacto .fcard h3 {
-        font-size:1.35rem;
-        margin-bottom:0.65rem;
-        text-align:center;
-    }
-    #inicio-contacto .cinfo p {
-        font-size:.95rem;
-        margin-top:0.55rem;
-        text-align:justify;
-        hyphens:auto;
-    }
-    #inicio-contacto .cinfo h4 {
-        margin-top:1.4rem;
-        font-size:1.05rem;
+        gap:1rem;
+        width:calc(100vw - 2.25rem);
+        margin-left:calc((100% - 100vw)/2 + 1.125rem);
     }
     #inicio-contacto .ci {
-        gap:0.875rem;
-        margin-top:0.875rem;
-        padding:0.875rem 1rem;
+        gap:1rem;
+        padding:1rem 1.125rem;
     }
     #inicio-contacto .ico {
-        width:2.75rem;
-        height:2.75rem;
-        font-size:1.1rem;
+        width:3rem;
+        height:3rem;
+        font-size:1.15rem;
     }
     #inicio-contacto .ci b {
-        font-size:1rem;
+        font-size:1.025rem;
     }
     #inicio-contacto .ci small {
         font-size:.9rem;
+        white-space:normal;
+        overflow-wrap:anywhere;
     }
-    #inicio-contacto .soc {
-        gap:0.7rem;
-        margin-top:0.8rem;
+    #inicio-contacto .ci:nth-child(1) small,
+    #inicio-contacto .ci:nth-child(3) small {
+        white-space:normal;
     }
-    #inicio-contacto .soc a {
-        width:2.75rem;
-        height:2.75rem;
-        font-size:1.15rem;
-    }
-    #inicio-contacto .fcard {
-        gap:0.8rem;
-        padding:1.25rem;
-    }
-    #inicio-contacto label {
-        font-size:.88rem;
-    }
-    #inicio-contacto input, #inicio-contacto textarea {
-        padding:0.75rem 0.9rem;
-        font-size:1rem;
-    }
-    #inicio-contacto textarea {
-        min-height:8.5rem;
-    }
-    #inicio-contacto .btn {
-        padding:0.8rem 1.25rem;
-        font-size:1rem;
+    #inicio-contacto .ci-social .ico {
+        font-size:1.25rem;
     }
     /*-------------------------*/
     /*--|experiencia_laboral|--*/
@@ -2623,75 +2553,41 @@
     /*--|contactame|--*/
     /*----------------*/
     #inicio-contacto .big {
-        font-size:2.3rem;
-    }
-    #inicio-contacto .sub {
-        margin:0.5rem auto 2.25rem;
-        font-size:1.05rem;
-        text-align:justify;
-        hyphens:auto;
+        font-size:clamp(2.2rem,6vw,2.6rem);
+        line-height:1.2;
     }
     #inicio-contacto .cont {
+        margin-top:2.5rem;
+    }
+    #inicio-contacto .cinfo {
         grid-template-columns:1fr;
-        gap:2rem;
-    }
-    #inicio-contacto .cinfo h3, #inicio-contacto .fcard h3 {
-        font-size:1.4rem;
-        margin-bottom:0.7rem;
-        text-align:center;
-    }
-    #inicio-contacto .cinfo p {
-        font-size:1rem;
-        margin-top:0.6rem;
-        text-align:justify;
-        hyphens:auto;
-    }
-    #inicio-contacto .cinfo h4 {
-        margin-top:1.5rem;
-        font-size:1.05rem;
+        gap:1.125rem;
+        width:calc(100vw - 2.5rem);
+        margin-left:calc((100% - 100vw)/2 + 1.25rem);
     }
     #inicio-contacto .ci {
-        gap:0.875rem;
-        margin-top:0.875rem;
-        padding:1rem 1.125rem;
+        gap:1.125rem;
+        padding:1.125rem 1.25rem;
     }
     #inicio-contacto .ico {
-        width:2.875rem;
-        height:2.875rem;
-        font-size:1.1rem;
+        width:3.25rem;
+        height:3.25rem;
+        font-size:1.2rem;
     }
     #inicio-contacto .ci b {
-        font-size:1rem;
+        font-size:1.05rem;
     }
     #inicio-contacto .ci small {
-        font-size:.95rem;
+        font-size:.925rem;
+        white-space:normal;
+        overflow-wrap:anywhere;
     }
-    #inicio-contacto .soc {
-        gap:0.7rem;
-        margin-top:0.8rem;
+    #inicio-contacto .ci:nth-child(1) small,
+    #inicio-contacto .ci:nth-child(3) small {
+        white-space:normal;
     }
-    #inicio-contacto .soc a {
-        width:2.75rem;
-        height:2.75rem;
-        font-size:1.15rem;
-    }
-    #inicio-contacto .fcard {
-        gap:0.8rem;
-        padding:1.5rem;
-    }
-    #inicio-contacto label {
-        font-size:.9rem;
-    }
-    #inicio-contacto input, #inicio-contacto textarea {
-        padding:0.8rem 0.9rem;
-        font-size:1rem;
-    }
-    #inicio-contacto textarea {
-        min-height:8.5rem;
-    }
-    #inicio-contacto .btn {
-        padding:0.8rem 1.25rem;
-        font-size:1rem;
+    #inicio-contacto .ci-social .ico {
+        font-size:1.3rem;
     }
     /*-------------------------*/
     /*--|experiencia_laboral|--*/
@@ -3780,75 +3676,41 @@
     /*--|contactame|--*/
     /*----------------*/
     #inicio-contacto .big {
-        font-size:2.5rem;
-    }
-    #inicio-contacto .sub {
-        margin:0.625rem auto 2.5rem;
-        font-size:1.1rem;
-        text-align:justify;
-        hyphens:auto;
+        font-size:clamp(2.4rem,5.5vw,2.8rem);
+        line-height:1.2;
     }
     #inicio-contacto .cont {
+        margin-top:2.75rem;
+    }
+    #inicio-contacto .cinfo {
         grid-template-columns:1fr;
-        gap:2.25rem;
-    }
-    #inicio-contacto .cinfo h3, #inicio-contacto .fcard h3 {
-        font-size:1.5rem;
-        margin-bottom:0.75rem;
-        text-align:center;
-    }
-    #inicio-contacto .cinfo p {
-        font-size:1.05rem;
-        margin-top:0.65rem;
-        text-align:justify;
-        hyphens:auto;
-    }
-    #inicio-contacto .cinfo h4 {
-        margin-top:1.625rem;
-        font-size:1.1rem;
+        gap:1.25rem;
+        width:calc(100vw - 3rem);
+        margin-left:calc((100% - 100vw)/2 + 1.5rem);
     }
     #inicio-contacto .ci {
-        gap:1rem;
-        margin-top:1rem;
-        padding:1.125rem 1.25rem;
+        gap:1.25rem;
+        padding:1.25rem 1.5rem;
     }
     #inicio-contacto .ico {
-        width:3rem;
-        height:3rem;
-        font-size:1.15rem;
+        width:3.5rem;
+        height:3.5rem;
+        font-size:1.25rem;
     }
     #inicio-contacto .ci b {
-        font-size:1.05rem;
+        font-size:1.1rem;
     }
     #inicio-contacto .ci small {
-        font-size:1rem;
+        font-size:.95rem;
+        white-space:normal;
+        overflow-wrap:anywhere;
     }
-    #inicio-contacto .soc {
-        gap:0.75rem;
-        margin-top:0.875rem;
+    #inicio-contacto .ci:nth-child(1) small,
+    #inicio-contacto .ci:nth-child(3) small {
+        white-space:normal;
     }
-    #inicio-contacto .soc a {
-        width:2.875rem;
-        height:2.875rem;
-        font-size:1.2rem;
-    }
-    #inicio-contacto .fcard {
-        gap:0.875rem;
-        padding:1.75rem;
-    }
-    #inicio-contacto label {
-        font-size:0.95rem;
-    }
-    #inicio-contacto input, #inicio-contacto textarea {
-        padding:0.875rem 1rem;
-        font-size:1rem;
-    }
-    #inicio-contacto textarea {
-        min-height:9rem;
-    }
-    #inicio-contacto .btn {
-        padding:0.875rem 1.5rem;
-        font-size:1.05rem;
+    #inicio-contacto .ci-social .ico {
+        font-size:1.35rem;
     }
     /*-------------------------*/
     /*--|experiencia_laboral|--*/
@@ -4459,14 +4321,166 @@
         height:3rem;
         font-size:1.05rem;
     }
-    /*------*/
-    /*--||--*/
-    /*------*/
-
-    /*------*/
-    /*--||--*/
-    /*------*/
-
+    /*-------------------------*/
+    /*--|contacto_encabezado|--*/
+    /*-------------------------*/
+    #contacto-encabezado {
+        padding:3rem 0 0;
+    }
+    #contacto-encabezado .bloque {
+        box-sizing:border-box;
+        padding:0 2rem;
+    }
+    #contacto-encabezado .big {
+        gap:0.875rem;
+        font-size:3rem;
+        line-height:1.15;
+    }
+    #contacto-encabezado .bloque .sub {
+        max-width:100%;
+        margin:0.625rem auto 2.5rem;
+        font-size:1.1rem;
+        line-height:1.55;
+        text-align:justify;
+        text-align-last:center;
+        hyphens:auto;
+    }
+    /*-----------------------------*/
+    /*--|informacion_de_contacto|--*/
+    /*-----------------------------*/
+    #contacto-info {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:0;
+        margin:0;
+    }
+    #contacto-info > .w {
+        padding:0 2rem;
+        margin:0;
+    }
+    #contacto-info .bloque {
+        padding:0;
+    }
+    #contacto-info h3 {
+        margin:0 0 0.875rem;
+        font-size:1.375rem;
+        text-align:center;
+    }
+    #contacto-info > .w > .bloque > p {
+        margin:0 0 1.25rem;
+        font-size:1rem;
+        line-height:1.6;
+    }
+    #contacto-info .ci {
+        gap:1.125rem;
+        margin-bottom:0.875rem;
+        padding:1.125rem;
+    }
+    #contacto-info .ci > div {
+        min-width:0;
+    }
+    #contacto-info .ci b {
+        font-size:1rem;
+    }
+    #contacto-info .ci small {
+        font-size:0.9rem;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ico {
+        width:2.75rem;
+        height:2.75rem;
+    }
+    #contacto-info .ico svg {
+        width:1.125rem;
+        height:1.125rem;
+    }
+    #contacto-info .cvc {
+        flex-wrap:wrap;
+    }
+    #contacto-info .cvc > div {
+        flex:1 1 0;
+    }
+    #contacto-info .cvc .btn {
+        flex:1 1 100%;
+        justify-content:center;
+        margin-left:0;
+        padding:0.625rem 0.875rem;
+        font-size:0.9rem;
+    }
+    #contacto-info .cdisp, #contacto-info .credes {
+        margin-top:1.75rem;
+    }
+    #contacto-info h4 {
+        margin:0 0 0.75rem;
+        font-size:1rem;
+    }
+    #contacto-info .pills {
+        gap:0.625rem;
+    }
+    #contacto-info .pill {
+        padding:0.625rem 0.875rem;
+        font-size:0.875rem;
+    }
+    #contacto-info .soc {
+        gap:0.75rem;
+    }
+    #contacto-info .soc a {
+        width:2.625rem;
+        height:2.625rem;
+    }
+    /*------------------------*/
+    /*--|enviame_un_mensaje|--*/
+    /*------------------------*/
+    #contacto-formulario {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:0;
+        margin:2.75rem 0 0;
+    }
+    #contacto-formulario > .w {
+        padding:0 2rem;
+        margin:0;
+    }
+    #contacto-formulario .fcard {
+        margin-left:0;
+        padding:2rem;
+    }
+    #contacto-formulario h3 {
+        margin:0 0 1.375rem;
+        font-size:1.375rem;
+        text-align:center;
+    }
+    #contacto-formulario .fcard > div:not(#cmsg) {
+        margin-bottom:0.875rem;
+    }
+    #contacto-formulario label {
+        font-size:0.875rem;
+    }
+    #contacto-formulario input, #contacto-formulario select, #contacto-formulario textarea {
+        padding:0.875rem 1rem;
+        font-size:1.05rem;
+    }
+    #contacto-formulario select {
+        padding:0.8125rem 1rem;
+    }
+    #contacto-formulario textarea {
+        height:8.5rem;
+    }
+    #contacto-formulario .btn {
+        padding:0.875rem;
+        font-size:1rem;
+    }
+    #contacto-formulario .btn svg {
+        width:0.9375rem;
+        height:0.9375rem;
+    }
+    #contacto-formulario .nota {
+        margin-top:0.875rem;
+        font-size:0.825rem;
+        text-align:center;
+    }
     /*-------------------*/
     /*--|pie_de_pagina|--*/
     /*-------------------*/
