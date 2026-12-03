@@ -4011,14 +4011,6 @@
         padding:0.9375rem 1.5rem;
         font-size:1.05rem;
     }
-    /*------------------------------*/
-    /*--|por_que_trabajar_conmigo|--*/
-    /*------------------------------*/
-
-    /*-----------------*/
-    /*--|como_cotizo|--*/
-    /*-----------------*/
-
     /*---------------------*/
     /*--|mis_habilidades|--*/
     /*---------------------*/
@@ -4047,6 +4039,127 @@
     #habilidades_parte_2 .tags_parte_2 span {
         padding:0.375rem 0.875rem;
         font-size:0.95rem;
+    }
+    /*------------------------------*/
+    /*--|por_que_trabajar_conmigo|--*/
+    /*------------------------------*/
+    #por-que-conmigo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.5rem 2rem 0;
+    }
+    #por-que-conmigo h2 {
+        margin-bottom:1.5rem;
+        font-size:1.45rem;
+        text-align:center;
+    }
+    #por-que-conmigo .it {
+        margin-top:1.25rem;
+    }
+    #por-que-conmigo .it b {
+        font-size:1.075rem;
+    }
+    #por-que-conmigo .it span {
+        font-size:1.05rem;
+        text-align:justify;
+    }
+
+    /*-----------------*/
+    /*--|como_cotizo|--*/
+    /*-----------------*/
+    #como-cotizo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.5rem 2rem 0;
+    }
+    #como-cotizo h2 {
+        margin-bottom:1.5rem;
+        font-size:1.45rem;
+        text-align:center;
+    }
+    #como-cotizo p {
+        font-size:1.05rem;
+        text-align:justify;
+    }
+    /*--------------------------*/
+    /*--|preguntas_frecuentes|--*/
+    /*--------------------------*/
+    #preguntas-frecuentes {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.75rem 2rem 0;
+    }
+    #preguntas-frecuentes h2 {
+        margin-bottom:1.5rem;
+        font-size:1.45rem;
+        text-align:center;
+    }
+    #preguntas-frecuentes .it {
+        margin-top:1.25rem;
+    }
+    #preguntas-frecuentes .it b {
+        font-size:1.075rem;
+    }
+    #preguntas-frecuentes .it span {
+        font-size:1.05rem;
+        text-align:justify;
+    }
+    /*------------------*/
+    /*--|como_trabajo|--*/
+    /*------------------*/
+    #como-trabajo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:2.75rem 2rem 0;
+    }
+    #como-trabajo h2 {
+        margin-bottom:1.5rem;
+        font-size:2rem;
+        text-align:center;
+    }
+    #como-trabajo .it {
+        margin-top:1.25rem;
+    }
+    #como-trabajo .it b {
+        gap:0.75rem;
+        font-size:1.075rem;
+    }
+    #como-trabajo .it b .n {
+        width:1.75rem;
+        height:1.75rem;
+        font-size:0.9rem;
+    }
+    #como-trabajo .it > span {
+        font-size:1.05rem;
+        text-align:justify;
+    }
+    /*---------------------------------*/
+    /*--|tienes_un_proyecto_en_mente|--*/
+    /*---------------------------------*/
+    #cta-contactame {
+        padding:2.75rem 2rem 0;
+        margin-bottom:2.5rem;
+    }
+    #cta-contactame .cta {
+        padding:3rem 1.75rem;
+    }
+    #cta-contactame .cta h2 {
+        font-size:2rem;
+        text-align:center;
+    }
+    #cta-contactame .cta p {
+        margin-top:0.875rem;
+        font-size:1.05rem;
+        text-align:center;
+    }
+    #cta-contactame .cta .btn {
+        margin-top:1.375rem;
+        padding:0.9375rem 1.625rem;
+        font-size:1.05rem;
     }
     /*-------------------*/
     /*--|pie_de_pagina|--*/
