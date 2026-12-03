@@ -3208,7 +3208,245 @@
     /*---------------------*/
     /*--|lista_proyectos|--*/
     /*---------------------*/
-
+    #lista-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        padding:0;
+    }
+    #lista-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 1.75rem;
+    }
+    #lista-proyectos .pgrid {
+        box-sizing:border-box;
+        grid-template-columns:repeat(2,1fr);
+        width:100%;
+        gap:1.125rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #lista-proyectos .logo {
+        height:6.25rem;
+        font-size:2.5rem;
+    }
+    #lista-proyectos .pc h3 {
+        padding:0.875rem 0.75rem;
+        font-size:1rem;
+    }
+    #lista-proyectos .pc-body {
+        padding:1rem 0.875rem 1.125rem;
+    }
+    #lista-proyectos .pc-body h4 {
+        font-size:0.9rem;
+    }
+    #lista-proyectos .pc-body ul {
+        font-size:0.85rem;
+    }
+    #lista-proyectos .tech {
+        margin-top:1.125rem;
+        margin-bottom:1.125rem;
+    }
+    #lista-proyectos .tech small {
+        font-size:0.9rem;
+    }
+    #lista-proyectos .tech b {
+        font-size:0.85rem;
+    }
+    #lista-proyectos .pc .btn {
+        padding:0.6875rem 0.875rem;
+        font-size:0.95rem;
+    }
+    /*--------------------------*/
+    /*--|paginacion_proyectos|--*/
+    /*--------------------------*/
+    #paginacion-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:1.75rem;
+        padding:0 0 2.75rem;
+    }
+    #paginacion-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 1.75rem;
+    }
+    #paginacion-proyectos .pag {
+        box-sizing:border-box;
+        width:100%;
+        gap:0.75rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #paginacion-proyectos .pag-btn {
+        width:2.875rem;
+        height:2.875rem;
+        font-size:1rem;
+    }
+    /*-------------------------*/
+    /*--|contacto_encabezado|--*/
+    /*-------------------------*/
+    #contacto-encabezado {
+        padding: 2.75rem 0 0;
+    }
+    #contacto-encabezado .bloque {
+        box-sizing:border-box;
+        padding: 0 1.75rem;
+    }
+    #contacto-encabezado .big {
+        gap: .75rem;
+        font-size: 2.75rem;
+        line-height: 1.15;
+    }
+    #contacto-encabezado .bloque .sub {
+        max-width: 100%;
+        margin: .5rem auto 2.25rem;
+        font-size: 1.05rem;
+        line-height: 1.5;
+        text-align: justify;
+        text-align-last: center;
+        hyphens: auto;
+    }
+    /*-----------------------------*/
+    /*--|informacion_de_contacto|--*/
+    /*-----------------------------*/
+    #contacto-info {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:0;
+        margin:0;
+    }
+    #contacto-info > .w {
+        padding:0 1.75rem;
+        margin:0;
+    }
+    #contacto-info .bloque {
+        padding:0;
+    }
+    #contacto-info h3 {
+        margin:0 0 .75rem;
+        font-size:1.25rem;
+        text-align:center;
+    }
+    #contacto-info > .w > .bloque > p {
+        margin:0 0 1.125rem;
+        font-size:.95rem;
+        line-height:1.55;
+    }
+    #contacto-info .ci {
+        gap:1rem;
+        margin-bottom:.8rem;
+        padding:1rem;
+    }
+    #contacto-info .ci > div {
+        min-width:0;
+    }
+    #contacto-info .ci b {
+        font-size:.925rem;
+    }
+    #contacto-info .ci small {
+        font-size:.825rem;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ico {
+        width:2.5rem;
+        height:2.5rem;
+    }
+    #contacto-info .ico svg {
+        width:1.0625rem;
+        height:1.0625rem;
+    }
+    #contacto-info .cvc {
+        flex-wrap:wrap;
+    }
+    #contacto-info .cvc > div {
+        flex:1 1 0;
+    }
+    #contacto-info .cvc .btn {
+        flex:1 1 100%;
+        justify-content:center;
+        margin-left:0;
+        padding:.55rem .75rem;
+        font-size:.825rem;
+    }
+    #contacto-info .cdisp, #contacto-info .credes {
+        margin-top:1.5rem;
+    }
+    #contacto-info h4 {
+        margin:0 0 .7rem;
+        font-size:.925rem;
+    }
+    #contacto-info .pills {
+        gap:.55rem;
+    }
+    #contacto-info .pill {
+        padding:.55rem .75rem;
+        font-size:.8rem;
+    }
+    #contacto-info .soc {
+        gap:.6rem;
+    }
+    #contacto-info .soc a {
+        width:2.4rem;
+        height:2.4rem;
+    }
+    /*------------------------*/
+    /*--|enviame_un_mensaje|--*/
+    /*------------------------*/
+    #contacto-formulario {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:0;
+        margin:2.25rem 0 0;
+    }
+    #contacto-formulario > .w {
+        padding:0 1.75rem;
+        margin:0;
+    }
+    #contacto-formulario .fcard {
+        margin-left:0;
+        padding:1.75rem;
+    }
+    #contacto-formulario h3 {
+        margin:0 0 1.2rem;
+        font-size:1.25rem;
+        text-align:center;
+    }
+    #contacto-formulario .fcard > div:not(#cmsg) {
+        margin-bottom:.7rem;
+    }
+    #contacto-formulario label {
+        font-size:.825rem;
+    }
+    #contacto-formulario input, #contacto-formulario select, #contacto-formulario textarea {
+        padding:.8rem 1rem;
+        font-size:1rem;
+    }
+    #contacto-formulario select {
+        padding:.75rem 1rem;
+    }
+    #contacto-formulario textarea {
+        height:7.9rem;
+    }
+    #contacto-formulario .btn {
+        padding:.8rem;
+        font-size:.9rem;
+    }
+    #contacto-formulario .nota {
+        margin-top:.8rem;
+        font-size:.78rem;
+        text-align:center;
+    }
     /*-------------------*/
     /*--|pie_de_pagina|--*/
     /*-------------------*/
