@@ -4161,6 +4161,312 @@
         padding:0.9375rem 1.625rem;
         font-size:1.05rem;
     }
+    /*----------------------*/
+    /*--|proximo_proyecto|--*/
+    /*----------------------*/
+    #proximo-proyecto {
+        padding-top:1.25rem;
+    }
+    #proximo-proyecto .pp {
+        max-width:none;
+        margin:0;
+    }
+    #proximo-proyecto h2 {
+        margin-bottom:1.5rem;
+        font-size:1.625rem;
+    }
+    #proximo-proyecto .pp-img {
+        min-height:18rem;
+        margin-bottom:1.625rem;
+        font-size:4rem;
+    }
+    #proximo-proyecto .pp-txt h3 {
+        font-size:1.2rem;
+        text-align:center;
+    }
+    #proximo-proyecto .pp-txt p {
+        margin-top:0.875rem;
+        font-size:1rem;
+        text-align:justify;
+    }
+    #proximo-proyecto .pp-txt .pp-sub {
+        margin-top:1.5rem;
+    }
+    #proximo-proyecto .pp-tec {
+        gap:0.625rem;
+        margin-top:1rem;
+    }
+    #proximo-proyecto .pp-tec span {
+        padding:0.375rem 0.875rem;
+        font-size:0.95rem;
+    }
+    #proximo-proyecto .btn {
+        width:100%;
+        margin:1.5rem 0 0;
+        padding:0.9375rem 1.5rem;
+        font-size:1.05rem;
+    }
+    /*--------------------------*/
+    /*--|proyectos_destacados|--*/
+    /*--------------------------*/
+    #proyectos-destacados {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:1.125rem;
+        padding:1.25rem 0 0;
+    }
+    #proyectos-destacados .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2rem;
+    }
+    #proyectos-destacados .fila {
+        display:block;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #proyectos-destacados h2 {
+        display:block;
+        width:100%;
+        margin:0 0 1.5rem;
+        font-size:1.625rem;
+        text-align:center;
+    }
+    #proyectos-destacados #pdestacados {
+        display:grid;
+        grid-template-columns:1fr;
+        width:100%;
+        gap:1rem;
+    }
+    #proyectos-destacados .pdest {
+        box-sizing:border-box;
+        width:100%;
+        gap:1.125rem;
+        padding:1rem 1.125rem;
+    }
+    #proyectos-destacados .pico {
+        width:2.75rem;
+        height:2.75rem;
+        font-size:1.375rem;
+    }
+    #proyectos-destacados .pdest b {
+        font-size:1rem;
+    }
+    #proyectos-destacados .pdest small {
+        font-size:0.85rem;
+    }
+    #proyectos-destacados .pdest .btn {
+        padding:0.45rem 1rem;
+        font-size:0.9rem;
+    }
+    /*-----------------------*/
+    /*--|filtros_proyectos|--*/
+    /*-----------------------*/
+    #filtros-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:65px;
+        padding:0;
+    }
+    #filtros-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2rem;
+    }
+    #filtros-proyectos .fbar {
+        box-sizing:border-box;
+        flex-direction:column;
+        align-items:stretch;
+        width:100%;
+        gap:1.25rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #filtros-proyectos .busca {
+        flex:none;
+        width:100%;
+    }
+    #filtros-proyectos .busca label {
+        font-size:0.85rem;
+    }
+    #filtros-proyectos .busca svg {
+        width:3rem;
+        padding:0 0.9375rem;
+    }
+    #filtros-proyectos .busca input {
+        padding:0.9375rem 1rem 0.9375rem 3.5rem;
+        font-size:0.95rem;
+    }
+    #filtros-proyectos .tipo {
+        flex:none;
+        width:100%;
+    }
+    #filtros-proyectos .tipo label {
+        font-size:0.85rem;
+    }
+    #filtros-proyectos .tipo select {
+        padding:0.875rem 3.5rem 0.875rem 1rem;
+        font-size:0.95rem;
+    }
+    #lista-proyectos {
+        margin-top:3rem;
+    }
+    #plista-lenguajes {
+        margin-top:3rem;
+    }
+
+    /*-----------------------*/
+    /*--|contenido_ocultos|--*/
+    /*-----------------------*/
+    #plista-lenguajes {
+        box-sizing:border-box;
+        align-self:stretch;
+        grid-template-columns:repeat(2,1fr);
+        width:auto;
+        gap:1.25rem;
+        max-width:none;
+        margin-bottom:0;
+        margin-left:2rem;
+        margin-right:2rem;
+        padding:0;
+    }
+    #lista-proyectos:has(#plista[style*="none"]) {
+        display:none;
+    }
+    #plista-lenguajes .logo {
+        height:6.75rem;
+        font-size:2.75rem;
+    }
+    #plista-lenguajes .pc h3 {
+        padding:1rem 0.875rem;
+        font-size:1.05rem;
+    }
+    #plista-lenguajes .pc-body {
+        padding:1.125rem 1rem 1.25rem;
+    }
+    #plista-lenguajes .pc-body h4 {
+        font-size:0.95rem;
+    }
+    #plista-lenguajes .pc-body ul {
+        font-size:0.9rem;
+    }
+    #plista-lenguajes .tech {
+        margin-top:1.25rem;
+        margin-bottom:1.25rem;
+    }
+    #plista-lenguajes .tech small {
+        font-size:0.95rem;
+    }
+    #plista-lenguajes .tech b {
+        font-size:0.9rem;
+    }
+    #plista-lenguajes .pc .btn {
+        padding:0.75rem 1rem;
+        font-size:1rem;
+    }
+    /*---------------------*/
+    /*--|lista_proyectos|--*/
+    /*---------------------*/
+    #lista-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        padding:0;
+    }
+    #lista-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2rem;
+    }
+    #lista-proyectos .pgrid {
+        box-sizing:border-box;
+        grid-template-columns:repeat(2,1fr);
+        width:100%;
+        gap:1.25rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #lista-proyectos .logo {
+        height:6.75rem;
+        font-size:2.75rem;
+    }
+    #lista-proyectos .pc h3 {
+        padding:1rem 0.875rem;
+        font-size:1.05rem;
+    }
+    #lista-proyectos .pc-body {
+        padding:1.125rem 1rem 1.25rem;
+    }
+    #lista-proyectos .pc-body h4 {
+        font-size:0.95rem;
+    }
+    #lista-proyectos .pc-body ul {
+        font-size:0.9rem;
+    }
+    #lista-proyectos .tech {
+        margin-top:1.25rem;
+        margin-bottom:1.25rem;
+    }
+    #lista-proyectos .tech small {
+        font-size:0.95rem;
+    }
+    #lista-proyectos .tech b {
+        font-size:0.9rem;
+    }
+    #lista-proyectos .pc .btn {
+        padding:0.75rem 1rem;
+        font-size:1rem;
+    }
+    /*--------------------------*/
+    /*--|paginacion_proyectos|--*/
+    /*--------------------------*/
+    #paginacion-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:2rem;
+        padding:0 0 3rem;
+    }
+    #paginacion-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2rem;
+    }
+    #paginacion-proyectos .pag {
+        box-sizing:border-box;
+        width:100%;
+        gap:0.875rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #paginacion-proyectos .pag-btn {
+        width:3rem;
+        height:3rem;
+        font-size:1.05rem;
+    }
+    /*------*/
+    /*--||--*/
+    /*------*/
+
+    /*------*/
+    /*--||--*/
+    /*------*/
+
     /*-------------------*/
     /*--|pie_de_pagina|--*/
     /*-------------------*/
