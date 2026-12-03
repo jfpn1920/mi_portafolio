@@ -1826,127 +1826,141 @@ nav.open ul li:nth-child(6) {
 /*--|animacion_informacion_de_contacto|--*/
 /*---------------------------------------*/
 #contacto-info h3 {
-    animation: ic-titulo .7s ease-out 1s backwards;
+    opacity:0;
+    animation:infoTitulo .8s ease-out .1s forwards;
 }
-#contacto-info .bloque > p {
-    animation: ic-texto .7s ease-out 1.15s backwards;
+#contacto-info > .w > .bloque > p {
+    opacity:0;
+    animation:infoDescripcion .8s ease-out .25s forwards;
+}
+@keyframes infoTitulo {
+    from {
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+@keyframes infoDescripcion {
+    from {
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
 }
 #contacto-info .ci {
-    animation: ic-tarjeta .6s ease-out backwards;
+    opacity:0;
+    animation:infoTarjeta .7s ease-out both;
 }
-#contacto-info .bloque > :nth-child(3) { animation-delay: 1.3s; }
-#contacto-info .bloque > :nth-child(4) { animation-delay: 1.42s; }
-#contacto-info .bloque > :nth-child(5) { animation-delay: 1.54s; }
-#contacto-info .bloque > :nth-child(6) { animation-delay: 1.66s; }
+#contacto-info .ci:nth-of-type(1) {
+    animation-delay:.35s;
+}
+#contacto-info .ci:nth-of-type(2) {
+    animation-delay:.5s;
+}
+#contacto-info .ci:nth-of-type(3) {
+    animation-delay:.65s;
+}
+#contacto-info .ci:nth-of-type(4) {
+    animation-delay:.8s;
+}
+@keyframes infoTarjeta {
+    from {
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
 #contacto-info .ico {
-    animation: ic-icono .5s cubic-bezier(.2,.8,.3,1.4) backwards;
+    animation:infoIcono .65s cubic-bezier(.34,1.56,.64,1) .65s both;
 }
-#contacto-info .bloque > :nth-child(3) .ico { animation-delay: 1.4s; }
-#contacto-info .bloque > :nth-child(4) .ico { animation-delay: 1.52s; }
-#contacto-info .bloque > :nth-child(5) .ico { animation-delay: 1.64s; }
-#contacto-info .bloque > :nth-child(6) .ico { animation-delay: 1.76s; }
-#contacto-info .cdisp h4 {
-    animation: ic-texto .6s ease-out 1.8s backwards;
+@keyframes infoIcono {
+    from {
+        opacity:0;
+        transform:scale(.5) rotate(-15deg);
+    }
+    to {
+        opacity:1;
+        transform:scale(1) rotate(0);
+    }
+}
+#contacto-info .cdisp {
+    opacity:0;
+    animation:infoDisponibilidad .8s ease-out .95s forwards;
 }
 #contacto-info .pill {
-    animation: ic-etiqueta .5s cubic-bezier(.2,.8,.3,1.2) backwards;
-    transition: transform .2s ease, border-color .2s ease;
+    animation:infoEtiqueta .6s ease-out 1.1s both;
 }
-#contacto-info .pill:nth-child(1) { animation-delay: 1.9s; }
-#contacto-info .pill:nth-child(2) { animation-delay: 2s; }
-#contacto-info .pill:nth-child(3) { animation-delay: 2.1s; }
-#contacto-info .credes h4 {
-    animation: ic-texto .6s ease-out 2.2s backwards;
+@keyframes infoDisponibilidad {
+    from {
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+@keyframes infoEtiqueta {
+    from {
+        opacity:0;
+        transform:scale(.85);
+    }
+    to {
+        opacity:1;
+        transform:scale(1);
+    }
+}
+#contacto-info .credes {
+    opacity:0;
+    animation:infoRedes .8s ease-out 1.25s forwards;
 }
 #contacto-info .soc a {
-    animation: ic-etiqueta .5s cubic-bezier(.2,.8,.3,1.2) backwards;
+    animation:infoSocial .65s ease-out 1.4s both;
 }
-#contacto-info .soc a:nth-child(1) { animation-delay: 2.3s; }
-#contacto-info .soc a:nth-child(2) { animation-delay: 2.4s; }
-#contacto-info .pill:hover {
-    transform: translateY(-2px);
-    border-color: #b9a8ff;
+#contacto-info .soc a:nth-child(2) {
+    animation-delay:1.55s;
 }
-@keyframes ic-titulo {
-    from { opacity: 0; transform: translateY(18px); }
-    to   { opacity: 1; transform: translateY(0); }
+@keyframes infoRedes {
+    from {
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
 }
-@keyframes ic-texto {
-    from { opacity: 0; transform: translateY(12px); }
-    to   { opacity: 1; transform: translateY(0); }
+@keyframes infoSocial {
+    from {
+        opacity:0;
+        transform:translateY(15px) scale(.8);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
 }
-@keyframes ic-tarjeta {
-    from { opacity: 0; transform: translateY(18px); }
-    to   { opacity: 1; transform: translateY(0); }
-}
-@keyframes ic-icono {
-    from { opacity: 0; transform: scale(.4); }
-    to   { opacity: 1; transform: scale(1); }
-}
-@keyframes ic-etiqueta {
-    from { opacity: 0; transform: translateY(10px) scale(.85); }
-    to   { opacity: 1; transform: translateY(0) scale(1); }
-}
-@media (prefers-reduced-motion: reduce) {
+@media(prefers-reduced-motion:reduce) {
     #contacto-info h3,
-    #contacto-info .bloque > p,
+    #contacto-info > .w > .bloque > p,
     #contacto-info .ci,
     #contacto-info .ico,
-    #contacto-info .cdisp h4,
+    #contacto-info .cdisp,
     #contacto-info .pill,
-    #contacto-info .credes h4,
+    #contacto-info .credes,
     #contacto-info .soc a {
-        animation: none;
-    }
-    #contacto-info .pill {
-        transition: none;
-    }
-    #contacto-info .pill:hover {
-        transform: none;
-    }
-}
-/*----------------------------------*/
-/*--|animacion_enviame_un_mensaje|--*/
-/*----------------------------------*/
-#contacto-formulario .fcard {
-    animation: em-tarjeta .8s cubic-bezier(.2,.8,.3,1.1) 1s backwards;
-}
-#contacto-formulario h3 {
-    animation: em-texto .6s ease-out 1.3s backwards;
-}
-#contacto-formulario .fcard > div:not(#cmsg) {
-    animation: em-texto .6s ease-out backwards;
-}
-#contacto-formulario .fcard > :nth-child(2) { animation-delay: 1.4s; }
-#contacto-formulario .fcard > :nth-child(3) { animation-delay: 1.52s; }
-#contacto-formulario .fcard > :nth-child(4) { animation-delay: 1.64s; }
-#contacto-formulario .fcard > :nth-child(5) { animation-delay: 1.76s; }
-#contacto-formulario .fcard > :nth-child(6) { animation-delay: 1.88s; }
-#contacto-formulario .btn {
-    animation: em-boton .7s cubic-bezier(.2,.8,.3,1.3) 2.1s backwards;
-}
-#contacto-formulario .nota {
-    animation: em-texto .6s ease-out 2.3s backwards;
-}
-@keyframes em-tarjeta {
-    from { opacity: 0; transform: translateY(24px) scale(.97); }
-    to   { opacity: 1; transform: translateY(0) scale(1); }
-}
-@keyframes em-texto {
-    from { opacity: 0; transform: translateY(12px); }
-    to   { opacity: 1; transform: translateY(0); }
-}
-@keyframes em-boton {
-    from { opacity: 0; transform: translateY(16px) scale(.92); }
-    to   { opacity: 1; transform: translateY(0) scale(1); }
-}
-@media (prefers-reduced-motion: reduce) {
-    #contacto-formulario .fcard,
-    #contacto-formulario h3,
-    #contacto-formulario .fcard > div:not(#cmsg),
-    #contacto-formulario .btn,
-    #contacto-formulario .nota {
-        animation: none;
+        animation:none;
+        opacity:1;
+        transform:none;
     }
 }
 /*-----------------------------*/
