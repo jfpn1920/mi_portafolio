@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asistente del portafolio</title>
+<link rel="stylesheet" href="./chatbot.css">
+</head>
+<body>
+
+<!-- ===== Asistente del portafolio =====
+     Para integrarlo en tus páginas: copia este bloque antes de </body>,
+     agrega <link rel="stylesheet" href="chatbot.css"> en el <head>
+     y <script src="chatbot.js"></script> justo después del bloque. -->
+<div class="asis" id="bot">
+<span class="bot-tip" id="bot-tip" aria-hidden="true">¿Necesitas ayuda?</span>
+<button class="bot-fab" id="bot-open" type="button" aria-label="Abrir el asistente del portafolio" aria-expanded="false" aria-controls="chat"><svg class="bot-ico" viewBox="0 0 64 64" width="1em" height="1em" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 15V8"/><circle cx="32" cy="6" r="3" fill="currentColor" stroke="none"/><rect x="11" y="15" width="42" height="35" rx="10"/><path d="M5 28v11M59 28v11"/><circle cx="23" cy="31" r="4" fill="currentColor" stroke="none"/><circle cx="41" cy="31" r="4" fill="currentColor" stroke="none"/><path d="M24 41h16"/><path d="M22 50v6M42 50v6"/></svg></button>
+</div>
+<div class="chat" id="chat" role="dialog" aria-labelledby="chat-t" hidden>
+<div class="chat-h"><span class="ic" aria-hidden="true"><svg class="bot-ico" viewBox="0 0 64 64" width="1em" height="1em" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 15V8"/><circle cx="32" cy="6" r="3" fill="currentColor" stroke="none"/><rect x="11" y="15" width="42" height="35" rx="10"/><path d="M5 28v11M59 28v11"/><circle cx="23" cy="31" r="4" fill="currentColor" stroke="none"/><circle cx="41" cy="31" r="4" fill="currentColor" stroke="none"/><path d="M24 41h16"/><path d="M22 50v6M42 50v6"/></svg></span><div class="chat-ht"><h4 id="chat-t">Asistente del portafolio</h4><p>Elige un tema y toca la pregunta que quieras resolver.</p></div><button class="chat-x" id="chat-close" type="button" aria-label="Cerrar el chat">✕</button></div>
+<div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-label="Conversación"></div>
+<div class="chat-opts" id="chat-opts" aria-label="Preguntas disponibles"></div>
+</div>
+
+<script src="./chatbot.js"></script>
+</body>
+</html>
