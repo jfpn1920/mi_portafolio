@@ -5787,3 +5787,464 @@
         font-size:.95rem;
     }
 }
+@media(min-width:800px) and (max-width:899.98px) {
+    html, body {
+        overflow-x:hidden;
+    }
+    body {
+        display:flex;
+        flex-direction:column;
+    }
+    nav, #inicio {
+        order:-2;
+    }
+    #sobre-mi, #habilidades {
+        order:-1;
+    }
+    /*--------------------*/
+    /*--|barra_de_carga|--*/
+    /*--------------------*/
+    h1 {
+        margin:0 0 30px 0;
+        padding:0 12px;
+        font-size:1.9rem;
+    }
+    #barras {
+        width:86%;
+        max-width:680px;
+        gap:18px;
+    }
+    .barra {
+        height:15px;
+        border-radius:8px;
+    }
+    .etiqueta {
+        margin:13px 0 0 0;
+        font-size:1rem;
+    }
+    #porcentaje {
+        margin:22px 0 0 0;
+        font-size:1.15rem;
+    }
+    /*------------------------*/
+    /*--|menu_de_navegacion|--*/
+    /*------------------------*/
+    html {
+        scroll-padding-top:var(--navh,4.75rem);
+    }
+    body {
+        padding-top:var(--navh,4.75rem);
+    }
+    nav {
+        position:fixed;
+        top:0;
+        left:0;
+        right:0;
+        flex-wrap:wrap;
+        width:100%;
+        gap:1.125rem;
+        padding:1rem 2.5rem;
+    }
+    nav b {
+        min-width:0;
+        font-size:1.35rem;
+        white-space:nowrap;
+    }
+    .nbtns {
+        gap:1.125rem;
+    }
+    #menu {
+        display:inline-flex;
+        width:2.75rem;
+        height:2.75rem;
+    }
+    #tema {
+        width:2.75rem;
+        height:2.75rem;
+    }
+    nav ul {
+        display:none;
+        position:absolute;
+        top:calc(100% + 1px);
+        left:0;
+        right:0;
+        flex-direction:column;
+        align-items:stretch;
+        gap:.375rem;
+        padding:.75rem 2.5rem 1.375rem;
+        background:var(--card);
+        border-bottom:1px solid var(--bd);
+        box-shadow:0 .5rem 1rem rgba(0,0,0,.25);
+        max-height:calc(100dvh - var(--navh,4.75rem));
+        overflow-y:auto;
+    }
+    nav.open ul {
+        display:flex;
+    }
+    nav ul a:not(.btn) {
+        display:block;
+        padding:1rem .75rem;
+        font-size:1.05rem;
+    }
+    nav ul li:last-child {
+        display:flex;
+        justify-content:center;
+        padding:.75rem 0 .375rem;
+    }
+    nav ul .btn {
+        text-align:center;
+    }
+    /*--------------*/
+    /*--|carrusel|--*/
+    /*--------------*/
+    .car {
+        height:26rem;
+    }
+    .slide {
+        padding:2rem 5.5rem 3.75rem;
+    }
+    .slide h1 {
+        font-size:2.75rem;
+        line-height:1.2;
+    }
+    .slide p {
+        max-width:38rem;
+        margin-top:1.125rem;
+        font-size:1.3rem;
+        line-height:1.5;
+    }
+    .arr {
+        width:3.5rem;
+        height:3.5rem;
+        font-size:1.6rem;
+    }
+    #prev {
+        left:1.25rem;
+    }
+    #next {
+        right:1.25rem;
+    }
+    .dots {
+        bottom:1.375rem;
+        gap:1.375rem;
+    }
+    .dots button {
+        position:relative;
+        width:.9375rem;
+        height:.9375rem;
+    }
+    .dots button::after {
+        content:"";
+        position:absolute;
+        inset:-.4rem;
+    }
+    /*--------------*/
+    /*--|sobre_mi|--*/
+    /*--------------*/
+    #sobre-mi {
+        float:none;
+        width:100%;
+        padding:2.5rem 2.5rem 2.75rem;
+    }
+    #sobre-mi .foto {
+        margin-bottom:2rem;
+    }
+    #sobre-mi h2 {
+        font-size:1.75rem;
+    }
+    #sobre-mi p {
+        font-size:1.25rem;
+        margin-top:1.125rem;
+    }
+    /*---------------------*/
+    /*--|mis_habilidades|--*/
+    /*---------------------*/
+    #habilidades {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-5px;
+        padding:0 2.5rem 3.25rem;
+    }
+    #habilidades .bloque {
+        margin:0 auto;
+    }
+    #habilidades h2 {
+        margin-top:0;
+        font-size:1.75rem;
+    }
+    #habilidades .grid3 {
+        gap:1.75rem;
+        margin-top:1.75rem;
+    }
+    #habilidades .card {
+        padding:1.875rem;
+    }
+    #habilidades .card h3 {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    #habilidades .tags {
+        gap:.75rem;
+    }
+    #habilidades .tags span {
+        padding:.4rem .9375rem;
+        font-size:1.125rem;
+    }
+    /*----------------------*/
+    /*--|proximo_proyecto|--*/
+    /*----------------------*/
+    #proximo-proyecto {
+        float:none;
+        width:100%;
+        padding:0 2.5rem 2.75rem;
+    }
+    #proximo-proyecto .w {
+        margin:0 auto;
+    }
+    #proximo-proyecto .next {
+        padding:3.25rem 2.25rem;
+    }
+    #proximo-proyecto .next h2 {
+        font-size:2.5rem;
+        margin-bottom:1.625rem;
+    }
+    #proximo-proyecto .next .btn {
+        display:inline-block;
+        padding:1.0625rem 1.875rem;
+        font-size:1.25rem;
+    }
+    /*--------------*/
+    /*--|proyecto|--*/
+    /*--------------*/
+    #proyectos {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-27px;
+        padding:2rem 2.5rem 3.25rem;
+    }
+    #proyectos .w {
+        margin:0 auto;
+    }
+    #proyectos h2 {
+        font-size:1.75rem;
+    }
+    #proyectos .lista-proyectos {
+        grid-template-columns:1fr 1fr;
+        gap:1.375rem;
+        margin-top:1.75rem;
+    }
+    #proyectos .pr-top {
+        flex:1 0 6.5rem;
+        font-size:2.6rem;
+    }
+    #proyectos .pr-t h3 {
+        font-size:1.1rem;
+    }
+    #proyectos .pr-b {
+        padding:.65rem 1rem .75rem;
+    }
+    #proyectos .pr-b > b {
+        font-size:.95rem;
+    }
+    #proyectos .pr-b ul {
+        font-size:.95rem;
+    }
+    #proyectos .pr-b .btn {
+        padding:.4rem 1.3rem;
+        font-size:.95rem;
+    }
+    #proyectos .pr:last-child {
+        grid-template-columns:9rem 1fr;
+    }
+    #proyectos .pr:last-child .pr-top {
+        font-size:3.25rem;
+    }
+    #proyectos .pr:last-child .pr-t {
+        padding:.7rem 1.125rem;
+    }
+    #proyectos .pr:last-child .pr-b {
+        column-gap:1.125rem;
+        padding:.65rem 1.125rem .85rem;
+    }
+    /*---------------*/
+    /*--|servicios|--*/
+    /*---------------*/
+    #inicio-servicios .w > h2 {
+        font-size:1.8rem;
+        margin-bottom:2rem;
+    }
+    #inicio-servicios .srv {
+        grid-template-columns:repeat(6,1fr);
+        gap:2.5rem 1.75rem;
+    }
+    #inicio-servicios .srv-i:nth-child(4) {
+        grid-column:2 / span 2;
+    }
+    #inicio-servicios .srv-i:nth-child(5) {
+        grid-column:4 / span 2;
+    }
+    #inicio-servicios .srv-i h3 {
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        min-height:2.6em;
+        font-size:1.1rem;
+        margin-bottom:.75rem;
+    }
+    #inicio-servicios .srv-img {
+        aspect-ratio:5/4;
+        font-size:3rem;
+        border-radius:.375rem;
+    }
+    #inicio-servicios .srv-i p {
+        margin-top:.75rem;
+        font-size:.95rem;
+    }
+    /*----------------*/
+    /*--|contactame|--*/
+    /*----------------*/
+    #inicio-contacto .big {
+        font-size:clamp(2.8rem,5.5vw,3.2rem);
+        line-height:1.2;
+    }
+    #inicio-contacto .cont {
+        margin-top:3.25rem;
+    }
+    #inicio-contacto .cinfo {
+        grid-template-columns:repeat(2,1fr);
+        gap:1.375rem;
+        width:calc(100vw - 5rem);
+        margin-left:calc((100% - 100vw)/2 + 2.5rem);
+    }
+    #inicio-contacto .ci:nth-child(1) {
+        grid-column:1 / -1;
+    }
+    #inicio-contacto .ci {
+        gap:1.125rem;
+        padding:1.375rem 1.5rem;
+    }
+    #inicio-contacto .ico {
+        width:3.5rem;
+        height:3.5rem;
+        font-size:1.35rem;
+    }
+    #inicio-contacto .ci b {
+        font-size:1.15rem;
+    }
+    #inicio-contacto .ci small {
+        font-size:1rem;
+        white-space:normal;
+        overflow-wrap:anywhere;
+    }
+    #inicio-contacto .ci:nth-child(1) small,
+    #inicio-contacto .ci:nth-child(3) small {
+        white-space:normal;
+    }
+    #inicio-contacto .ci-social .ico {
+        font-size:1.45rem;
+    }
+    /*-------------*/
+    /*--|chatbot|--*/
+    /*-------------*/
+    .asis{
+        right:calc(1.125rem + env(safe-area-inset-right,0px));
+        bottom:calc(1.125rem + env(safe-area-inset-bottom,0px));
+        gap:.65rem;
+    }
+    .bot-fab{
+        width:3.7rem;
+        height:3.7rem;
+        font-size:2rem;
+    }
+    .bot-tip{
+        padding:.55rem .95rem;
+        font-size:.95rem;
+    }
+    .chat{
+        right:calc(1.125rem + env(safe-area-inset-right,0px));
+        bottom:calc(5.75rem + env(safe-area-inset-bottom,0px));
+        width:min(25rem,calc(100vw - 2.25rem));
+        height:min(38rem,calc(100vh - 8.25rem));
+        height:min(38rem,calc(100dvh - 8.25rem));
+    }
+    .chat-h{
+        gap:.8rem;
+        padding:.9rem 1rem;
+    }
+    .chat-h .ic{
+        font-size:2.2rem;
+    }
+    .chat-h p{
+        font-size:.92rem;
+        line-height:1.3;
+    }
+    .chat-x{
+        width:2.2rem;
+        height:2.2rem;
+        font-size:1.05rem;
+    }
+    .chat-log{
+        padding:1rem;
+        gap:.65rem;
+    }
+    .msg{
+        max-width:90%;
+        padding:.6rem .85rem;
+        font-size:1rem;
+        line-height:1.45;
+    }
+    .chat-opts{
+        max-height:min(12rem,26%);
+        padding:0 .9rem .9rem;
+        gap:.5rem;
+    }
+    .opt-t{
+        padding:.75rem 0 .35rem;
+        font-size:.88rem;
+    }
+    .opt-h{
+        padding:.65rem 0 .35rem;
+    }
+    .opt-h span{
+        font-size:.9rem;
+    }
+    .opt-back{
+        padding:.25rem .8rem;
+        font-size:.85rem;
+    }
+    .opt{
+        padding:.55rem .85rem;
+        font-size:.92rem;
+    }
+    /*-------------------*/
+    /*--|pie_de_pagina|--*/
+    /*-------------------*/
+    footer {
+        padding:3.25rem 2.5rem 0;
+        font-size:1rem;
+    }
+    footer .fw {
+        grid-template-columns:repeat(3,1fr);
+        gap:2.75rem 2.25rem;
+    }
+    footer .fcol {
+        min-width:0;
+    }
+    footer .fcol h4 {
+        margin:0 0 .875rem;
+        font-size:1.1rem;
+    }
+    footer .fcol ul {
+        gap:.6875rem;
+    }
+    footer .fcol a, footer .fcol span {
+        overflow-wrap:anywhere;
+    }
+    footer .fbot {
+        margin:2.75rem auto 0;
+        padding:1.5rem 0;
+        font-size:.95rem;
+    }
+}
