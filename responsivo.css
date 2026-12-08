@@ -242,6 +242,22 @@
     #proyectos .pr-t h3 {
         font-size:.95rem;
     }
+    #proyectos .pr-acc {
+        display:grid;
+        grid-template-columns:1fr auto auto;
+        gap:0.5rem;
+    }
+    #proyectos .pr-b .pr-acc .btn {
+        align-self:stretch;
+        text-align:center;
+    }
+    #proyectos .pr-st {
+        display:contents;
+    }
+    #proyectos .pr-st span:nth-child(3) {
+        grid-column:1;
+        justify-self:start;
+    }
     #proyectos .pr:last-child {
         grid-column:auto;
         display:flex;
@@ -274,10 +290,10 @@
         grid-column:auto;
         margin:0 0 0.45rem 1rem;
     }
-    #proyectos .pr:last-child .pr-b .btn {
+    #proyectos .pr:last-child .pr-acc {
         grid-column:auto;
         grid-row:auto;
-        align-self:center;
+        align-self:stretch;
     }
     /*---------------*/
     /*--|servicios|--*/
@@ -1322,6 +1338,49 @@
     #proyectos .pr-t h3 {
         font-size:1rem;
     }
+    #proyectos .pr-acc {
+        display:grid;
+        grid-template-columns:minmax(273px, 1fr) max-content;
+        grid-template-rows:auto auto;
+        column-gap:0.75rem;
+        row-gap:0.5rem;
+    }
+    #proyectos .pr-b .pr-acc .btn {
+        grid-column:1;
+        grid-row:1;
+        width:calc(100% - 2.5rem);
+        min-width:273px;
+        max-width:100%;
+        box-sizing:border-box;
+        justify-self:start;
+        text-align:center;
+    }
+    #proyectos .pr-st {
+        display:grid;
+        grid-column:1 / -1;
+        grid-row:1 / span 2;
+        grid-template-columns:max-content max-content 1fr;
+        grid-template-rows:auto auto;
+        align-content:start;
+        column-gap:0.5rem;
+        row-gap:0.5rem;
+        width:100%;
+    }
+    #proyectos .pr-st span:nth-child(1) {
+        grid-column:3;
+        grid-row:1;
+        justify-self:end;
+    }
+    #proyectos .pr-st span:nth-child(2) {
+        grid-column:1;
+        grid-row:2;
+        justify-self:start;
+    }
+    #proyectos .pr-st span:nth-child(3) {
+        grid-column:2;
+        grid-row:2;
+        justify-self:start;
+    }
     #proyectos .pr:last-child {
         grid-column:auto;
         display:flex;
@@ -1354,10 +1413,10 @@
         grid-column:auto;
         margin:0 0 0.45rem 1rem;
     }
-    #proyectos .pr:last-child .pr-b .btn {
+    #proyectos .pr:last-child .pr-acc {
         grid-column:auto;
         grid-row:auto;
-        align-self:center;
+        align-self:stretch;
     }
     /*---------------*/
     /*--|servicios|--*/
@@ -2477,6 +2536,22 @@
     }
     #proyectos .pr-b {
         padding:0.5rem 0.7rem 0.6rem;
+    }
+    #proyectos .pr-acc {
+        flex-direction:column;
+        align-items:stretch;
+        gap:0.5rem;
+    }
+    #proyectos .pr-b .pr-acc .btn {
+        align-self:stretch;
+        text-align:center;
+    }
+    #proyectos .pr-st {
+        gap:0.4rem;
+    }
+    #proyectos .pr-st span {
+        flex:1;
+        justify-content:center;
     }
     #proyectos .pr:last-child {
         grid-template-columns:6.5rem 1fr;
@@ -3622,6 +3697,22 @@
     }
     #proyectos .pr-b {
         padding:0.55rem 0.8rem 0.65rem;
+    }
+    #proyectos .pr-acc {
+        flex-direction:column;
+        align-items:stretch;
+        gap:0.5rem;
+    }
+    #proyectos .pr-b .pr-acc .btn {
+        align-self:stretch;
+        text-align:center;
+    }
+    #proyectos .pr-st {
+        gap:0.4rem;
+    }
+    #proyectos .pr-st span {
+        flex:1;
+        justify-content:center;
     }
     #proyectos .pr:last-child {
         grid-template-columns:7rem 1fr;
