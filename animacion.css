@@ -449,77 +449,83 @@ nav.open ul li:nth-child(6) {
 @keyframes habilidadesSube {
     from {
         opacity: 0;
-        transform: translateY(1.25rem);
+        transform:translateY(1.25rem);
     }
 }
 @keyframes habilidadesTarjeta {
     from {
         opacity: 0;
-        transform: translateY(1.5rem) scale(.95);
+        transform:translateY(1.5rem) scale(.95);
     }
 }
 @keyframes habilidadesEtiqueta {
     from {
         opacity: 0;
-        transform: translateY(.5rem) scale(.8);
+        transform:translateY(.5rem) scale(.8);
     }
 }
 #habilidades h2 {
-    animation: habilidadesSube .7s ease-out 2.3s backwards;
+    animation:habilidadesSube .7s ease-out 2.3s backwards;
 }
 #habilidades .card {
-    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
-    animation: habilidadesTarjeta .8s cubic-bezier(.22, 1, .36, 1) var(--d) backwards;
+    transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    animation:habilidadesTarjeta .8s cubic-bezier(.22, 1, .36, 1) var(--d) backwards;
 }
 #habilidades .card:nth-child(1) {
-    --d: 2.45s;
+    --d:2.45s;
 }
 #habilidades .card:nth-child(2) {
-    --d: 2.65s;
+    --d:2.65s;
 }
 #habilidades .card:nth-child(3) {
-    --d: 2.85s;
+    --d:2.85s;
+}
+#habilidades .card:nth-child(4) {
+    --d:3.05s;
 }
 #habilidades .card h3 {
-    animation: habilidadesSube .6s ease-out calc(var(--d) + .25s) backwards;
+    animation:habilidadesSube .6s ease-out calc(var(--d) + .25s) backwards;
 }
 #habilidades .tags span {
-    transition: transform .25s ease, border-color .25s ease, color .25s ease;
-    animation: habilidadesEtiqueta .5s cubic-bezier(.22, 1, .36, 1)
+    transition:transform .25s ease, border-color .25s ease, color .25s ease;
+    animation:habilidadesEtiqueta .5s cubic-bezier(.22, 1, .36, 1)
         calc(var(--d) + .4s + var(--i) * .08s) backwards;
 }
 #habilidades .tags span:nth-child(1) {
-    --i: 0;
+    --i:0;
 }
 #habilidades .tags span:nth-child(2) {
-    --i: 1;
+    --i:1;
 }
 #habilidades .tags span:nth-child(3) {
-    --i: 2;
+    --i:2;
 }
 #habilidades .tags span:nth-child(4) {
-    --i: 3;
+    --i:3;
 }
 #habilidades .tags span:nth-child(5) {
-    --i: 4;
+    --i:4;
 }
 #habilidades .tags span:nth-child(6) {
-    --i: 5;
+    --i:5;
 }
 #habilidades .card:hover {
-    transform: translateY(-4px);
-    border-color: var(--ac);
-    box-shadow: 0 .75rem 1.5rem rgba(185, 168, 255, .25);
+    transform:translateY(-4px);
+    border-color:var(--ac);
+    box-shadow:0 .75rem 1.5rem rgba(185, 168, 255, .25);
 }
 #habilidades .tags span:hover {
-    transform: translateY(-2px);
-    border-color: var(--ac);
-    color: var(--ac);
+    transform:translateY(-2px);
+    border-color:var(--ac);
+    color:var(--ac);
+}
+#habilidades .card-proxima .tags span:hover {
+    transform:translateY(calc(-0.8rem - 2px));
 }
 @media (prefers-reduced-motion: reduce) {
     #habilidades, #habilidades * {
-        animation: none !important;
-        transition-duration: .01ms !important;
+        animation:none !important;
+        transition-duration:.01ms !important;
     }
 }
 /*--------------------------------*/
