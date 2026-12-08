@@ -217,3 +217,6 @@ auto();
     add('bot', '¡Hola! Soy el asistente virtual del portafolio del ingeniero Juan Felipe. Elige un tema y toca la pregunta que quieras resolver: te contaré qué hace el ingeniero y cómo puede ayudarte.');
     menuPrincipal(false);
 })();
+//----------------------------//
+//--|funcionalidad_proyecto|--//
+//----------------------------//
