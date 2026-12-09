@@ -249,28 +249,15 @@
         gap:1rem;
         margin-top:1rem;
     }
+    #proyectos .pr:not(:last-child) {
+        min-height:0;
+    }
     #proyectos .pr-top {
         flex:1 0 4.5rem;
         font-size:2rem;
     }
     #proyectos .pr-t h3 {
         font-size:.95rem;
-    }
-    #proyectos .pr-acc {
-        display:grid;
-        grid-template-columns:1fr auto auto;
-        gap:0.5rem;
-    }
-    #proyectos .pr-b .pr-acc .btn {
-        align-self:stretch;
-        text-align:center;
-    }
-    #proyectos .pr-st {
-        display:contents;
-    }
-    #proyectos .pr-st span:nth-child(3) {
-        grid-column:1;
-        justify-self:start;
     }
     #proyectos .pr:last-child {
         grid-column:auto;
@@ -303,8 +290,9 @@
     #proyectos .pr:last-child .pr-b ul {
         grid-column:auto;
         margin:0 0 0.45rem 1rem;
+        height:auto;
     }
-    #proyectos .pr:last-child .pr-acc {
+    #proyectos .pr:last-child .pr-b .btn {
         grid-column:auto;
         grid-row:auto;
         align-self:stretch;
@@ -1359,55 +1347,15 @@
         gap:1.125rem;
         margin-top:1.125rem;
     }
+    #proyectos .pr:not(:last-child) {
+        min-height:0;
+    }
     #proyectos .pr-top {
         flex:1 0 5rem;
         font-size:2.2rem;
     }
     #proyectos .pr-t h3 {
         font-size:1rem;
-    }
-    #proyectos .pr-acc {
-        display:grid;
-        grid-template-columns:minmax(273px, 1fr) max-content;
-        grid-template-rows:auto auto;
-        column-gap:0.75rem;
-        row-gap:0.5rem;
-    }
-    #proyectos .pr-b .pr-acc .btn {
-        grid-column:1;
-        grid-row:1;
-        width:calc(100% - 2.5rem);
-        min-width:273px;
-        max-width:100%;
-        box-sizing:border-box;
-        justify-self:start;
-        text-align:center;
-    }
-    #proyectos .pr-st {
-        display:grid;
-        grid-column:1 / -1;
-        grid-row:1 / span 2;
-        grid-template-columns:max-content max-content 1fr;
-        grid-template-rows:auto auto;
-        align-content:start;
-        column-gap:0.5rem;
-        row-gap:0.5rem;
-        width:100%;
-    }
-    #proyectos .pr-st span:nth-child(1) {
-        grid-column:3;
-        grid-row:1;
-        justify-self:end;
-    }
-    #proyectos .pr-st span:nth-child(2) {
-        grid-column:1;
-        grid-row:2;
-        justify-self:start;
-    }
-    #proyectos .pr-st span:nth-child(3) {
-        grid-column:2;
-        grid-row:2;
-        justify-self:start;
     }
     #proyectos .pr:last-child {
         grid-column:auto;
@@ -1440,8 +1388,9 @@
     #proyectos .pr:last-child .pr-b ul {
         grid-column:auto;
         margin:0 0 0.45rem 1rem;
+        height:auto;
     }
-    #proyectos .pr:last-child .pr-acc {
+    #proyectos .pr:last-child .pr-b .btn {
         grid-column:auto;
         grid-row:auto;
         align-self:stretch;
@@ -2569,6 +2518,9 @@
         gap:1rem;
         margin-top:1.25rem;
     }
+    #proyectos .pr:not(:last-child) {
+        min-height:0;
+    }
     #proyectos .pr-top {
         flex:1 0 5rem;
         font-size:2rem;
@@ -2578,26 +2530,6 @@
     }
     #proyectos .pr-b {
         padding:0.5rem 0.7rem 0.6rem;
-    }
-    #proyectos .pr-acc {
-        display:flex;
-        flex-direction:column;
-        align-items:stretch;
-        gap:0.5rem;
-    }
-    #proyectos .pr-b .pr-acc .btn {
-        width:100%;
-        align-self:stretch;
-        text-align:center;
-    }
-    #proyectos .pr-st {
-        display:flex;
-        align-items:center;
-        gap:0.4rem;
-    }
-    #proyectos .pr-st span {
-        flex:1;
-        justify-content:center;
     }
     #proyectos .pr:last-child {
         grid-template-columns:6.5rem 1fr;
@@ -3735,7 +3667,7 @@
         clear:both;
         width:100%;
         margin-top:-27px;
-        padding:1.75rem 1.75rem 2.5rem;
+        padding:1.5rem 2rem 2.5rem;
     }
     #proyectos .w {
         margin:0 auto;
@@ -3745,38 +3677,21 @@
     }
     #proyectos .lista-proyectos {
         grid-template-columns:1fr 1fr;
-        gap:1.125rem;
-        margin-top:1.5rem;
+        gap:1rem;
+        margin-top:1.25rem;
+    }
+    #proyectos .pr:not(:last-child) {
+        min-height:0;
     }
     #proyectos .pr-top {
-        flex:1 0 5.5rem;
+        flex:1 0 5.2rem;
         font-size:2.2rem;
     }
     #proyectos .pr-t h3 {
         font-size:1rem;
     }
     #proyectos .pr-b {
-        padding:0.55rem 0.8rem 0.65rem;
-    }
-    #proyectos .pr-acc {
-        display:flex;
-        flex-direction:column;
-        align-items:stretch;
-        gap:0.5rem;
-    }
-    #proyectos .pr-b .pr-acc .btn {
-        width:100%;
-        align-self:stretch;
-        text-align:center;
-    }
-    #proyectos .pr-st {
-        display:flex;
-        align-items:center;
-        gap:0.4rem;
-    }
-    #proyectos .pr-st span {
-        flex:1;
-        justify-content:center;
+        padding:0.5rem 0.8rem 0.6rem;
     }
     #proyectos .pr:last-child {
         grid-template-columns:7rem 1fr;
@@ -3785,11 +3700,11 @@
         font-size:2.8rem;
     }
     #proyectos .pr:last-child .pr-t {
-        padding:0.6rem 0.9rem;
+        padding:0.55rem 0.9rem;
     }
     #proyectos .pr:last-child .pr-b {
         column-gap:0.9rem;
-        padding:0.55rem 0.9rem 0.75rem;
+        padding:0.5rem 0.9rem 0.7rem;
     }
     /*---------------*/
     /*--|servicios|--*/
@@ -5016,71 +4931,31 @@
         clear:both;
         width:100%;
         margin-top:-27px;
-        padding:2rem 2.5rem 3rem;
+        padding:1.5rem 2.5rem 2.5rem;
     }
     #proyectos .w {
         margin:0 auto;
     }
     #proyectos h2 {
-        font-size:1.65rem;
+        font-size:1.625rem;
     }
     #proyectos .lista-proyectos {
         grid-template-columns:1fr 1fr;
-        gap:1.25rem;
-        margin-top:1.625rem;
+        gap:1rem;
+        margin-top:1.5rem;
+    }
+    #proyectos .pr:not(:last-child) {
+        min-height:0;
     }
     #proyectos .pr-top {
-        flex:1 0 6rem;
-        font-size:2.4rem;
+        flex:1 0 5.4rem;
+        font-size:2.2rem;
     }
     #proyectos .pr-t h3 {
-        font-size:1.05rem;
-    }
-    #proyectos .pr-b {
-        padding:0.6rem 0.9rem 0.7rem;
-    }
-    #proyectos .pr-b > b {
-        font-size:.92rem;
-    }
-    #proyectos .pr-b ul {
-        font-size:.9rem;
-    }
-    #proyectos .pr-b .btn {
-        padding:0.35rem 1.2rem;
-        font-size:.92rem;
-    }
-    #proyectos .pr-acc {
-        display:flex;
-        flex-direction:column;
-        align-items:stretch;
-        gap:0.5rem;
-    }
-    #proyectos .pr-b .pr-acc .btn {
-        width:100%;
-        align-self:stretch;
-        text-align:center;
-    }
-    #proyectos .pr-st {
-        display:flex;
-        align-items:center;
-        gap:0.4rem;
-    }
-    #proyectos .pr-st span {
-        flex:1;
-        justify-content:center;
-    }
-    #proyectos .pr:last-child {
-        grid-template-columns:8rem 1fr;
+        font-size:1rem;
     }
     #proyectos .pr:last-child .pr-top {
         font-size:3rem;
-    }
-    #proyectos .pr:last-child .pr-t {
-        padding:0.65rem 1rem;
-    }
-    #proyectos .pr:last-child .pr-b {
-        column-gap:1rem;
-        padding:0.6rem 1rem 0.8rem;
     }
     /*---------------*/
     /*--|servicios|--*/
@@ -6225,71 +6100,54 @@
         clear:both;
         width:100%;
         margin-top:-27px;
-        padding:2rem 2.5rem 3.25rem;
+        padding:2.25rem 3rem 3.5rem;
     }
     #proyectos .w {
         margin:0 auto;
     }
     #proyectos h2 {
-        font-size:1.75rem;
+        font-size:1.875rem;
     }
     #proyectos .lista-proyectos {
         grid-template-columns:1fr 1fr;
-        gap:1.375rem;
-        margin-top:1.75rem;
+        gap:1.5rem;
+        margin-top:2rem;
+    }
+    #proyectos .pr:not(:last-child) {
+        min-height:0;
     }
     #proyectos .pr-top {
-        flex:1 0 6.5rem;
-        font-size:2.6rem;
+        flex:1 0 7rem;
+        font-size:2.8rem;
     }
     #proyectos .pr-t h3 {
-        font-size:1.1rem;
+        font-size:1.15rem;
     }
     #proyectos .pr-b {
-        padding:.65rem 1rem .75rem;
+        padding:.7rem 1.1rem .8rem;
     }
     #proyectos .pr-b > b {
-        font-size:.95rem;
+        font-size:1rem;
     }
     #proyectos .pr-b ul {
-        font-size:.95rem;
+        font-size:1rem;
     }
     #proyectos .pr-b .btn {
-        padding:.4rem 1.3rem;
-        font-size:.95rem;
-    }
-    #proyectos .pr-acc {
-        display:flex;
-        flex-direction:column;
-        align-items:stretch;
-        gap:0.5rem;
-    }
-    #proyectos .pr-b .pr-acc .btn {
-        width:100%;
-        align-self:stretch;
-        text-align:center;
-    }
-    #proyectos .pr-st {
-        display:flex;
-        align-items:center;
-        gap:0.4rem;
-    }
-    #proyectos .pr-st span {
-        flex:1;
-        justify-content:center;
+        padding:.45rem 1.4rem;
+        font-size:1rem;
     }
     #proyectos .pr:last-child {
-        grid-template-columns:9rem 1fr;
+        grid-template-columns:10rem 1fr;
     }
     #proyectos .pr:last-child .pr-top {
-        font-size:3.25rem;
+        font-size:3.5rem;
     }
     #proyectos .pr:last-child .pr-t {
-        padding:.7rem 1.125rem;
+        padding:.75rem 1.25rem;
     }
     #proyectos .pr:last-child .pr-b {
-        column-gap:1.125rem;
-        padding:.65rem 1.125rem .85rem;
+        column-gap:1.25rem;
+        padding:.7rem 1.25rem .9rem;
     }
     /*---------------*/
     /*--|servicios|--*/
