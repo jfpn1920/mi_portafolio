@@ -67,10 +67,6 @@ carEl.addEventListener('touchend', e => {
 ir(0);
 auto();
 auto();
-//----------------------------//
-//--|funcionalidad_proyecto|--//
-//----------------------------//
-
 //---------------------------//
 //--|funcionalidad_chatbot|--//
 //---------------------------//
