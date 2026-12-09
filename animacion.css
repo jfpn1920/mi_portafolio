@@ -393,14 +393,6 @@ nav.open ul li:nth-child(6) {
         transform: translateY(1.5rem) scale(.92);
     }
 }
-@keyframes fotoDegradado {
-    from {
-        background-position: 0% 50%;
-    }
-    to {
-        background-position: 100% 50%;
-    }
-}
 @keyframes fotoZoom {
     from {
         transform: scale(1.2);
@@ -413,11 +405,11 @@ nav.open ul li:nth-child(6) {
     }
 }
 #sobre-mi .foto {
-    background-size: 200% 200%;
     transition: transform .35s ease, box-shadow .35s ease;
-    animation: fotoEntrada .9s cubic-bezier(.22, 1, .36, 1) 1.3s backwards, fotoDegradado 10s ease-in-out infinite alternate;
+    animation: fotoEntrada .9s cubic-bezier(.22, 1, .36, 1) 1.3s backwards;
 }
 #sobre-mi .foto img {
+    transform-origin: center top;
     transition: transform .6s ease;
     animation: fotoZoom 1.4s cubic-bezier(.22, 1, .36, 1) 1.3s backwards;
 }
