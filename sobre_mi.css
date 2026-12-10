@@ -445,13 +445,37 @@ nav .svg-inline--fa {
     text-align:justify;
     hyphens:auto;
 }
-#proyecto-de-grado p + p {
-    margin-top:0.75rem;
+#proyecto-de-grado .desarrollo {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:justify;
+    gap:0.5rem 0.75rem;
+    margin-top:1.25rem;
 }
-#proyecto-de-grado p a {
+#proyecto-de-grado h4 {
+    margin:0;
     color:var(--ac);
-    font-weight:600;
-    text-decoration:underline;
+    font-size:1rem;
+    text-align:center;
+}
+#proyecto-de-grado .herramientas {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:0.5rem;
+    margin:0;
+    padding:0;
+    list-style:none;
+}
+#proyecto-de-grado .herramientas li {
+    padding:0.5rem 1rem;
+    background:color-mix(in srgb,var(--ac) 12%,transparent);
+    border:1px solid color-mix(in srgb,var(--ac) 30%,transparent);
+    border-radius:0.3125rem;
+    color:var(--ac);
+    font-size:0.95rem;
+    font-weight:500;
 }
 #proyecto-de-grado .btn {
     display:block;

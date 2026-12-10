@@ -511,6 +511,17 @@
         font-size:0.95rem;
         text-align:justify;
     }
+    #proyecto-de-grado .desarrollo {
+        gap:0.5rem 0.625rem;
+        margin-top:1rem;
+    }
+    #proyecto-de-grado h4 {
+        font-size:0.95rem;
+    }
+    #proyecto-de-grado .herramientas li {
+        padding:0.4rem 0.75rem;
+        font-size:0.85rem;
+    }
     #proyecto-de-grado .btn {
         margin-top:1rem;
         padding:0.75rem 1rem;
@@ -1598,6 +1609,17 @@
     #proyecto-de-grado p {
         font-size:1rem;
         text-align:justify;
+    }
+    #proyecto-de-grado .desarrollo {
+        gap:0.5rem 0.6875rem;
+        margin-top:1.125rem;
+    }
+    #proyecto-de-grado h4 {
+        font-size:1rem;
+    }
+    #proyecto-de-grado .herramientas li {
+        padding:0.45rem 0.875rem;
+        font-size:0.9rem;
     }
     #proyecto-de-grado .btn {
         margin-top:1.125rem;
@@ -3884,6 +3906,9 @@
         font-size:1.05rem;
         text-align:justify;
     }
+    #proyecto-de-grado .desarrollo {
+        margin-top:1.375rem;
+    }
     #proyecto-de-grado .btn {
         margin-top:1.375rem;
         padding:0.9375rem 1.5rem;
@@ -5124,6 +5149,9 @@
         font-size:1.1rem;
         text-align:justify;
     }
+    #proyecto-de-grado .desarrollo {
+        margin-top:1.5rem;
+    }
     #proyecto-de-grado .btn {
         margin-top:1.5rem;
         padding:1rem 1.5rem;
@@ -6301,6 +6329,9 @@
     #proyecto-de-grado p {
         font-size:1.15rem;
         text-align:justify;
+    }
+    #proyecto-de-grado .desarrollo {
+        margin-top:1.625rem;
     }
     #proyecto-de-grado .btn {
         margin-top:1.625rem;
