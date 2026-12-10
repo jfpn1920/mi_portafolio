@@ -46,11 +46,15 @@ slides.forEach((_, k) => {
 });
 function ir(n) {
     i = (n + slides.length) % slides.length;
-    slides.forEach((s, k) => s.classList.toggle('on', k === i));
+    slides.forEach((s, k) => {
+        s.classList.toggle('on', k === i);
+        s.setAttribute('aria-hidden', k !== i);
+    });
     [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i));
 }
 function auto() {
     clearInterval(t);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     t = setInterval(() => ir(i + 1), TIEMPO);
 }
 document.getElementById('prev').onclick = () => { ir(i - 1); auto(); };

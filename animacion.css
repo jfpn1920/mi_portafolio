@@ -233,6 +233,7 @@ nav.open ul li:nth-child(6) {
 /*------------------------*/
 .car {
     --tiempo: 4s;
+    animation: carEntrada .8s cubic-bezier(.22, 1, .36, 1) .35s backwards;
 }
 @keyframes carEntrada {
     from {
@@ -272,30 +273,13 @@ nav.open ul li:nth-child(6) {
         opacity: 0;
     }
 }
-@keyframes textoEntrada {
-    from {
-        transform: translateY(1.25rem);
-        opacity: 0;
-    }
-}
-@keyframes degradadoMov {
-    from {
-        background-position: 0% 50%;
-    }
-    to {
-        background-position: 100% 50%;
-    }
-}
 @keyframes progresoPunto {
     from {
-        background-size: 0% 100%;
+        transform: scaleX(0);
     }
     to {
-        background-size: 100% 100%;
+        transform: scaleX(1);
     }
-}
-.car {
-    animation: carEntrada .8s cubic-bezier(.22, 1, .36, 1) .35s backwards;
 }
 #prev {
     animation: flechaIzq .6s ease-out 1s backwards;
@@ -309,20 +293,17 @@ nav.open ul li:nth-child(6) {
 .dots button {
     animation: puntoPop .4s cubic-bezier(.34, 1.56, .64, 1) backwards;
 }
-.dots button:nth-child(1) { 
-    animation-delay: 1.15s; 
+.dots button:nth-child(1) {
+    animation-delay: 1.15s;
 }
-.dots button:nth-child(2) { 
-    animation-delay: 1.22s; 
+.dots button:nth-child(2) {
+    animation-delay: 1.22s;
 }
-.dots button:nth-child(3) { 
-    animation-delay: 1.29s; 
+.dots button:nth-child(3) {
+    animation-delay: 1.29s;
 }
-.dots button:nth-child(4) { 
-    animation-delay: 1.36s; 
-}
-.dots button:nth-child(5) { 
-    animation-delay: 1.43s; 
+.dots button:nth-child(4) {
+    animation-delay: 1.36s;
 }
 .car .slide {
     transition: opacity 0s linear .8s;
@@ -330,17 +311,6 @@ nav.open ul li:nth-child(6) {
 .car .slide.on {
     z-index: 1;
     transition: opacity .8s ease;
-}
-.slide.on h1 {
-    animation: textoEntrada .7s cubic-bezier(.22, 1, .36, 1) .2s backwards;
-}
-.slide.on p {
-    animation: textoEntrada .7s cubic-bezier(.22, 1, .36, 1) .4s backwards;
-}
-.car .slide {
-    background-size: 200% 200%;
-    background-position: 0% 50%;
-    animation: degradadoMov 14s ease-in-out infinite alternate;
 }
 .arr {
     transition: background .25s ease, transform .25s ease, box-shadow .25s ease;
@@ -359,6 +329,8 @@ nav.open ul li:nth-child(6) {
     transform: translateY(-50%) scale(.94);
 }
 .car .dots button {
+    position: relative;
+    overflow: hidden;
     border-radius: 999px;
     transition: width .35s ease, transform .25s ease;
 }
@@ -367,11 +339,14 @@ nav.open ul li:nth-child(6) {
 }
 .car .dots button.on {
     width: 1.75rem;
-    background-color: transparent;
-    background-image: linear-gradient(var(--dk), var(--dk));
-    background-repeat: no-repeat;
-    background-position: left center;
-    background-size: 0% 100%;
+    background: transparent;
+}
+.car .dots button.on::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--dk);
+    transform-origin: left center;
     animation: progresoPunto var(--tiempo) linear forwards;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -380,8 +355,9 @@ nav.open ul li:nth-child(6) {
         transition-duration: .01ms !important;
         transition-delay: 0s !important;
     }
-    .car .dots button.on {
-        background-size: 100% 100%;
+    .car .dots button.on::after {
+        animation: none;
+        transform: none;
     }
 }
 /*------------------------*/
