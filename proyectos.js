@@ -785,39 +785,109 @@ document.addEventListener('DOMContentLoaded', function () {
     //------------------------------//
     var contenidoPagina2 = `
         <div class="card pc">
-            <div class="logo">⚙️</div>
-            <h3>Acelerador de Procesos</h3>
+            <div class="logo">❓</div>
+            <h3>Proyectos reservados</h3>
             <div class="pc-body">
-                <h4>Detalles del proyecto</h4>
+                <h4>Desarrollo web</h4>
                 <ul>
-                    <li>Registro de procesos con prioridad y estado</li>
-                    <li>Tiempo estimado en minutos por proceso</li>
-                    <li>5 arreglos con capacidad para 10 procesos</li>
-                    <li>Eliminación reorganizando los registros</li>
+                    <li>Espacio reservado para proyectos web</li>
+                    <li>Sitios web modernos</li>
+                    <li>Próximamente más detalles</li>
                 </ul>
                 <div class="tech">
-                    <small>Lenguaje de programación</small>
-                    <b>Java</b>
+                    <small>Tecnologías</small>
+                    <b>Ninguna tecnología</b>
                 </div>
-                <a class="btn" href="https://github.com/jfpn1920/acelerador_de_procesos" target="_blank">Ver proyecto</a>
+                <a class="btn" href="#">Próximamente</a>
             </div>
         </div>
         <div class="card pc">
-            <div class="logo">💰</div>
-            <h3>Abono salarial</h3>
+            <div class="logo">❓</div>
+            <h3>Proyectos reservados</h3>
+            <div class="pc-body">
+                <h4>Desarrollo de juegos</h4>
+                <ul>
+                    <li>Espacio reservado para videojuegos</li>
+                    <li>Creación de juegos retro</li>
+                    <li>Próximamente más detalles</li>
+                </ul>
+                <div class="tech">
+                    <small>Herramientas</small>
+                    <b>Ninguna tecnología</b>
+                </div>
+                <a class="btn" href="#">Próximamente</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">📇</div>
+            <h3>Agenda de Contactos</h3>
             <div class="pc-body">
                 <h4>Detalles del proyecto</h4>
                 <ul>
-                    <li>Registro de empleados con salario base y tipo de abono</li>
-                    <li>Cálculo del salario final</li>
-                    <li>8 arreglos con capacidad para 10 registros</li>
-                    <li>Resumen con abonos pendientes, pagados y cancelados</li>
+                    <li>Contactos con nombre, teléfono y correo</li>
+                    <li>3 arreglos con capacidad para 20 contactos</li>
+                    <li>Búsqueda de contactos por nombre</li>
+                    <li>Consulta de la información completa de cada contacto</li>
                 </ul>
                 <div class="tech">
                     <small>Lenguaje de programación</small>
+                    <b>PSeInt</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/agenda_de_contactos" target="_blank">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">🏆</div>
+            <h3>Acumulador de puntos</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Participantes con categoría, fecha y observación</li>
+                    <li>Niveles: bronce, plata, oro y platino</li>
+                    <li>7 listas paralelas para organizar los datos</li>
+                    <li>Estadísticas: acumulado, promedio, mayor y menor puntaje</li>
+                </ul>
+                <div class="tech">
+                    <small>Lenguaje de programación</small>
+                    <b>Python</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/acumulador_de_puntos" target="_blank">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">🐠</div>
+            <h3>Acuario Virtual</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de animales y sus datos</li>
+                    <li>Edición de información mediante ID</li>
+                    <li>Listado y búsqueda de animales</li>
+                    <li>Eliminación y reorganización de registros</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Java</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/acuario_virtual" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">🔠</div>
+            <h3>Acrónimos Personales</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Generación automática de acrónimos</li>
+                    <li>Registro y edición de acrónimos</li>
+                    <li>Búsqueda y listado de registros</li>
+                    <li>Resumen de estados y longitudes</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
                     <b>Visual Basic .NET</b>
                 </div>
-                <a class="btn" href="https://github.com/jfpn1920/abono_salarial" target="_blank">Ver proyecto</a>
+                <a class="btn" href="https://github.com/jfpn1920/acronimos_personales" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
             </div>
         </div>
         <div class="card pc">
@@ -856,74 +926,144 @@ document.addEventListener('DOMContentLoaded', function () {
         </div>
         <div class="card pc">
             <div class="logo">📅</div>
-            <h3>Agenda de Citas</h3>
+            <h3>Agenda de Eventos</h3>
             <div class="pc-body">
                 <h4>Detalles del proyecto</h4>
                 <ul>
-                    <li>Citas con cliente, fecha, hora y motivo</li>
-                    <li>Capacidad para 100 citas en arreglos paralelos</li>
-                    <li>Consulta del detalle completo de cada cita</li>
-                    <li>Eliminación con confirmación y reorganización de datos</li>
+                    <li>Registro de eventos y sus datos</li>
+                    <li>Edición y eliminación de eventos</li>
+                    <li>Búsqueda y listado de eventos</li>
+                    <li>Consulta de detalles de cada evento</li>
                 </ul>
                 <div class="tech">
-                    <small>Lenguaje de programación</small>
+                    <small>Tecnologías</small>
                     <b>PSeInt</b>
                 </div>
-                <a class="btn" href="https://github.com/jfpn1920/agenda_de_citas" target="_blank">Ver proyecto</a>
+                <a class="btn" href="https://github.com/jfpn1920/agenda_de_eventos" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
             </div>
         </div>
         <div class="card pc">
-            <div class="logo">🚗</div>
-            <h3>Acumulador de kilómetros</h3>
+            <div class="logo">💰</div>
+            <h3>Acumulador de Ventas</h3>
             <div class="pc-body">
                 <h4>Detalles del proyecto</h4>
                 <ul>
-                    <li>Recorridos con conductor, placa, origen y destino</li>
-                    <li>Kilómetros recorridos con valores decimales</li>
-                    <li>9 listas paralelas para organizar los datos</li>
-                    <li>Estadísticas: acumulado, promedio, mayor y menor recorrido</li>
+                    <li>Registro de ventas y cálculo de importes</li>
+                    <li>Edición y eliminación de registros</li>
+                    <li>Búsqueda y listado de ventas</li>
+                    <li>Estadísticas de ventas acumuladas y promedios</li>
                 </ul>
                 <div class="tech">
-                    <small>Lenguaje de programación</small>
+                    <small>Tecnologías</small>
                     <b>Python</b>
                 </div>
-                <a class="btn" href="https://github.com/jfpn1920/acumulador_de_kilometros" target="_blank">Ver proyecto</a>
+                <a class="btn" href="https://github.com/jfpn1920/acumulador_de_ventas" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
             </div>
         </div>
         <div class="card pc">
-            <div class="logo">🚘</div>
-            <h3>Acceso Vehicular</h3>
+            <div class="logo">🔄</div>
+            <h3>Adaptador de Formatos</h3>
             <div class="pc-body">
                 <h4>Detalles del proyecto</h4>
                 <ul>
-                    <li>Registro de vehículos con placa, marca, modelo y color</li>
-                    <li>Propietario, tipo de vehículo y hora de entrada</li>
-                    <li>7 arreglos con capacidad para 10 vehículos</li>
-                    <li>Búsqueda por ID y eliminación con reorganización de datos</li>
+                    <li>Registro de formatos y datos de archivos</li>
+                    <li>Edición y eliminación de registros</li>
+                    <li>Búsqueda y listado de formatos</li>
+                    <li>Organización de registros mediante arreglos</li>
                 </ul>
                 <div class="tech">
-                    <small>Lenguaje de programación</small>
+                    <small>Tecnologías</small>
                     <b>Java</b>
                 </div>
-                <a class="btn" href="https://github.com/jfpn1920/acceso_vehicular" target="_blank">Ver proyecto</a>
+                <a class="btn" href="https://github.com/jfpn1920/adaptador_de_formatos" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
             </div>
         </div>
         <div class="card pc">
-            <div class="logo">🏘️</div>
-            <h3>Acceso Residencial</h3>
+            <div class="logo">📋</div>
+            <h3>Acta Electrónica</h3>
             <div class="pc-body">
                 <h4>Detalles del proyecto</h4>
                 <ul>
-                    <li>Registro de accesos con documento, vivienda y vehículo</li>
-                    <li>Horas de entrada y salida de cada persona</li>
-                    <li>10 arreglos con capacidad para 10 accesos</li>
-                    <li>Resumen por tipo de persona y estado del acceso</li>
+                    <li>Registro de actas y datos de reuniones</li>
+                    <li>Edición y eliminación de registros</li>
+                    <li>Búsqueda y listado de actas</li>
+                    <li>Resumen de actas según su estado</li>
                 </ul>
                 <div class="tech">
-                    <small>Lenguaje de programación</small>
+                    <small>Tecnologías</small>
                     <b>Visual Basic .NET</b>
                 </div>
-                <a class="btn" href="https://github.com/jfpn1920/acceso_residencial" target="_blank">Ver proyecto</a>
+                <a class="btn" href="https://github.com/jfpn1920/acta_electronica" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">❓</div>
+            <h3>Proyectos reservados</h3>
+            <div class="pc-body">
+                <h4>Desarrollo web</h4>
+                <ul>
+                    <li>Espacio reservado para proyectos web</li>
+                    <li>Sitios web modernos</li>
+                    <li>Próximamente más detalles</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Ninguna tecnología</b>
+                </div>
+                <a class="btn" href="#">Próximamente</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">❓</div>
+            <h3>Proyectos reservados</h3>
+            <div class="pc-body">
+                <h4>Desarrollo de juegos</h4>
+                <ul>
+                    <li>Espacio reservado para videojuegos</li>
+                    <li>Creación de juegos retro</li>
+                    <li>Próximamente más detalles</li>
+                </ul>
+                <div class="tech">
+                    <small>Herramientas</small>
+                    <b>Ninguna tecnología</b>
+                </div>
+                <a class="btn" href="#">Próximamente</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">📅</div>
+            <h3>Agenda de Exámenes</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de exámenes con sus datos</li>
+                    <li>Edición y eliminación de exámenes</li>
+                    <li>Búsqueda y listado de exámenes</li>
+                    <li>Consulta de información y detalles de los exámenes</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>PSeInt</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/agenda_de_examenes" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">✈️</div>
+            <h3>Administrador de Aerolíneas</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de vuelos con información de aerolíneas y aviones</li>
+                    <li>Edición y eliminación de vuelos registrados</li>
+                    <li>Búsqueda y consulta de información de vuelos</li>
+                    <li>Listado de vuelos y estadísticas según sus estados</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Python</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/administrador_de_aerolineas" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
             </div>
         </div>
     `;
