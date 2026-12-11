@@ -1354,6 +1354,135 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
         </div>
     `;
+    //------------------------------//
+    //--|contenido_de_la_pagina_4|--//
+    //------------------------------//
+    var contenidoPagina4 = `
+        <div class="card pc">
+            <div class="logo">📝</div>
+            <h3>Agenda de Tareas</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de tareas con asignación automática de ID</li>
+                    <li>Edición y actualización de tareas registradas</li>
+                    <li>Eliminación de tareas y reorganización de registros</li>
+                    <li>Listado de tareas y consulta de sus detalles</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>PSeInt</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/agenda_de_tareas" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">📚</div>
+            <h3>Administrador de Asignaturas</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de asignaturas con asignación automática de ID</li>
+                    <li>Edición y actualización de datos de asignaturas</li>
+                    <li>Eliminación de asignaturas con confirmación</li>
+                    <li>Búsqueda y listado de asignaturas con estadísticas académicas</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Python</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/administrador_de_asignaturas" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">👥</div>
+            <h3>Aforador de Visitantes</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de visitantes con asignación automática de ID</li>
+                    <li>Edición y actualización de datos de visitantes</li>
+                    <li>Listado de visitantes con sus datos registrados</li>
+                    <li>Búsqueda y eliminación de visitantes mediante su identificador</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Java</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/aforador_de_visitantes" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">🧮</div>
+            <h3>Adivinanza de Operaciones</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de partidas con operaciones matemáticas y niveles de dificultad</li>
+                    <li>Evaluación de respuestas y asignación de puntos según el nivel</li>
+                    <li>Edición, búsqueda y eliminación de partidas registradas</li>
+                    <li>Listado de partidas y estadísticas de resultados y puntuaciones</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Visual Basic .NET</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/adivinanza_de_operaciones" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">❓</div>
+            <h3>Proyectos reservados</h3>
+            <div class="pc-body">
+                <h4>Desarrollo web</h4>
+                <ul>
+                    <li>Espacio reservado para proyectos web</li>
+                    <li>Sitios web modernos</li>
+                    <li>Próximamente más detalles</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>Ninguna tecnología</b>
+                </div>
+                <a class="btn" href="#">Próximamente</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">❓</div>
+            <h3>Proyectos reservados</h3>
+            <div class="pc-body">
+                <h4>Desarrollo de juegos</h4>
+                <ul>
+                    <li>Espacio reservado para videojuegos</li>
+                    <li>Creación de juegos retro</li>
+                    <li>Próximamente más detalles</li>
+                </ul>
+                <div class="tech">
+                    <small>Herramientas</small>
+                    <b>Ninguna tecnología</b>
+                </div>
+                <a class="btn" href="#">Próximamente</a>
+            </div>
+        </div>
+        <div class="card pc">
+            <div class="logo">📝</div>
+            <h3>Agenda Personal</h3>
+            <div class="pc-body">
+                <h4>Detalles del proyecto</h4>
+                <ul>
+                    <li>Registro de actividades con asignación automática de ID</li>
+                    <li>Edición y actualización de los datos de cada actividad</li>
+                    <li>Búsqueda y consulta de actividades mediante su identificador</li>
+                    <li>Listado y eliminación de actividades con reorganización de registros</li>
+                </ul>
+                <div class="tech">
+                    <small>Tecnologías</small>
+                    <b>PSeInt</b>
+                </div>
+                <a class="btn" href="https://github.com/jfpn1920/agenda_personal" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+            </div>
+        </div>
+    `;
     //-----------------------------------//
     //--|marcar_la_pagina_seleccionada|--//
     //-----------------------------------//
@@ -1393,6 +1522,14 @@ document.addEventListener('DOMContentLoaded', function () {
             selTipo.value = 'todos';
             selTec.value = 'todos';
             listaLenguajes.innerHTML = contenidoPagina3;
+            lista.style.display = 'none';
+            listaLenguajes.style.display = 'grid';
+        }
+        else if (numero === 4) {
+            selCat.value = 'todos';
+            selTipo.value = 'todos';
+            selTec.value = 'todos';
+            listaLenguajes.innerHTML = contenidoPagina4;
             lista.style.display = 'none';
             listaLenguajes.style.display = 'grid';
         }
