@@ -1449,6 +1449,9 @@ nav.open ul li:nth-child(6) {
     animation: pp-recuadro .9s cubic-bezier(.2,.8,.3,1.1) 1.2s backwards;
     transition: transform .3s ease, box-shadow .3s ease;
 }
+#proximo-proyecto .pp-img i {
+    animation: pp-icono .8s ease-out 1.5s backwards;
+}
 #proximo-proyecto .pp-txt h3:not(.pp-sub) {
     animation: pp-texto .7s ease-out 1.6s backwards;
 }
@@ -1464,8 +1467,12 @@ nav.open ul li:nth-child(6) {
 }
 #proximo-proyecto .pp-tec span:nth-child(1) { animation-delay: 2.2s; }
 #proximo-proyecto .pp-tec span:nth-child(2) { animation-delay: 2.35s; }
+#proximo-proyecto .pp-tec span:nth-child(3) { animation-delay: 2.5s; }
+#proximo-proyecto .pp-tec span:nth-child(4) { animation-delay: 2.65s; }
+#proximo-proyecto .pp-tec span:nth-child(5) { animation-delay: 2.8s; }
+#proximo-proyecto .pp-tec span:nth-child(6) { animation-delay: 2.95s; }
 #proximo-proyecto .btn {
-    animation: pp-boton .7s cubic-bezier(.2,.8,.3,1.2) 2.55s backwards;
+    animation: pp-boton .7s cubic-bezier(.2,.8,.3,1.2) 3.15s backwards;
     transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
 }
 #proximo-proyecto .pp-img:hover {
@@ -1490,6 +1497,10 @@ nav.open ul li:nth-child(6) {
     from { opacity: 0; transform: translateY(20px) scale(.94); }
     to   { opacity: 1; transform: translateY(0) scale(1); }
 }
+@keyframes pp-icono {
+    from { opacity: 0; transform: scale(.5) rotate(-15deg); }
+    to   { opacity: 1; transform: scale(1) rotate(0); }
+}
 @keyframes pp-texto {
     from { opacity: 0; transform: translateY(14px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -1505,6 +1516,7 @@ nav.open ul li:nth-child(6) {
 @media (prefers-reduced-motion: reduce) {
     #proximo-proyecto h2,
     #proximo-proyecto .pp-img,
+    #proximo-proyecto .pp-img i,
     #proximo-proyecto .pp-txt h3,
     #proximo-proyecto .pp-txt p,
     #proximo-proyecto .pp-tec span,

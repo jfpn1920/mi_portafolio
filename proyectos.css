@@ -219,6 +219,10 @@ nav .svg-inline--fa {
     border-radius:0.3125rem;
     font-size:4rem;
 }
+#proximo-proyecto .pp-img i {
+    color:var(--dk);
+    font-size:5rem;
+}
 #proximo-proyecto .pp-txt h3 {
     color:var(--ac);
     font-size:1.05rem;
