@@ -196,9 +196,9 @@
     #habilidades .card-proxima .tags span {
         transform:translateY(-0.1rem);
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
+    /*-----------------------*/
+    /*--|proximos_proyecto|--*/
+    /*-----------------------*/
     #proximo-proyecto {
         float:none;
         width:100%;
@@ -693,14 +693,17 @@
         margin-bottom:1rem;
         font-size:3rem;
     }
+    #proximo-proyecto .pp-img i {
+        font-size:4rem;
+    }
     #proximo-proyecto .pp-txt h3 {
         font-size:1rem;
-        text-align: center;
+        text-align:center;
     }
     #proximo-proyecto .pp-txt p {
         margin-top:0.625rem;
         font-size:0.85rem;
-        text-align: justify;
+        text-align:justify;
     }
     #proximo-proyecto .pp-txt .pp-sub {
         margin-top:1rem;
@@ -1296,9 +1299,9 @@
     #habilidades .card-proxima .tags span {
         transform:translateY(-0.1rem);
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
+    /*-----------------------*/
+    /*--|proximos_proyecto|--*/
+    /*-----------------------*/
     #proximo-proyecto {
         float:none;
         width:100%;
@@ -1791,6 +1794,9 @@
         min-height:14rem;
         margin-bottom:1.25rem;
         font-size:3.5rem;
+    }
+    #proximo-proyecto .pp-img i {
+        font-size:4.5rem;
     }
     #proximo-proyecto .pp-txt h3 {
         font-size:1.0625rem;
@@ -2462,9 +2468,9 @@
     #habilidades .card-proxima .tags span {
         transform:translateY(-0.6rem);
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
+    /*-----------------------*/
+    /*--|proximos_proyecto|--*/
+    /*-----------------------*/
     #proximo-proyecto {
         float:none;
         width:100%;
@@ -2928,6 +2934,9 @@
         min-height:16rem;
         margin-bottom:1.5rem;
         font-size:3.75rem;
+    }
+    #proximo-proyecto .pp-img i {
+        font-size:4.75rem;
     }
     #proximo-proyecto .pp-txt h3 {
         font-size:1.1rem;
@@ -3610,9 +3619,9 @@
     #habilidades .card-proxima .tags span {
         transform:translateY(-0.6rem);
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
+    /*-----------------------*/
+    /*--|proximos_proyecto|--*/
+    /*-----------------------*/
     #proximo-proyecto {
         float:none;
         width:100%;
@@ -4081,6 +4090,9 @@
         min-height:18rem;
         margin-bottom:1.625rem;
         font-size:4rem;
+    }
+    #proximo-proyecto .pp-img i {
+        font-size:5rem;
     }
     #proximo-proyecto .pp-txt h3 {
         font-size:1.2rem;
@@ -4863,9 +4875,9 @@
     #habilidades .card-proxima .tags span {
         transform:translateY(-1.3rem);
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
+    /*-----------------------*/
+    /*--|proximos_proyecto|--*/
+    /*-----------------------*/
     #proximo-proyecto {
         float:none;
         width:100%;
@@ -5327,6 +5339,9 @@
         min-height:19rem;
         margin-bottom:1.75rem;
         font-size:4rem;
+    }
+    #proximo-proyecto .pp-img i {
+        font-size:5rem;
     }
     #proximo-proyecto .pp-txt h3 {
         font-size:1.25rem;
@@ -6018,9 +6033,9 @@
     #habilidades .card-proxima .tags span {
         transform:translateY(-1.5rem);
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
+    /*-----------------------*/
+    /*--|proximos_proyecto|--*/
+    /*-----------------------*/
     #proximo-proyecto {
         float:none;
         width:100%;
@@ -6501,6 +6516,9 @@
         min-height:20rem;
         margin-bottom:1.875rem;
         font-size:4.5rem;
+    }
+    #proximo-proyecto .pp-img i {
+        font-size:5.5rem;
     }
     #proximo-proyecto .pp-txt h3 {
         font-size:1.35rem;
