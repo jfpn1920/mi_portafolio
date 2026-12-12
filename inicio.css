@@ -379,9 +379,9 @@ nav .svg-inline--fa {
 #habilidades .card-proxima .tags span {
     transform:translateY(-0.8rem);
 }
-/*-----------------------------*/
-/*--|estilo_proximo_proyecto|--*/
-/*-----------------------------*/
+/*------------------------------*/
+/*--|estilo_proximos_proyecto|--*/
+/*------------------------------*/
 #proximo-proyecto .next {
     text-align:center;
     padding:2.75rem 1.25rem;
