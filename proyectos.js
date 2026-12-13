@@ -779,7 +779,24 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         else if (selCat.value === 'juegos') {
             var contenidoJuegos = `
-                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
+                <div class="card pc">
+                    <div class="logo">🏛️</div>
+                    <h3>Historia de Cartagena de Indias</h3>
+                    <div class="pc-body">
+                        <h4>Desarrollo de juegos</h4>
+                        <ul>
+                            <li>historia unica de la ciudad</li>
+                            <li>muchas aventuras</li>
+                            <li>misterios por resolver</li>
+                            <li>modalidad o historias diferentes</li>
+                        </ul>
+                        <div class="tech">
+                            <small>Herramientas</small>
+                            <b>GameMaker Studio 2, Piskel</b>
+                        </div>
+                        <a class="btn" href="https://github.com/jfpn1920/historia_de_cartagena_de_indias" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+                </div>
             `;
             listaLenguajes.innerHTML = contenidoJuegos;
             lista.style.display = 'none';
@@ -1484,11 +1501,28 @@ document.addEventListener('DOMContentLoaded', function () {
             lista.style.display = 'none';
             listaLenguajes.style.display = 'grid';
         }
-        else if (selTipo.value === 'Videojuego') {
-            var contenidoVideojuego = `
-                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
+        else if (selTipo.value === 'Historias') {
+            var contenidoHistorias = `
+                <div class="card pc">
+                    <div class="logo">🏛️</div>
+                    <h3>Historia de Cartagena de Indias</h3>
+                    <div class="pc-body">
+                        <h4>Desarrollo de juegos</h4>
+                        <ul>
+                            <li>historia unica de la ciudad</li>
+                            <li>muchas aventuras</li>
+                            <li>misterios por resolver</li>
+                            <li>modalidad o historias diferentes</li>
+                        </ul>
+                        <div class="tech">
+                            <small>Herramientas</small>
+                            <b>GameMaker Studio 2, Piskel</b>
+                        </div>
+                        <a class="btn" href="https://github.com/jfpn1920/historia_de_cartagena_de_indias" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+                </div>
             `;
-            listaLenguajes.innerHTML = contenidoVideojuego;
+            listaLenguajes.innerHTML = contenidoHistorias;
             lista.style.display = 'none';
             listaLenguajes.style.display = 'grid';
         }
@@ -2221,12 +2255,29 @@ document.addEventListener('DOMContentLoaded', function () {
             lista.style.display = 'none';
             listaLenguajes.style.display = 'grid';
         }
-        else if (selTec.value === 'Videojuegos') {
+        else if (selTec.value === 'GameMaker Studio 2') {
             selTipo.value = 'todos';
-            var contenidoVideojuegos = `
-                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
+            var contenidoGameMaker = `
+                <div class="card pc">
+                    <div class="logo">🏛️</div>
+                    <h3>Historia de Cartagena de Indias</h3>
+                    <div class="pc-body">
+                        <h4>Desarrollo de juegos</h4>
+                        <ul>
+                            <li>historia unica de la ciudad</li>
+                            <li>muchas aventuras</li>
+                            <li>misterios por resolver</li>
+                            <li>modalidad o historias diferentes</li>
+                        </ul>
+                        <div class="tech">
+                            <small>Herramientas</small>
+                            <b>GameMaker Studio 2, Piskel</b>
+                        </div>
+                        <a class="btn" href="https://github.com/jfpn1920/historia_de_cartagena_de_indias" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
+                    </div>
+                </div>
             `;
-            listaLenguajes.innerHTML = contenidoVideojuegos;
+            listaLenguajes.innerHTML = contenidoGameMaker;
             lista.style.display = 'none';
             listaLenguajes.style.display = 'grid';
         }
