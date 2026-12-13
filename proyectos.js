@@ -2253,6 +2253,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var btnNext = document.querySelector('#ppag .pag-next');
     var totalPaginas = botones.length;
     var paginaActual = 1;
+    var contenidoPagina1 = lista.innerHTML;
     //------------------------------//
     //--|contenido_de_la_pagina_2|--//
     //------------------------------//
@@ -2956,6 +2957,63 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
         </div>
     `;
+    //------------------------------------------//
+    //--|busqueda_global_de_barra_de_busqueda|--//
+    //------------------------------------------//
+    function buscarProyectos() {
+        var texto = busca.value.toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .trim();
+        if (texto === '') {
+            if (paginaActual === 1) {
+                lista.style.display = 'grid';
+                listaLenguajes.style.display = 'none';
+            }
+            else if (paginaActual === 2) {
+                listaLenguajes.innerHTML = contenidoPagina2;
+                lista.style.display = 'none';
+                listaLenguajes.style.display = 'grid';
+            }
+            else if (paginaActual === 3) {
+                listaLenguajes.innerHTML = contenidoPagina3;
+                lista.style.display = 'none';
+                listaLenguajes.style.display = 'grid';
+            }
+            else if (paginaActual === 4) {
+                listaLenguajes.innerHTML = contenidoPagina4;
+                lista.style.display = 'none';
+                listaLenguajes.style.display = 'grid';
+            }
+            return;
+        }
+        var paginas = [
+            contenidoPagina1,
+            contenidoPagina2,
+            contenidoPagina3,
+            contenidoPagina4
+        ];
+        var resultados = [];
+        paginas.forEach(function (contenido) {
+            var temporal = document.createElement('div');
+            temporal.innerHTML = contenido;
+            temporal.querySelectorAll('.pc').forEach(function (tarjeta) {
+                var contenidoTarjeta = tarjeta.textContent.toLowerCase()
+                    .normalize('NFD')
+                    .replace(/[\u0300-\u036f]/g, '')
+                    .trim();
+                if (contenidoTarjeta.includes(texto)) {
+                    resultados.push(tarjeta.outerHTML);
+                }
+            });
+        });
+        listaLenguajes.innerHTML = resultados.length > 0
+            ? resultados.join('')
+            : '<p class="pvacio">No se encontraron proyectos.</p>';
+        lista.style.display = 'none';
+        listaLenguajes.style.display = 'grid';
+    }
+    busca.addEventListener('input', buscarProyectos);
     //-----------------------------------//
     //--|marcar_la_pagina_seleccionada|--//
     //-----------------------------------//
@@ -2965,7 +3023,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (i + 1 === numero) {
                 boton.classList.add('activo');
                 boton.setAttribute('aria-current', 'page');
-            } 
+            }
             else {
                 boton.classList.remove('activo');
                 boton.removeAttribute('aria-current');
@@ -2978,10 +3036,13 @@ document.addEventListener('DOMContentLoaded', function () {
     //--|mostrar_contenido|--//
     //-----------------------//
     function irAPagina(numero) {
+        if (busca.value.trim() !== '') {
+            busca.value = '';
+        }
         if (numero === 1) {
             selCat.value = 'todos';
             selCat.dispatchEvent(new Event('change'));
-        } 
+        }
         else if (numero === 2) {
             selCat.value = 'todos';
             selTipo.value = 'todos';
@@ -3027,9 +3088,15 @@ document.addEventListener('DOMContentLoaded', function () {
             irAPagina(paginaActual + 1);
         }
     });
-    selCat.addEventListener('change', function () { marcarPagina(1); });
-    selTipo.addEventListener('change', function () { marcarPagina(1); });
-    selTec.addEventListener('change', function () { marcarPagina(1); });
+    selCat.addEventListener('change', function () {
+        marcarPagina(1);
+    });
+    selTipo.addEventListener('change', function () {
+        marcarPagina(1);
+    });
+    selTec.addEventListener('change', function () {
+        marcarPagina(1);
+    });
     marcarPagina(1);
 });
 //---------------------------//
