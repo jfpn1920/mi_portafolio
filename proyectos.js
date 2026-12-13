@@ -2286,7 +2286,28 @@ document.addEventListener('DOMContentLoaded', function () {
     selCat.addEventListener('change', cambiarCategoria);
     selTipo.addEventListener('change', cambiarTipo);
     selTec.addEventListener('change', cambiarTecnologia);
-    cambiarCategoria();
+    //-----------------------------------//
+    //--|cargar_filtro_desde_la_url|--//
+    //-----------------------------------//
+    var parametrosURL = new URLSearchParams(window.location.search);
+    var tecnologiaURL = parametrosURL.get('tec');
+    if (tecnologiaURL) {
+        var opcionTecnologia = Array.from(selTec.options).some(function (opcion) {
+            return opcion.value === tecnologiaURL;
+        });
+        if (opcionTecnologia) {
+            selCat.value = 'todos';
+            selTipo.value = 'todos';
+            selTec.value = tecnologiaURL;
+            cambiarTecnologia();
+        }
+        else {
+            cambiarCategoria();
+        }
+    }
+    else {
+        cambiarCategoria();
+    }
     buscar();
 });
 //----------------------------------------//
