@@ -779,7 +779,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         else if (selCat.value === 'juegos') {
             var contenidoJuegos = `
-
+                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
             `;
             listaLenguajes.innerHTML = contenidoJuegos;
             lista.style.display = 'none';
@@ -1478,7 +1478,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         else if (selTipo.value === 'Sitio web') {
             var contenidoSitioWeb = `
-
+                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
             `;
             listaLenguajes.innerHTML = contenidoSitioWeb;
             lista.style.display = 'none';
@@ -1486,7 +1486,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         else if (selTipo.value === 'Videojuego') {
             var contenidoVideojuego = `
-
+                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
             `;
             listaLenguajes.innerHTML = contenidoVideojuego;
             lista.style.display = 'none';
@@ -2224,7 +2224,7 @@ document.addEventListener('DOMContentLoaded', function () {
         else if (selTec.value === 'Videojuegos') {
             selTipo.value = 'todos';
             var contenidoVideojuegos = `
-
+                <p class="pvacio">Aún no hay proyectos de este tipo.</p>
             `;
             listaLenguajes.innerHTML = contenidoVideojuegos;
             lista.style.display = 'none';
