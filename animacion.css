@@ -1140,12 +1140,14 @@ nav.open ul li:nth-child(6) {
 #habilidades_parte_2 .card_parte_2:nth-child(1) { --b: 1.2s; }
 #habilidades_parte_2 .card_parte_2:nth-child(2) { --b: 1.5s; }
 #habilidades_parte_2 .card_parte_2:nth-child(3) { --b: 1.8s; }
+#habilidades_parte_2 .card_parte_2:nth-child(4) { --b: 2.1s; }
 #habilidades_parte_2 .tags_parte_2 span:nth-child(1) { --i: 1; }
 #habilidades_parte_2 .tags_parte_2 span:nth-child(2) { --i: 2; }
 #habilidades_parte_2 .tags_parte_2 span:nth-child(3) { --i: 3; }
 #habilidades_parte_2 .tags_parte_2 span:nth-child(4) { --i: 4; }
 #habilidades_parte_2 .tags_parte_2 span:nth-child(5) { --i: 5; }
 #habilidades_parte_2 .tags_parte_2 span:nth-child(6) { --i: 6; }
+
 #habilidades_parte_2 h2 {
     animation: mh-titulo .7s ease-out 1s backwards;
 }
