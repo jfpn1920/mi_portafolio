@@ -5974,6 +5974,11 @@
         width:100%;
         padding:2.5rem 2.5rem 2.75rem;
     }
+    #sobre-mi .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #sobre-mi .foto {
         margin-bottom:2rem;
     }
@@ -5984,6 +5989,7 @@
         font-size:1.25rem;
         margin-top:1.125rem;
     }
+
     /*---------------------*/
     /*--|mis_habilidades|--*/
     /*---------------------*/
