@@ -54,6 +54,14 @@
         gap:0.5rem;
         padding:0.6rem 0.875rem;
     }
+    .marca {
+        min-width:0;
+        gap:.5rem;
+    }
+    .marca img {
+        width:2.25rem;
+        height:2.25rem;
+    }
     nav b {
         min-width:0;
         font-size:1rem;
@@ -1158,6 +1166,14 @@
         width:100%;
         gap:0.6rem;
         padding:0.7rem 1rem;
+    }
+    .marca {
+        min-width:0;
+        gap:.55rem;
+    }
+    .marca img {
+        width:2.4rem;
+        height:2.4rem;
     }
     nav b {
         min-width:0;
@@ -2334,6 +2350,14 @@
         gap:0.75rem;
         padding:0.75rem 1.25rem;
     }
+    .marca {
+        min-width:0;
+        gap:0.6rem;
+    }
+    .marca img {
+        width:2.5rem;
+        height:2.5rem;
+    }
     nav b {
         min-width:0;
         font-size:1.15rem;
@@ -3473,6 +3497,14 @@
         width:100%;
         gap:0.875rem;
         padding:0.875rem 1.5rem;
+    }
+    .marca {
+        min-width:0;
+        gap:0.65rem;
+    }
+    .marca img {
+        width:2.625rem;
+        height:2.625rem;
     }
     nav b {
         min-width:0;
@@ -4730,6 +4762,14 @@
         gap:1rem;
         padding:0.9375rem 2rem;
     }
+    .marca {
+        min-width:0;
+        gap:0.7rem;
+    }
+    .marca img {
+        width:2.75rem;
+        height:2.75rem;
+    }
     nav b {
         min-width:0;
         font-size:1.3rem;
@@ -5889,6 +5929,14 @@
         width:100%;
         gap:1.125rem;
         padding:1rem 2.5rem;
+    }
+    .marca {
+        min-width:0;
+        gap:0.75rem;
+    }
+    .marca img {
+        width:2.875rem;
+        height:2.875rem;
     }
     nav b {
         min-width:0;

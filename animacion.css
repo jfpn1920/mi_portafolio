@@ -69,163 +69,163 @@ h1 {
 /*----------------------------------*/
 @keyframes navEntrada {
     from {
-        transform: translateY(-100%);
-        opacity: 0;
+        transform:translateY(-100%);
+        opacity:0;
     }
     to {
-        transform: translateY(0);
-        opacity: 1;
+        transform:translateY(0);
+        opacity:1;
     }
 }
 @keyframes itemEntrada {
     from {
-        transform: translateY(-.6rem);
-        opacity: 0;
+        transform:translateY(-.6rem);
+        opacity:0;
     }
     to {
-        transform: translateY(0);
-        opacity: 1;
+        transform:translateY(0);
+        opacity:1;
     }
 }
 @keyframes giroIcono {
     from {
-        transform: rotate(-90deg) scale(.4);
-        opacity: 0;
+        transform:rotate(-90deg) scale(.4);
+        opacity:0;
     }
     to {
-        transform: rotate(0) scale(1);
-        opacity: 1;
+        transform:rotate(0) scale(1);
+        opacity:1;
     }
 }
 @keyframes rebote {
     0%, 100% {
-        transform: translateY(0);
+        transform:translateY(0);
     }
     50% {
-        transform: translateY(.2em);
+        transform:translateY(.2em);
     }
 }
 nav {
-    animation: navEntrada .6s cubic-bezier(.22, 1, .36, 1) backwards;
+    animation:navEntrada .6s cubic-bezier(.22, 1, .36, 1) backwards;
 }
-nav b {
-    animation: itemEntrada .5s ease-out .2s backwards;
+.marca {
+    animation:itemEntrada .5s ease-out .2s backwards;
 }
 nav ul li {
-    animation: itemEntrada .5s ease-out backwards;
+    animation:itemEntrada .5s ease-out backwards;
 }
-nav ul li:nth-child(1) { 
-    animation-delay: .30s; 
+nav ul li:nth-child(1) {
+    animation-delay:.30s;
 }
-nav ul li:nth-child(2) { 
-    animation-delay: .38s; 
+nav ul li:nth-child(2) {
+    animation-delay:.38s;
 }
-nav ul li:nth-child(3) { 
-    animation-delay: .46s; 
+nav ul li:nth-child(3) {
+    animation-delay:.46s;
 }
-nav ul li:nth-child(4) { 
-    animation-delay: .54s; 
+nav ul li:nth-child(4) {
+    animation-delay:.54s;
 }
-nav ul li:nth-child(5) { 
-    animation-delay: .62s; 
+nav ul li:nth-child(5) {
+    animation-delay:.62s;
 }
-nav ul li:nth-child(6) { 
-    animation-delay: .70s; 
+nav ul li:nth-child(6) {
+    animation-delay:.70s;
 }
 #tema, #menu {
-    animation: itemEntrada .5s ease-out backwards;
+    animation:itemEntrada .5s ease-out backwards;
 }
 #tema {
-    animation-delay: .75s;
+    animation-delay:.75s;
 }
 #menu {
-    animation-delay: .85s;
+    animation-delay:.85s;
 }
 nav a {
-    transition: color .25s ease;
+    transition:color .25s ease;
 }
 nav ul a:not(.btn) {
-    position: relative;
+    position:relative;
 }
 nav ul a:not(.btn)::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -.25rem;
-    height: 2px;
-    border-radius: 2px;
-    background: var(--ac);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform .3s ease;
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:-.25rem;
+    height:2px;
+    border-radius:2px;
+    background:var(--ac);
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:transform .3s ease;
 }
 nav ul a:not(.btn):hover::after {
-    transform: scaleX(1);
+    transform:scaleX(1);
 }
 nav .btn {
-    transition: transform .2s ease, box-shadow .2s ease, opacity .2s ease;
+    transition:transform .2s ease, box-shadow .2s ease, opacity .2s ease;
 }
 nav .btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 .4rem .9rem rgba(185, 168, 255, .35);
+    transform:translateY(-2px);
+    box-shadow:0 .4rem .9rem rgba(185, 168, 255, .35);
 }
 nav .btn:hover .svg-inline--fa {
-    animation: rebote .8s ease-in-out infinite;
+    animation:rebote .8s ease-in-out infinite;
 }
 #tema, #menu {
-    transition: transform .2s ease, border-color .2s ease, background-color .2s ease;
+    transition:transform .2s ease, border-color .2s ease, background-color .2s ease;
 }
 #tema:hover, #menu:hover {
-    transform: scale(1.08);
-    border-color: var(--ac);
+    transform:scale(1.08);
+    border-color:var(--ac);
 }
 #tema:active, #menu:active {
-    transform: scale(.94);
+    transform:scale(.94);
 }
 #tema .ic-m, :root[data-theme="dark"] #tema .ic-s {
-    animation: giroIcono .45s ease-out;
+    animation:giroIcono .45s ease-out;
 }
 #menu svg {
-    transition: transform .35s ease;
+    transition:transform .35s ease;
 }
 #menu[aria-expanded="true"] svg {
-    transform: rotate(90deg);
+    transform:rotate(90deg);
 }
 nav ul {
-    transition: opacity .3s ease, transform .3s ease;
+    transition:opacity .3s ease, transform .3s ease;
 }
 @starting-style {
     nav.open ul {
-        opacity: 0;
-        transform: translateY(-.75rem);
+        opacity:0;
+        transform:translateY(-.75rem);
     }
 }
 nav.open ul li {
-    animation: itemEntrada .35s ease-out backwards;
+    animation:itemEntrada .35s ease-out backwards;
 }
-nav.open ul li:nth-child(1) { 
-    animation-delay: .05s; 
+nav.open ul li:nth-child(1) {
+    animation-delay:.05s;
 }
-nav.open ul li:nth-child(2) { 
-    animation-delay: .10s; 
+nav.open ul li:nth-child(2) {
+    animation-delay:.10s;
 }
-nav.open ul li:nth-child(3) { 
-    animation-delay: .15s; 
+nav.open ul li:nth-child(3) {
+    animation-delay:.15s;
 }
-nav.open ul li:nth-child(4) { 
-    animation-delay: .20s; 
+nav.open ul li:nth-child(4) {
+    animation-delay:.20s;
 }
-nav.open ul li:nth-child(5) { 
-    animation-delay: .25s; 
+nav.open ul li:nth-child(5) {
+    animation-delay:.25s;
 }
-nav.open ul li:nth-child(6) { 
-    animation-delay: .30s; 
+nav.open ul li:nth-child(6) {
+    animation-delay:.30s;
 }
 @media (prefers-reduced-motion: reduce) {
     nav, nav * {
-        animation: none !important;
-        transition-duration: .01ms !important;
+        animation:none !important;
+        transition-duration:.01ms !important;
     }
 }
 /*------------------------*/
