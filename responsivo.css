@@ -6221,6 +6221,11 @@
         width:100%;
         padding:3rem 2.5rem 0;
     }
+    #experiencia-laboral .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #experiencia-laboral h2 {
         margin-bottom:1.875rem;
         font-size:1.65rem;
@@ -6253,6 +6258,11 @@
         margin-top:-10px;
         padding:3rem 2.5rem 0;
     }
+    #mi-formacion .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #mi-formacion h2 {
         margin-bottom:1.875rem;
         font-size:1.65rem;
@@ -6278,6 +6288,11 @@
         margin-top:-10px;
         width:100%;
         padding:3rem 2.5rem 0;
+    }
+    #formacion-academica .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
     }
     #formacion-academica h2 {
         margin-bottom:1.875rem;
@@ -6305,6 +6320,11 @@
         margin-top:-5px;
         padding:3rem 2.5rem 0;
     }
+    #mas-alla-del-trabajo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #mas-alla-del-trabajo h2 {
         margin-bottom:1.875rem;
         font-size:1.65rem;
@@ -6331,6 +6351,11 @@
         margin-top:-5px;
         padding:3rem 2.5rem 0;
     }
+    #hacia-donde-voy .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #hacia-donde-voy h2 {
         margin-bottom:1.875rem;
         font-size:1.65rem;
@@ -6348,6 +6373,11 @@
         margin-top:-5px;
         width:100%;
         padding:3rem 2.5rem 0;
+    }
+    #proyecto-de-grado .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
     }
     #proyecto-de-grado h2 {
         margin-bottom:1.875rem;
@@ -6384,6 +6414,11 @@
         width:100%;
         padding:1.5rem 2.5rem 0;
         margin-bottom:2.75rem;
+    }
+    #habilidades_parte_2 .bloque_parte_2 {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
     }
     #habilidades_parte_2 h2 {
         margin-bottom:1.875rem;
