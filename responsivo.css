@@ -6589,6 +6589,11 @@
     /*----------------------*/
     /*--|proximo_proyecto|--*/
     /*----------------------*/
+    #proximo-proyecto .pp {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #proximo-proyecto h2 {
         margin-bottom:1.875rem;
         font-size:1.85rem;
