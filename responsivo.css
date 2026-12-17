@@ -6894,6 +6894,9 @@
         padding:3.5rem 0 0;
     }
     #contacto-encabezado .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
         box-sizing:border-box;
         padding:0 2.5rem;
     }
@@ -6919,7 +6922,8 @@
     }
     #contacto-info .bloque {
         width:100%;
-        max-width:100%;
+        max-width:none;
+        margin:0 auto;
         padding:0 2.5rem;
     }
     #contacto-info h3 {
