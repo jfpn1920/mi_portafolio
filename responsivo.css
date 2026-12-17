@@ -5989,7 +5989,6 @@
         font-size:1.25rem;
         margin-top:1.125rem;
     }
-
     /*---------------------*/
     /*--|mis_habilidades|--*/
     /*---------------------*/
@@ -6001,6 +6000,8 @@
         padding:0 2.5rem 3.25rem;
     }
     #habilidades .bloque {
+        width:100%;
+        max-width:none;
         margin:0 auto;
     }
     #habilidades h2 {
@@ -6048,6 +6049,8 @@
         padding:0 2.5rem 2.75rem;
     }
     #proximo-proyecto .w {
+        width:100%;
+        max-width:none;
         margin:0 auto;
     }
     #proximo-proyecto .next {
@@ -6073,6 +6076,8 @@
         padding:2.25rem 3rem 3.5rem;
     }
     #proyectos .w {
+        width:100%;
+        max-width:none;
         margin:0 auto;
     }
     #proyectos h2 {
@@ -6122,6 +6127,11 @@
     /*---------------*/
     /*--|servicios|--*/
     /*---------------*/
+    #inicio-servicios .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #inicio-servicios .w > h2 {
         font-size:1.8rem;
         margin-bottom:2rem;
@@ -6156,6 +6166,11 @@
     /*----------------*/
     /*--|contactame|--*/
     /*----------------*/
+    #inicio-contacto .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
     #inicio-contacto .big {
         font-size:clamp(2.8rem,5.5vw,3.2rem);
         line-height:1.2;
@@ -6993,6 +7008,9 @@
         font-size:1rem;
     }
     footer .fw {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
         grid-template-columns:repeat(3,1fr);
         gap:2.75rem 2.25rem;
     }
