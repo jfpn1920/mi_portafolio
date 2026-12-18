@@ -7909,7 +7909,416 @@
         padding:1.125rem 2rem;
         font-size:1.2rem;
     }
-
+    /*----------------------*/
+    /*--|proximo_proyecto|--*/
+    /*----------------------*/
+    #proximo-proyecto .pp {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #proximo-proyecto h2 {
+        margin-bottom:2rem;
+        font-size:1.95rem;
+    }
+    #proximo-proyecto .pp-img {
+        min-height:21rem;
+        margin-bottom:2rem;
+        font-size:4.75rem;
+    }
+    #proximo-proyecto .pp-img i {
+        font-size:5.75rem;
+    }
+    #proximo-proyecto .pp-txt h3 {
+        font-size:1.4rem;
+        text-align:center;
+    }
+    #proximo-proyecto .pp-txt p {
+        margin-top:1.125rem;
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    #proximo-proyecto .pp-txt .pp-sub {
+        margin-top:1.875rem;
+    }
+    #proximo-proyecto .pp-tec {
+        gap:.9375rem;
+        margin-top:1.375rem;
+    }
+    #proximo-proyecto .pp-tec span {
+        padding:.5rem 1.25rem;
+        font-size:1.1rem;
+    }
+    #proximo-proyecto .btn {
+        width:100%;
+        margin:1.875rem 0 0;
+        padding:1.125rem 1.625rem;
+        font-size:1.2rem;
+    }
+    /*--------------------------*/
+    /*--|proyectos_destacados|--*/
+    /*--------------------------*/
+    #proyectos-destacados {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:1.375rem;
+        padding:1.625rem 0 0;
+    }
+    #proyectos-destacados .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2.75rem;
+    }
+    #proyectos-destacados .fila {
+        display:block;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #proyectos-destacados h2 {
+        display:block;
+        width:100%;
+        margin:0 0 2rem;
+        font-size:1.95rem;
+        text-align:center;
+    }
+    #proyectos-destacados #pdestacados {
+        display:grid;
+        grid-template-columns:1fr;
+        width:100%;
+        gap:1.375rem;
+    }
+    #proyectos-destacados .pdest {
+        box-sizing:border-box;
+        width:100%;
+        gap:1.5rem;
+        padding:1.375rem 1.625rem;
+    }
+    #proyectos-destacados .pico {
+        width:3.375rem;
+        height:3.375rem;
+        font-size:1.7rem;
+    }
+    #proyectos-destacados .pdest b {
+        font-size:1.2rem;
+    }
+    #proyectos-destacados .pdest small {
+        font-size:1rem;
+    }
+    #proyectos-destacados .pdest .btn {
+        padding:.625rem 1.375rem;
+        font-size:1.05rem;
+    }
+    /*-----------------------*/
+    /*--|filtros_proyectos|--*/
+    /*-----------------------*/
+    #filtros-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:70px;
+        padding:0;
+    }
+    #filtros-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2.75rem;
+    }
+    #filtros-proyectos .fbar {
+        box-sizing:border-box;
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        align-items:stretch;
+        width:100%;
+        gap:1.5rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #filtros-proyectos .busca {
+        grid-column:1 / -1;
+        flex:none;
+        width:100%;
+    }
+    #filtros-proyectos .tipo {
+        flex:none;
+        width:100%;
+    }
+    #filtros-proyectos .tipo:nth-child(4) {
+        grid-column:1 / -1;
+    }
+    #filtros-proyectos .busca label,
+    #filtros-proyectos .tipo label {
+        font-size:1rem;
+    }
+    #filtros-proyectos .busca svg {
+        width:3.375rem;
+        padding:0 1.125rem;
+    }
+    #filtros-proyectos .busca input {
+        padding:1.125rem 1.0625rem 1.125rem 3.875rem;
+        font-size:1.1rem;
+    }
+    #filtros-proyectos .tipo select {
+        padding:1.0625rem 3.625rem 1.0625rem 1.0625rem;
+        font-size:1.1rem;
+    }
+    #lista-proyectos {
+        margin-top:3.5rem;
+    }
+    #plista-lenguajes {
+        margin-top:3.5rem;
+    }
+    /*-----------------------*/
+    /*--|contenido_ocultos|--*/
+    /*-----------------------*/
+    #plista-lenguajes {
+        box-sizing:border-box;
+        align-self:stretch;
+        grid-template-columns:repeat(2,1fr);
+        width:auto;
+        gap:1.625rem;
+        max-width:none;
+        margin-bottom:0;
+        margin-left:2.75rem;
+        margin-right:2.75rem;
+        padding:0;
+    }
+    #lista-proyectos:has(#plista[style*="none"]) {
+        display:none;
+    }
+    #plista-lenguajes .logo {
+        height:7.75rem;
+        font-size:3.375rem;
+    }
+    #plista-lenguajes .pc h3 {
+        padding:1.125rem 1.0625rem;
+        font-size:1.2rem;
+    }
+    #plista-lenguajes .pc-body {
+        padding:1.5rem 1.375rem 1.625rem;
+    }
+    #plista-lenguajes .pc-body h4 {
+        font-size:1.1rem;
+    }
+    #plista-lenguajes .pc-body ul {
+        font-size:1.05rem;
+    }
+    #plista-lenguajes .tech {
+        margin-top:1.5rem;
+        margin-bottom:1.5rem;
+    }
+    #plista-lenguajes .tech small {
+        font-size:1.1rem;
+    }
+    #plista-lenguajes .tech b {
+        font-size:1.05rem;
+    }
+    #plista-lenguajes .pc .btn {
+        padding:.9rem 1.0625rem;
+        font-size:1.15rem;
+    }
+    /*---------------------*/
+    /*--|lista_proyectos|--*/
+    /*---------------------*/
+    #lista-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        padding:0;
+    }
+    #lista-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2.75rem;
+    }
+    #lista-proyectos .pgrid {
+        box-sizing:border-box;
+        grid-template-columns:repeat(2,1fr);
+        width:100%;
+        gap:1.625rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #lista-proyectos .logo {
+        height:7.75rem;
+        font-size:3.375rem;
+    }
+    #lista-proyectos .pc h3 {
+        padding:1.125rem 1.0625rem;
+        font-size:1.2rem;
+    }
+    #lista-proyectos .pc-body {
+        padding:1.5rem 1.375rem 1.625rem;
+    }
+    #lista-proyectos .pc-body h4 {
+        font-size:1.1rem;
+    }
+    #lista-proyectos .pc-body ul {
+        font-size:1.05rem;
+    }
+    #lista-proyectos .tech {
+        margin-top:1.5rem;
+        margin-bottom:1.5rem;
+    }
+    #lista-proyectos .tech small {
+        font-size:1.1rem;
+    }
+    #lista-proyectos .tech b {
+        font-size:1.05rem;
+    }
+    #lista-proyectos .pc .btn {
+        padding:.9rem 1.0625rem;
+        font-size:1.15rem;
+    }
+    /*--------------------------*/
+    /*--|paginacion_proyectos|--*/
+    /*--------------------------*/
+    #paginacion-proyectos {
+        box-sizing:border-box;
+        align-self:stretch;
+        width:100%;
+        margin-top:2.75rem;
+        padding:0 0 3.75rem;
+    }
+    #paginacion-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 2.75rem;
+    }
+    #paginacion-proyectos .pag {
+        box-sizing:border-box;
+        width:100%;
+        gap:1.25rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #paginacion-proyectos .pag-btn {
+        width:3.625rem;
+        height:3.625rem;
+        font-size:1.2rem;
+    }
+    /*-------------------------*/
+    /*--|contacto_encabezado|--*/
+    /*-------------------------*/
+    #contacto-encabezado {
+        padding:3.75rem 0 0;
+    }
+    #contacto-encabezado .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+        box-sizing:border-box;
+        padding:0 2.75rem;
+    }
+    #contacto-encabezado .big {
+        gap:1.25rem;
+        font-size:3.6rem;
+        line-height:1.15;
+    }
+    #contacto-encabezado .bloque .sub {
+        max-width:100%;
+        margin:1rem auto 3rem;
+        font-size:1.25rem;
+        line-height:1.6;
+        text-align:justify;
+        text-align-last:center;
+        hyphens:auto;
+    }
+    /*-----------------------------*/
+    /*--|informacion_de_contacto|--*/
+    /*-----------------------------*/
+    #contacto-info {
+        margin-top:-4.5rem;
+    }
+    #contacto-info .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+        padding:0 2.75rem;
+    }
+    #contacto-info h3 {
+        margin-bottom:1.125rem;
+        font-size:1.6rem;
+        line-height:1.3;
+    }
+    #contacto-info > .w > .bloque > p {
+        margin-bottom:1.625rem;
+        font-size:1.05rem;
+        line-height:1.65;
+        text-align:justify;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ci {
+        gap:1.4rem;
+        margin-bottom:1.125rem;
+        padding:1.3rem 1.5rem;
+    }
+    #contacto-info .ci b {
+        font-size:1.1rem;
+    }
+    #contacto-info .ci small {
+        font-size:.95rem;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ico {
+        width:3.125rem;
+        height:3.125rem;
+    }
+    #contacto-info .ico svg {
+        width:1.25rem;
+        height:1.25rem;
+    }
+    #contacto-info .cvc .btn {
+        gap:.55rem;
+        padding:.65rem 1rem;
+        font-size:.95rem;
+    }
+    #contacto-info .cvc .btn svg {
+        width:1.0625rem;
+        height:1.0625rem;
+    }
+    #contacto-info .cdisp,
+    #contacto-info .credes {
+        margin-top:2rem;
+    }
+    #contacto-info h4 {
+        margin-bottom:.9rem;
+        font-size:1.05rem;
+    }
+    #contacto-info .pills {
+        gap:.7rem;
+    }
+    #contacto-info .pill {
+        padding:.7rem 1rem;
+        font-size:.95rem;
+    }
+    #contacto-info .soc {
+        gap:.8rem;
+    }
+    #contacto-info .soc a {
+        width:2.9rem;
+        height:2.9rem;
+    }
+    #contacto-info .soc svg {
+        width:1.35rem;
+        height:1.35rem;
+    }
+    #contacto-info ~ footer {
+        margin-top:3.75rem;
+    }
     /*-------------*/
     /*--|chatbot|--*/
     /*-------------*/
