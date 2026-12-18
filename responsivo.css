@@ -7534,6 +7534,382 @@
     #inicio-contacto .ci-social .ico {
         font-size:1.5rem;
     }
+    /*-------------------------*/
+    /*--|experiencia_laboral|--*/
+    /*-------------------------*/
+    #experiencia-laboral {
+        float:none;
+        clear:both;
+        margin-top:-35px;
+        width:100%;
+        padding:3.25rem 2.75rem 0;
+    }
+    #experiencia-laboral .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #experiencia-laboral h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #experiencia-laboral .lista {
+        gap:1.625rem;
+    }
+    #experiencia-laboral .card {
+        padding:1.875rem;
+    }
+    #experiencia-laboral .card h3 {
+        font-size:1.3rem;
+    }
+    #experiencia-laboral .card small {
+        font-size:1rem;
+    }
+    #experiencia-laboral .card ul {
+        margin-top:.8rem;
+        text-align:justify;
+        padding-left:1.75rem;
+        font-size:1.15rem;
+    }
+    /*------------------*/
+    /*--|mi_formacion|--*/
+    /*------------------*/
+    #mi-formacion {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-10px;
+        padding:3.25rem 2.75rem 0;
+    }
+    #mi-formacion .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #mi-formacion h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #mi-formacion .lista {
+        gap:1.625rem;
+    }
+    #mi-formacion .card {
+        padding:1.875rem;
+    }
+    #mi-formacion .card h3 {
+        font-size:1.3rem;
+    }
+    #mi-formacion .card small {
+        font-size:1rem;
+    }
+    /*----------------------------*/
+    /*--|mi_formacion_academica|--*/
+    /*----------------------------*/
+    #formacion-academica {
+        float:none;
+        clear:both;
+        margin-top:-10px;
+        width:100%;
+        padding:3.25rem 2.75rem 0;
+    }
+    #formacion-academica .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #formacion-academica h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #formacion-academica .lista {
+        gap:1.625rem;
+    }
+    #formacion-academica .card {
+        padding:1.875rem;
+    }
+    #formacion-academica .card h3 {
+        font-size:1.3rem;
+    }
+    #formacion-academica .card small {
+        font-size:1rem;
+    }
+    /*--------------------------*/
+    /*--|mas_alla_del_trabajo|--*/
+    /*--------------------------*/
+    #mas-alla-del-trabajo {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-5px;
+        padding:3.25rem 2.75rem 0;
+    }
+    #mas-alla-del-trabajo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #mas-alla-del-trabajo h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #mas-alla-del-trabajo p {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    #mas-alla-del-trabajo .tags {
+        gap:1.25rem;
+    }
+    #mas-alla-del-trabajo .tags span {
+        gap:.8rem;
+        padding:.5rem 1.25rem;
+        font-size:1.1rem;
+    }
+    /*---------------------*/
+    /*--|hacia_donde_voy|--*/
+    /*---------------------*/
+    #hacia-donde-voy {
+        float:none;
+        clear:both;
+        width:100%;
+        margin-top:-5px;
+        padding:3.25rem 2.75rem 0;
+    }
+    #hacia-donde-voy .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #hacia-donde-voy h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #hacia-donde-voy p {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    /*-----------------------*/
+    /*--|proyecto_de_grado|--*/
+    /*-----------------------*/
+    #proyecto-de-grado {
+        float:none;
+        clear:both;
+        margin-top:-5px;
+        width:100%;
+        padding:3.25rem 2.75rem 0;
+    }
+    #proyecto-de-grado .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #proyecto-de-grado h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #proyecto-de-grado .srv-img {
+        min-height:11.5rem;
+        margin-bottom:1.75rem;
+        font-size:3.8rem;
+    }
+    #proyecto-de-grado h3 {
+        font-size:1.3rem;
+        text-align:justify;
+    }
+    #proyecto-de-grado p {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    #proyecto-de-grado .desarrollo {
+        margin-top:1.75rem;
+    }
+    #proyecto-de-grado .btn {
+        margin-top:1.75rem;
+        padding:1.125rem 1.625rem;
+        font-size:1.2rem;
+    }
+    /*---------------------*/
+    /*--|mis_habilidades|--*/
+    /*---------------------*/
+    #habilidades_parte_2 {
+        float:none;
+        clear:both;
+        margin-top:-5px;
+        width:100%;
+        padding:1.625rem 2.75rem 0;
+        margin-bottom:3rem;
+    }
+    #habilidades_parte_2 .bloque_parte_2 {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #habilidades_parte_2 h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+    }
+    #habilidades_parte_2 .grid3_parte_2 {
+        gap:1.625rem;
+    }
+    #habilidades_parte_2 .card_parte_2 {
+        padding:1.875rem;
+    }
+    #habilidades_parte_2 .card_parte_2 h3 {
+        font-size:1.25rem;
+        text-align:justify;
+    }
+    #habilidades_parte_2 .tags_parte_2 {
+        gap:.8rem;
+    }
+    #habilidades_parte_2 .tags_parte_2 span {
+        padding:.5rem 1.25rem;
+        font-size:1.1rem;
+    }
+    /*------------------------------*/
+    /*--|por_que_trabajar_conmigo|--*/
+    /*------------------------------*/
+    #por-que-conmigo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:3rem 2.75rem 0;
+    }
+    #por-que-conmigo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #por-que-conmigo h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+        text-align:center;
+    }
+    #por-que-conmigo .it {
+        margin-top:1.625rem;
+    }
+    #por-que-conmigo .it b {
+        font-size:1.2rem;
+    }
+    #por-que-conmigo .it span {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    /*-----------------*/
+    /*--|como_cotizo|--*/
+    /*-----------------*/
+    #como-cotizo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:3rem 2.75rem 0;
+    }
+    #como-cotizo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #como-cotizo h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+        text-align:center;
+    }
+    #como-cotizo p {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    /*--------------------------*/
+    /*--|preguntas_frecuentes|--*/
+    /*--------------------------*/
+    #preguntas-frecuentes .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #preguntas-frecuentes {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:3.25rem 2.75rem 0;
+    }
+    #preguntas-frecuentes h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+        text-align:center;
+    }
+    #preguntas-frecuentes .it {
+        margin-top:1.625rem;
+    }
+    #preguntas-frecuentes .it b {
+        font-size:1.2rem;
+    }
+    #preguntas-frecuentes .it span {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    /*------------------*/
+    /*--|como_trabajo|--*/
+    /*------------------*/
+    #como-trabajo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #como-trabajo {
+        float:none;
+        clear:both;
+        width:100%;
+        padding:3.25rem 2.75rem 0;
+    }
+    #como-trabajo h2 {
+        margin-bottom:2rem;
+        font-size:1.75rem;
+        text-align:center;
+    }
+    #como-trabajo .it {
+        margin-top:1.625rem;
+    }
+    #como-trabajo .it b {
+        gap:1.125rem;
+        font-size:1.2rem;
+    }
+    #como-trabajo .it b .n {
+        width:2.125rem;
+        height:2.125rem;
+        font-size:1.05rem;
+    }
+    #como-trabajo .it > span {
+        font-size:1.2rem;
+        text-align:justify;
+    }
+    /*---------------------------------*/
+    /*--|tienes_un_proyecto_en_mente|--*/
+    /*---------------------------------*/
+    #cta-contactame {
+        padding:3.25rem 2.75rem 0;
+        margin-bottom:3.25rem;
+    }
+    #cta-contactame .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #cta-contactame .cta {
+        padding:3.75rem 2.5rem;
+    }
+    #cta-contactame .cta h2 {
+        font-size:2.55rem;
+        text-align:center;
+    }
+    #cta-contactame .cta p {
+        margin-top:1.125rem;
+        font-size:1.25rem;
+        text-align:center;
+    }
+    #cta-contactame .cta .btn {
+        margin-top:1.75rem;
+        padding:1.125rem 2rem;
+        font-size:1.2rem;
+    }
+
     /*-------------*/
     /*--|chatbot|--*/
     /*-------------*/
