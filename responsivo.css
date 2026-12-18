@@ -10771,9 +10771,115 @@
         height:3.875rem;
         font-size:1.3rem;
     }
-
-
-
+    /*-------------------------*/
+    /*--|contacto_encabezado|--*/
+    /*-------------------------*/
+    #contacto-encabezado {
+        padding:4.125rem 0 0;
+    }
+    #contacto-encabezado .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+        box-sizing:border-box;
+        padding:0 3.25rem;
+    }
+    #contacto-encabezado .big {
+        gap:1.5rem;
+        font-size:3.9rem;
+        line-height:1.15;
+    }
+    #contacto-encabezado .bloque .sub {
+        max-width:100%;
+        margin:1.25rem auto 3.375rem;
+        font-size:1.35rem;
+        line-height:1.6;
+        text-align:justify;
+        text-align-last:center;
+        hyphens:auto;
+    }
+    /*-----------------------------*/
+    /*--|informacion_de_contacto|--*/
+    /*-----------------------------*/
+    #contacto-info {
+        margin-top:-4.875rem;
+    }
+    #contacto-info .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+        padding:0 3.25rem;
+    }
+    #contacto-info h3 {
+        margin-bottom:1.375rem;
+        font-size:1.75rem;
+        line-height:1.3;
+    }
+    #contacto-info > .w > .bloque > p {
+        margin-bottom:1.875rem;
+        font-size:1.15rem;
+        line-height:1.65;
+        text-align:justify;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ci {
+        gap:1.625rem;
+        margin-bottom:1.375rem;
+        padding:1.5rem 1.75rem;
+    }
+    #contacto-info .ci b {
+        font-size:1.2rem;
+    }
+    #contacto-info .ci small {
+        font-size:1.05rem;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ico {
+        width:3.375rem;
+        height:3.375rem;
+    }
+    #contacto-info .ico svg {
+        width:1.375rem;
+        height:1.375rem;
+    }
+    #contacto-info .cvc .btn {
+        gap:.65rem;
+        padding:.75rem 1.25rem;
+        font-size:1.05rem;
+    }
+    #contacto-info .cvc .btn svg {
+        width:1.1875rem;
+        height:1.1875rem;
+    }
+    #contacto-info .cdisp,
+    #contacto-info .credes {
+        margin-top:2.25rem;
+    }
+    #contacto-info h4 {
+        margin-bottom:1.125rem;
+        font-size:1.15rem;
+    }
+    #contacto-info .pills {
+        gap:.875rem;
+    }
+    #contacto-info .pill {
+        padding:.8125rem 1.1875rem;
+        font-size:1.05rem;
+    }
+    #contacto-info .soc {
+        gap:1rem;
+    }
+    #contacto-info .soc a {
+        width:3.125rem;
+        height:3.125rem;
+    }
+    #contacto-info .soc svg {
+        width:1.45rem;
+        height:1.45rem;
+    }
+    #contacto-info ~ footer {
+        margin-top:4.125rem;
+    }
     /*-------------*/
     /*--|chatbot|--*/
     /*-------------*/
