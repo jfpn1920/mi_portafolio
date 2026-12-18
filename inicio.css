@@ -129,10 +129,6 @@ nav {
     background:var(--card);
     border-bottom:1px solid var(--bd);
 }
-
-/*-------------------------------*/
-/*--|estilo_marca_del_portafolio|--*/
-/*-------------------------------*/
 .marca {
     display:flex;
     align-items:center;
