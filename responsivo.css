@@ -8433,16 +8433,23 @@
     html, body {
         overflow-x:hidden;
     }
+    /* Grid de 2 columnas (reemplaza flex y order) */
     body {
-        display:flex;
-        flex-direction:column;
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        grid-template-rows:auto auto auto 1fr auto auto auto auto;
+        column-gap:0;
+        align-content:start;
     }
-    nav, #inicio {
-        order:-2;
+    /* Ancho completo */
+    nav, #inicio, #inicio-servicios, #inicio-contacto, footer {
+        grid-column:1 / -1;
     }
-    #sobre-mi, #habilidades {
-        order:-1;
-    }
+    nav { grid-row:1; }
+    #inicio { grid-row:2; }
+    #inicio-servicios { grid-row:6; }
+    #inicio-contacto { grid-row:7; }
+    footer { grid-row:8; }
     /*--------------------*/
     /*--|barra_de_carga|--*/
     /*--------------------*/
@@ -8575,13 +8582,17 @@
     /*--|sobre_mi|--*/
     /*--------------*/
     #sobre-mi {
+        grid-column:1;
+        grid-row:3 / span 2;
         float:none;
+        box-sizing:border-box;
         width:100%;
-        padding:3rem 3rem 3.25rem;
+        margin:0;
+        padding:3rem 1rem 3.25rem 2rem;
     }
     #sobre-mi .bloque {
         width:100%;
-        max-width:none;
+        max-width:34rem;
         margin:0 auto;
     }
     #sobre-mi .foto {
@@ -8598,15 +8609,17 @@
     /*--|mis_habilidades|--*/
     /*---------------------*/
     #habilidades {
+        grid-column:1;
+        grid-row:5;
         float:none;
-        clear:both;
+        box-sizing:border-box;
         width:100%;
-        margin-top:-5px;
-        padding:0 3rem 3.75rem;
+        margin:0;
+        padding:0 1rem 3.75rem 2rem;
     }
     #habilidades .bloque {
         width:100%;
-        max-width:none;
+        max-width:34rem;
         margin:0 auto;
     }
     #habilidades h2 {
@@ -8649,85 +8662,101 @@
     /*--|proximos_proyecto|--*/
     /*-----------------------*/
     #proximo-proyecto {
+        grid-column:2;
+        grid-row:3;
+        align-self:start;
         float:none;
+        box-sizing:border-box;
         width:100%;
-        padding:0 3rem 3.25rem;
+        margin:0;
+        padding:3rem 3rem 2rem 1rem;
     }
     #proximo-proyecto .w {
         width:100%;
-        max-width:none;
+        max-width:34rem;
         margin:0 auto;
     }
     #proximo-proyecto .next {
-        padding:3.75rem 2.75rem;
+        padding:3rem 2rem;
     }
     #proximo-proyecto .next h2 {
-        font-size:2.8rem;
-        margin-bottom:1.875rem;
+        font-size:2.4rem;
+        margin-bottom:1.5rem;
     }
     #proximo-proyecto .next .btn {
         display:inline-block;
-        padding:1.1875rem 2.125rem;
-        font-size:1.35rem;
+        padding:1.0625rem 1.75rem;
+        font-size:1.2rem;
     }
     /*--------------*/
     /*--|proyecto|--*/
     /*--------------*/
     #proyectos {
+        grid-column:2;
+        grid-row:4 / span 2;
+        align-self:stretch;
+        display:flex;
+        flex-direction:column;
         float:none;
-        clear:both;
+        clear:none;
+        box-sizing:border-box;
         width:100%;
-        margin-top:-29px;
-        padding:2.75rem 3.5rem 4rem;
+        margin:0;
+        padding:0 3rem 3.75rem 1rem;
     }
     #proyectos .w {
+        flex:1;
+        display:flex;
+        flex-direction:column;
         width:100%;
-        max-width:none;
+        max-width:34rem;
         margin:0 auto;
     }
     #proyectos h2 {
         font-size:2.1rem;
     }
     #proyectos .lista-proyectos {
+        flex:1;
         grid-template-columns:1fr 1fr;
-        gap:1.75rem;
-        margin-top:2.25rem;
+        grid-template-rows:1fr 1fr 1fr auto;
+        gap:1rem;
+        margin-top:1.5rem;
     }
     #proyectos .pr:not(:last-child) {
         min-height:0;
     }
     #proyectos .pr-top {
-        flex:1 0 7.5rem;
-        font-size:3rem;
+        flex:1 0 6rem;
+        font-size:2.6rem;
     }
     #proyectos .pr-t h3 {
-        font-size:1.25rem;
+        font-size:1.1rem;
     }
     #proyectos .pr-b {
-        padding:.8125rem 1.3rem .9375rem;
+        padding:.75rem 1rem .875rem;
     }
     #proyectos .pr-b > b {
-        font-size:1.1rem;
+        font-size:1rem;
     }
     #proyectos .pr-b ul {
-        font-size:1.1rem;
+        font-size:.95rem;
     }
     #proyectos .pr-b .btn {
-        padding:.55rem 1.625rem;
-        font-size:1.1rem;
+        padding:.5rem 1rem;
+        font-size:1rem;
     }
     #proyectos .pr:last-child {
-        grid-template-columns:11rem 1fr;
+        grid-template-columns:7rem 1fr;
     }
     #proyectos .pr:last-child .pr-top {
-        font-size:3.75rem;
+        font-size:3rem;
     }
     #proyectos .pr:last-child .pr-t {
-        padding:.875rem 1.5rem;
+        padding:.75rem 1rem;
     }
     #proyectos .pr:last-child .pr-b {
-        column-gap:1.5rem;
-        padding:.8125rem 1.5rem 1rem;
+        column-gap:1rem;
+        padding:.75rem 1rem .875rem;
     }
     /*---------------*/
     /*--|servicios|--*/
@@ -8744,12 +8773,6 @@
     #inicio-servicios .srv {
         grid-template-columns:repeat(6,1fr);
         gap:2.75rem 2rem;
-    }
-    #inicio-servicios .srv-i:nth-child(4) {
-        grid-column:2 / span 2;
-    }
-    #inicio-servicios .srv-i:nth-child(5) {
-        grid-column:4 / span 2;
     }
     #inicio-servicios .srv-i h3 {
         display:flex;
@@ -8789,7 +8812,7 @@
         width:calc(100vw - 6rem);
         margin-left:calc((100% - 100vw)/2 + 3rem);
     }
-    #inicio-contacto .ci:nth-child(1) {
+    #inicio-contacto .cinfo > .ci:nth-child(1) {
         grid-column:1 / -1;
     }
     #inicio-contacto .ci {
@@ -8812,6 +8835,10 @@
     #inicio-contacto .ci:nth-child(1) small,
     #inicio-contacto .ci:nth-child(3) small {
         white-space:normal;
+    }
+    #inicio-contacto .ci:nth-child(4),
+    #inicio-contacto .ci:nth-child(5) {
+        grid-column:auto;
     }
     #inicio-contacto .ci-social .ico {
         font-size:1.55rem;
