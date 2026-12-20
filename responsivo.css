@@ -8847,11 +8847,13 @@
     /*--|experiencia_laboral|--*/
     /*-------------------------*/
     #experiencia-laboral {
+        grid-column:2;
+        grid-row:3 / span 2;
         float:none;
-        clear:both;
-        margin-top:-38px;
+        clear:none;
+        margin:0;
         width:100%;
-        padding:3.5rem 3rem 0;
+        padding:3.5rem 3rem 0 1rem;
     }
     #experiencia-laboral .bloque {
         width:100%;
