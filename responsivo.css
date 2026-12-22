@@ -682,49 +682,49 @@
         padding:0.75rem 1.25rem;
         font-size:0.95rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 {
         padding-top:0.75rem;
     }
-    #proximo-proyecto .pp {
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         max-width:none;
         margin:0;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:1rem;
         font-size:1.2rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:12rem;
         margin-bottom:1rem;
         font-size:3rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:4rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:0.625rem;
         font-size:0.85rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:0.4rem;
         margin-top:0.75rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:0.25rem 0.625rem;
         font-size:0.8rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1rem 0 0;
         padding:0.7rem 1rem;
@@ -1792,49 +1792,49 @@
         padding:0.8125rem 1.375rem;
         font-size:1rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 {
         padding-top:0.75rem;
     }
-    #proximo-proyecto .pp {
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         max-width:none;
         margin:0;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:1.125rem;
         font-size:1.35rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:14rem;
         margin-bottom:1.25rem;
         font-size:3.5rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:4.5rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1.0625rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:0.6875rem;
         font-size:0.875rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1.125rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:0.45rem;
         margin-top:0.8125rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:0.28rem 0.6875rem;
         font-size:0.85rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1.125rem 0 0;
         padding:0.75rem 1.125rem;
@@ -2940,49 +2940,49 @@
         padding:0.875rem 1.5rem;
         font-size:1rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 {
         padding-top:1rem;
     }
-    #proximo-proyecto .pp {
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         max-width:none;
         margin:0;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:1.25rem;
         font-size:1.45rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:16rem;
         margin-bottom:1.5rem;
         font-size:3.75rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:4.75rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1.1rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:0.75rem;
         font-size:0.9rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1.25rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:0.5rem;
         margin-top:0.875rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:0.3125rem 0.75rem;
         font-size:0.875rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1.25rem 0 0;
         padding:0.8125rem 1.25rem;
@@ -4104,49 +4104,49 @@
         padding:0.9375rem 1.625rem;
         font-size:1.05rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 {
         padding-top:1.25rem;
     }
-    #proximo-proyecto .pp {
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         max-width:none;
         margin:0;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:1.5rem;
         font-size:1.625rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:18rem;
         margin-bottom:1.625rem;
         font-size:4rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:5rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1.2rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:0.875rem;
         font-size:1rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1.5rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:0.625rem;
         margin-top:1rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:0.375rem 0.875rem;
         font-size:0.95rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1.5rem 0 0;
         padding:0.9375rem 1.5rem;
@@ -5361,49 +5361,49 @@
         padding:1rem 1.75rem;
         font-size:1.1rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 {
         padding-top:1.25rem;
     }
-    #proximo-proyecto .pp {
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         max-width:none;
         margin:0;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:1.75rem;
         font-size:1.75rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:19rem;
         margin-bottom:1.75rem;
         font-size:4rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:5rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1.25rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:.875rem;
         font-size:1.05rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1.625rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:.75rem;
         margin-top:1.125rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:.4rem 1rem;
         font-size:1rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1.625rem 0 0;
         padding:1rem 1.5rem;
@@ -6634,47 +6634,47 @@
         padding:1.0625rem 1.875rem;
         font-size:1.15rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto .pp {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         width:100%;
         max-width:none;
         margin:0 auto;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:1.875rem;
         font-size:1.85rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:20rem;
         margin-bottom:1.875rem;
         font-size:4.5rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:5.5rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1.35rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:1rem;
         font-size:1.15rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1.75rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:.875rem;
         margin-top:1.25rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:.45rem 1.125rem;
         font-size:1.05rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1.75rem 0 0;
         padding:1.0625rem 1.5rem;
@@ -7912,47 +7912,47 @@
         padding:1.125rem 2rem;
         font-size:1.2rem;
     }
-    /*----------------------*/
-    /*--|proximo_proyecto|--*/
-    /*----------------------*/
-    #proximo-proyecto .pp {
+    /*------------------------------*/
+    /*--|proximo_proyecto_parte_2|--*/
+    /*------------------------------*/
+    #proximo-proyecto-parte-2 .pp_parte_2 {
         width:100%;
         max-width:none;
         margin:0 auto;
     }
-    #proximo-proyecto h2 {
+    #proximo-proyecto-parte-2 h2 {
         margin-bottom:2rem;
         font-size:1.95rem;
     }
-    #proximo-proyecto .pp-img {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 {
         min-height:21rem;
         margin-bottom:2rem;
         font-size:4.75rem;
     }
-    #proximo-proyecto .pp-img i {
+    #proximo-proyecto-parte-2 .pp-img_parte_2 i {
         font-size:5.75rem;
     }
-    #proximo-proyecto .pp-txt h3 {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
         font-size:1.4rem;
         text-align:center;
     }
-    #proximo-proyecto .pp-txt p {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 p {
         margin-top:1.125rem;
         font-size:1.2rem;
         text-align:justify;
     }
-    #proximo-proyecto .pp-txt .pp-sub {
+    #proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
         margin-top:1.875rem;
     }
-    #proximo-proyecto .pp-tec {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 {
         gap:.9375rem;
         margin-top:1.375rem;
     }
-    #proximo-proyecto .pp-tec span {
+    #proximo-proyecto-parte-2 .pp-tec_parte_2 span {
         padding:.5rem 1.25rem;
         font-size:1.1rem;
     }
-    #proximo-proyecto .btn {
+    #proximo-proyecto-parte-2 .btn_parte_2 {
         width:100%;
         margin:1.875rem 0 0;
         padding:1.125rem 1.625rem;
@@ -9316,9 +9316,9 @@
         padding:1.1875rem 2.125rem;
         font-size:1.25rem;
     }
-    /*----------------------*/
+    /*------------------------------*/
     /*--|proximo_proyecto_parte_2|--*/
-    /*----------------------*/
+    /*------------------------------*/
     #proximo-proyecto-parte-2 {
         grid-column:1;
         grid-row:7;

@@ -208,14 +208,14 @@ nav .svg-inline--fa {
     align-items:center;
     justify-content:center;
 }
-/*-----------------------------*/
-/*--|estilo_proximo_proyecto|--*/
-/*-----------------------------*/
+/*-------------------------------------*/
+/*--|estilo_proximo_proyecto_parte_2|--*/
+/*-------------------------------------*/
 #proximo-proyecto-parte-2 {
     padding-top:1rem;
 }
 #proximo-proyecto-parte-2 .pp_parte_2 {
-    max-width:46rem;
+    max-width:40rem;
     margin:0;
 }
 #proximo-proyecto-parte-2 h2 {
@@ -284,6 +284,7 @@ nav .svg-inline--fa {
 /*---------------------------------*/
 #proyectos-destacados {
     padding-top:1rem;
+    margin-top:-46.9rem;
 }
 #proyectos-destacados .fila {
     max-width:46rem;
