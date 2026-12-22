@@ -211,18 +211,18 @@ nav .svg-inline--fa {
 /*-----------------------------*/
 /*--|estilo_proximo_proyecto|--*/
 /*-----------------------------*/
-#proximo-proyecto {
+#proximo-proyecto-parte-2 {
     padding-top:1rem;
 }
-#proximo-proyecto .pp {
+#proximo-proyecto-parte-2 .pp_parte_2 {
     max-width:46rem;
     margin:0;
 }
-#proximo-proyecto h2 {
+#proximo-proyecto-parte-2 h2 {
     margin-bottom:1.25rem;
     text-align:center;
 }
-#proximo-proyecto .pp-img {
+#proximo-proyecto-parte-2 .pp-img_parte_2 {
     display:flex;
     align-items:center;
     justify-content:center;
@@ -232,35 +232,35 @@ nav .svg-inline--fa {
     border-radius:0.3125rem;
     font-size:4rem;
 }
-#proximo-proyecto .pp-img i {
+#proximo-proyecto-parte-2 .pp-img_parte_2 i {
     color:var(--dk);
     font-size:5rem;
 }
-#proximo-proyecto .pp-txt h3 {
+#proximo-proyecto-parte-2 .pp-txt_parte_2 h3 {
     color:var(--ac);
     font-size:1.05rem;
     font-weight:700;
     text-align:justify;
 }
-#proximo-proyecto .pp-txt p {
+#proximo-proyecto-parte-2 .pp-txt_parte_2 p {
     margin-top:0.75rem;
     color:var(--mut);
     font-size:0.9rem;
     text-align:justify;
     hyphens:auto;
 }
-#proximo-proyecto .pp-txt .pp-sub {
+#proximo-proyecto-parte-2 .pp-txt_parte_2 .pp-sub_parte_2 {
     margin-top:1.25rem;
     color:var(--ac);
     text-align:left;
 }
-#proximo-proyecto .pp-tec {
+#proximo-proyecto-parte-2 .pp-tec_parte_2 {
     display:flex;
     flex-wrap:wrap;
     gap:0.5rem;
     margin-top:0.900rem;
 }
-#proximo-proyecto .pp-tec span {
+#proximo-proyecto-parte-2 .pp-tec_parte_2 span {
     padding:0.3125rem 0.8125rem;
     background:var(--bg);
     color:var(--tx);
@@ -268,7 +268,7 @@ nav .svg-inline--fa {
     border-radius:0.3125rem;
     font-size:0.9rem;
 }
-#proximo-proyecto .btn {
+#proximo-proyecto-parte-2 .btn_parte_2 {
     display:block;
     width:fit-content;
     margin:1.25rem auto 0;
