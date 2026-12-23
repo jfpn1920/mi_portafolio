@@ -10729,7 +10729,7 @@
         grid-row:7;
         float:none;
         clear:none;
-        width:calc(100% - 17.5rem);
+        width:calc(100% - 1rem);
         min-width:0;
         margin:0;
         padding:3.75rem 1.125rem 0 2.125rem;
@@ -10792,7 +10792,7 @@
         grid-row:7;
         box-sizing:border-box;
         align-self:stretch;
-        width:calc(100% + 18rem);
+        width:calc(100% + 1.3rem);
         min-width:0;
         margin:0;
         padding:3.75rem 2.125rem 0 1.125rem;
@@ -10852,7 +10852,320 @@
         padding:.75rem 1.625rem;
         font-size:1.15rem;
     }
-
+    /*-----------------------*/
+    /*--|filtros_proyectos|--*/
+    /*-----------------------*/
+    #filtros-proyectos {
+        grid-column:1 / 3;
+        grid-row:8;
+        box-sizing:border-box;
+        align-self:stretch;
+        justify-self:start;
+        width:103.3%;
+        min-width:0;
+        margin-top: 50px;
+        padding:0;
+        transform:translateX(-1.2rem);
+    }
+    #filtros-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        min-width:0;
+        margin:0;
+        padding:0 3.25rem;
+    }
+    #filtros-proyectos .fbar {
+        box-sizing:border-box;
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:stretch;
+        width:100%;
+        min-width:0;
+        gap:1.75rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #filtros-proyectos .busca {
+        grid-column:1 / -1;
+        flex:none;
+        width:100%;
+        min-width:0;
+    }
+    #filtros-proyectos .tipo {
+        flex:none;
+        width:100%;
+        min-width:0;
+    }
+    #filtros-proyectos .tipo:nth-child(4) {
+        grid-column:1 / -1;
+    }
+    #filtros-proyectos .busca label,
+    #filtros-proyectos .tipo label {
+        font-size:1.1rem;
+    }
+    #filtros-proyectos .busca svg {
+        width:3.625rem;
+        padding:0 1.25rem;
+    }
+    #filtros-proyectos .busca input {
+        padding:1.25rem 1.25rem 1.25rem 4.125rem;
+        font-size:1.2rem;
+    }
+    #filtros-proyectos .tipo select {
+        padding:1.2rem 3.875rem 1.2rem 1.25rem;
+        font-size:1.2rem;
+    }
+    /*-----------------------*/
+    /*--|contenido_ocultos|--*/
+    /*-----------------------*/
+    #plista-lenguajes {
+        grid-column:1 / 3;
+        grid-row:9;
+        box-sizing:border-box;
+        align-self:stretch;
+        justify-self:center;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        width:auto;
+        min-width:0;
+        gap:1.875rem;
+        max-width:none;
+        margin-top:3.5rem;
+        margin-bottom:0;
+        margin-left:2rem;
+        margin-right:2rem;
+        padding:0;
+    }
+    #lista-proyectos:has(#plista[style*="none"]) {
+        display:none;
+    }
+    #plista-lenguajes .logo {
+        height:8.25rem;
+        font-size:3.625rem;
+    }
+    #plista-lenguajes .pc h3 {
+        padding:1.25rem 1.25rem;
+        font-size:1.3rem;
+    }
+    #plista-lenguajes .pc-body {
+        padding:1.75rem 1.625rem 1.875rem;
+    }
+    #plista-lenguajes .pc-body h4 {
+        font-size:1.2rem;
+    }
+    #plista-lenguajes .pc-body ul {
+        font-size:1.125rem;
+    }
+    #plista-lenguajes .tech {
+        margin-top:1.75rem;
+        margin-bottom:1.75rem;
+    }
+    #plista-lenguajes .tech small {
+        font-size:1.2rem;
+    }
+    #plista-lenguajes .tech b {
+        font-size:1.125rem;
+    }
+    #plista-lenguajes .pc .btn {
+        padding:1rem 1.25rem;
+        font-size:1.25rem;
+    }
+    /*---------------------*/
+    /*--|lista_proyectos|--*/
+    /*---------------------*/
+    #lista-proyectos {
+        grid-column:1 / 3;
+        grid-row:9;
+        box-sizing:border-box;
+        align-self:stretch;
+        justify-self:center;
+        width:auto;
+        max-width:none;
+        margin-top:2rem;
+        margin-bottom:0;
+        margin-left:2rem;
+        margin-right:2rem;
+        padding:0;
+    }
+    #lista-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #lista-proyectos .pgrid {
+        box-sizing:border-box;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        width:100%;
+        min-width:0;
+        gap:1.875rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #lista-proyectos .logo {
+        height:8.25rem;
+        font-size:3.625rem;
+    }
+    #lista-proyectos .pc h3 {
+        padding:1.25rem 1.25rem;
+        font-size:1.3rem;
+    }
+    #lista-proyectos .pc-body {
+        padding:1.75rem 1.625rem 1.875rem;
+    }
+    #lista-proyectos .pc-body h4 {
+        font-size:1.2rem;
+    }
+    #lista-proyectos .pc-body ul {
+        font-size:1.125rem;
+    }
+    #lista-proyectos .tech {
+        margin-top:1.75rem;
+        margin-bottom:1.75rem;
+    }
+    #lista-proyectos .tech small {
+        font-size:1.2rem;
+    }
+    #lista-proyectos .tech b {
+        font-size:1.125rem;
+    }
+    #lista-proyectos .pc .btn {
+        padding:1rem 1.25rem;
+        font-size:1.25rem;
+    }
+    /*--------------------------*/
+    /*--|paginacion_proyectos|--*/
+    /*--------------------------*/
+    #paginacion-proyectos {
+        grid-column:1 / 3;
+        grid-row:10;
+        box-sizing:border-box;
+        align-self:stretch;
+        justify-self:center;
+        width:100%;
+        margin-top:3.25rem;
+        margin-bottom:0;
+        padding:0 0 4rem;
+    }
+    #paginacion-proyectos .w {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0;
+        padding:0 3.25rem;
+    }
+    #paginacion-proyectos .pag {
+        box-sizing:border-box;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        width:100%;
+        gap:1.5rem;
+        max-width:none;
+        margin:0;
+        padding:0;
+    }
+    #paginacion-proyectos .pag-btn {
+        width:3.875rem;
+        height:3.875rem;
+        font-size:1.3rem;
+    }
+    /*-------------------------*/
+    /*--|contacto_encabezado|--*/
+    /*-------------------------*/
+    #contacto-encabezado {
+        grid-column:1 / 3;
+        box-sizing:border-box;
+        justify-self:center;
+        width:100%;
+        padding:4.25rem 0 0;
+    }
+    #contacto-encabezado .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+        box-sizing:border-box;
+        padding:0 3.25rem;
+        text-align:center;
+    }
+    #contacto-encabezado .big {
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap:1.5rem;
+        font-size:4rem;
+        line-height:1.15;
+    }
+    #contacto-encabezado .bloque .sub {
+        max-width:48rem;
+        margin:1.25rem auto 3.5rem;
+        font-size:1.35rem;
+        line-height:1.6;
+        text-align:justify;
+        text-align-last:center;
+        hyphens:auto;
+    }
+    /*-----------------------------*/
+    /*--|informacion_de_contacto|--*/
+    /*-----------------------------*/
+    #contacto-info {
+        grid-column:1 / 3;
+        justify-self:center;
+        box-sizing:border-box;
+        width:100%;
+        margin-top:-5rem;
+    }
+    #contacto-info .bloque {
+        box-sizing:border-box;
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+        padding:0 6.25rem;
+        text-align:justify;
+    }
+    #contacto-info h3 {
+        margin-bottom:1.375rem;
+        font-size:1.8rem;
+        line-height:1.3;
+        text-align:center;
+    }
+    #contacto-info > .w > .bloque > p {
+        width:100%;
+        margin:0 auto 1.875rem;
+        font-size:1.15rem;
+        line-height:1.65;
+        text-align:justify;
+        overflow-wrap:anywhere;
+    }
+    #contacto-info .ci {
+        text-align:justify;
+    }
+    #contacto-info .ci > div {
+        text-align:justify;
+    }
+    #contacto-info .cdisp,
+    #contacto-info .credes {
+        width:100%;
+        margin-top:2.25rem;
+        text-align:justify;
+    }
+    #contacto-info h4 {
+        text-align:justify;
+    }
+    #contacto-info .pills {
+        display:grid;
+        grid-template-columns:repeat(3,minmax(0,1fr));
+        width:100%;
+        gap:.875rem;
+    }
+    #contacto-info .pill {
+        box-sizing:border-box;
+        width:100%;
+        text-align:center;
+    }
 
 
     /*-------------*/
