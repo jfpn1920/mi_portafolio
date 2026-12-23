@@ -10526,6 +10526,201 @@
         padding:.6rem 1.5rem;
         font-size:1.2rem;
     }
+    /*------------------------------*/
+    /*--|por_que_trabajar_conmigo|--*/
+    /*------------------------------*/
+    #por-que-conmigo {
+        grid-column:1;
+        grid-row:8;
+        float:none;
+        clear:none;
+        width:100%;
+        margin:0;
+        padding:3.75rem 1.125rem 0 2.125rem;
+        box-sizing:border-box;
+    }
+    #por-que-conmigo .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #por-que-conmigo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #por-que-conmigo h2 {
+        margin-bottom:2.25rem;
+        font-size:1.95rem;
+        text-align:left;
+    }
+    #por-que-conmigo .it {
+        margin-top:1.875rem;
+    }
+    #por-que-conmigo .it b {
+        font-size:1.3rem;
+    }
+    #por-que-conmigo .it span {
+        font-size:1.3rem;
+        text-align:justify;
+    }
+    /*-----------------*/
+    /*--|como_cotizo|--*/
+    /*-----------------*/
+    #como-cotizo {
+        grid-column:2;
+        grid-row:8;
+        float:none;
+        clear:none;
+        width:100%;
+        margin:0;
+        padding:3.75rem 2.125rem 0 1.125rem;
+        box-sizing:border-box;
+    }
+    #como-cotizo .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #como-cotizo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #como-cotizo h2 {
+        margin-bottom:2.25rem;
+        font-size:1.95rem;
+        text-align:center;
+    }
+    #como-cotizo p {
+        font-size:1.3rem;
+        text-align:justify;
+    }
+    /*--------------------------*/
+    /*--|preguntas_frecuentes|--*/
+    /*--------------------------*/
+    #preguntas-frecuentes {
+        grid-column:2;
+        grid-row:9;
+        float:none;
+        clear:none;
+        width:100%;
+        margin-top:-7.5rem;
+        padding:3.75rem 2.125rem 0 1.125rem;
+        box-sizing:border-box;
+    }
+    #preguntas-frecuentes .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #preguntas-frecuentes .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #preguntas-frecuentes h2 {
+        margin-bottom:2.25rem;
+        font-size:1.95rem;
+        text-align:left;
+    }
+    #preguntas-frecuentes .it {
+        margin-top:1.875rem;
+    }
+    #preguntas-frecuentes .it b {
+        font-size:1.3rem;
+    }
+    #preguntas-frecuentes .it span {
+        font-size:1.3rem;
+        text-align:justify;
+    }
+    /*------------------*/
+    /*--|como_trabajo|--*/
+    /*------------------*/
+    #como-trabajo {
+        grid-column:1;
+        grid-row:9;
+        float:none;
+        clear:none;
+        width:100%;
+        margin:0;
+        padding:3.75rem 1.125rem 0 2.125rem;
+        box-sizing:border-box;
+    }
+    #como-trabajo .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #como-trabajo .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #como-trabajo h2 {
+        margin-bottom:2.25rem;
+        font-size:1.95rem;
+        text-align:left;
+    }
+    #como-trabajo .it {
+        margin-top:1.875rem;
+    }
+    #como-trabajo .it b {
+        gap:1.375rem;
+        font-size:1.3rem;
+    }
+    #como-trabajo .it b .n {
+        width:2.375rem;
+        height:2.375rem;
+        font-size:1.15rem;
+    }
+    #como-trabajo .it > span {
+        font-size:1.3rem;
+        text-align:justify;
+    }
+    /*---------------------------------*/
+    /*--|tienes_un_proyecto_en_mente|--*/
+    /*---------------------------------*/
+    #cta-contactame {
+        grid-column:1 / 3;
+        float:none;
+        clear:none;
+        width:100%;
+        margin-top:47rem;
+        margin-bottom:3.75rem;
+        padding:3.75rem 2.125rem 0;
+        box-sizing:border-box;
+    }
+    #cta-contactame .w {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #cta-contactame .bloque {
+        width:100%;
+        max-width:none;
+        margin:0 auto;
+    }
+    #cta-contactame .cta {
+        width:100%;
+        padding:4.25rem 3rem;
+        box-sizing:border-box;
+        text-align:center;
+    }
+    #cta-contactame .cta h2 {
+        font-size:2.85rem;
+        text-align:center;
+    }
+    #cta-contactame .cta p {
+        margin-top:1.375rem;
+        font-size:1.35rem;
+        text-align:center;
+    }
+    #cta-contactame .cta .btn {
+        margin-top:2rem;
+        padding:1.25rem 2.25rem;
+        font-size:1.3rem;
+    }
 
 
     /*-------------*/
